@@ -1,0 +1,39 @@
+name: Inspect backup code
+on:
+  push:
+    paths:
+      - ".github/workflows/inspect-backup.yml"
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  inspect:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          python - <<'PY'
+          from pathlib import Path
+          import re
+          text = Path('index.html').read_text(encoding='utf-8')
+          pattern = re.compile(r'sauv|backup|export|import|joueur|player|utilisateur|user|localStorage|showSaveFilePicker|download', re.I)
+          matches = list(pattern.finditer(text))
+          out = [f'File length: {len(text)}; matches: {len(matches)}']
+          positions = []
+          for match in matches:
+              if any(abs(match.start() - pos) < 700 for pos in positions):
+                  continue
+              positions.append(match.start())
+              if len(positions) > 35:
+                  break
+              start = max(0, match.start() - 1200)
+              end = min(len(text), match.start() + 2500)
+              out.append(f'\n\n===== MATCH {match.group()!r} AT {match.start()} =====\n' + text[start:end])
+          Path('backup-inspect.txt').write_text('\n'.join(out), encoding='utf-8')
+          PY
+      - run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add backup-inspect.txt
+          git commit -m "Inspect backup code" || echo "rien a committer"
+          git push
