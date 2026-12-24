@@ -1,5 +1,0 @@
-OK: JSON file profiles and simplified settings applied
-Original index length: 1150443
-New index length: 1149971
-Index SHA256: 0bb6067378f1f6f91b81f63da665c2e542e5ee683cf436ce79805a0b63680646
-Cache: collections-v54
