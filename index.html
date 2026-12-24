@@ -1036,9 +1036,10 @@ async function vSettings() {
   let fileName = '';
   try { fileName = localStorage.getItem(PROFILE_FILE_KEY) || ''; } catch (_) {}
   if (!fileName && activeProfile) fileName = activeProfile.fileName || (activeProfile.data && activeProfile.data.fileName) || '';
+  if (!fileName) fileName = 'mes-collections-' + cleanProfileName(playerName, 'explorateur') + '.json';
   app.innerHTML = header('Réglages', '#/') +
     `<main><div class="wtxt" style="margin-bottom:16px"><h2 style="margin-top:0">Joueur : ${esc(playerName)}</h2>
-      <small style="display:block;margin-bottom:14px;color:var(--mute)">${fileName ? 'Fichier JSON : ' + esc(fileName) : 'Aucun fichier JSON associé pour le moment.'}</small>
+      <small style="display:block;margin-bottom:14px;color:var(--mute)">Fichier JSON : ${esc(fileName)}</small>
       <button class="btn sec block" id="pchange" style="margin-bottom:9px">Changer de profil</button>
       <button class="btn sec block" id="pdelete" style="margin-bottom:9px;color:#d1495b">Supprimer le profil</button>
       <button class="btn block" id="impb">Charger un fichier de sauvegarde</button></div>
