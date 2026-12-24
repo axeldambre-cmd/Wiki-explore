@@ -426,7 +426,7 @@ async function vHome() {
   const tile = (h, e, t, sub, g) => `<a class="tile" href="${h}" style="background:linear-gradient(145deg,${g[0]},${g[1]})"><span class="te">${e}</span><b>${t}</b><small>${sub}</small></a>`;
   app.innerHTML = header('Mes collections', '', `<a class="ib" href="#/settings" aria-label="Réglages">⚙</a>`) + `<main>
     ${idCard(s, p)}
-    ${(() => { let b = 0; try { b = +localStorage.getItem('bk1') || 0; } catch (_) {} return (Object.keys(s.first).length >= 3 || items.length) && (!b || Date.now() - b > 7 * 864e5) ? `<div class="wtxt" style="background:#fff3cd;display:flex;gap:10px;align-items:center"><span style="flex:1">💾 <b>Sauvegarde ta partie</b><br><small>${b ? 'Dernière : ' + new Date(b).toLocaleDateString('fr-FR') : 'Jamais sauvegardée'}. Retrouve-la dans Réglages.</small></span><button class="btn" id="bkb">Sauvegarder</button></div>` : ''; })()}
+    ${(() => { let b = 0; try { b = +localStorage.getItem('bk1') || 0; } catch (_) {} return (Object.keys(s.first).length >= 3 || items.length) && (!b || Date.now() - b > 7 * 864e5) ? `<div class="wtxt" style="background:#fff3cd;display:flex;gap:10px;align-items:center"><span style="flex:1">💾 <b>Sauvegarde ta partie</b><br><small>${b ? 'Dernière : ' + new Date(b).toLocaleDateString('fr-FR') : 'Jamais sauvegardée'}. Choisis le nom du fichier JSON à conserver.</small></span><button class="btn" id="bkb">Sauvegarder</button></div>` : ''; })()}
     <div class="tiles">
       ${tile('#/mine', '🧭', 'Exploration', 'Mines, fouilles, nature et creusage', ['#8a5a2b', '#2b1d10'])}
       ${tile('#/explore/home', '🔎', 'Découverte', 'Minéraux et Wikipédia', ['#4c76b0', '#24406a'])}
@@ -453,7 +453,7 @@ async function vHome() {
     <h2 style="margin:20px 0 10px">Mes collections perso</h2>
     <div class="coll-grid">${cards}<a class="coll add" href="#/cedit/new"><span>+</span>Nouvelle collection</a></div></main>`;
   $('#pb').onclick = profilesSheet; const idm = $('#idm'); if (idm) idm.onclick = e => { e.stopPropagation(); medalSheet(s); };
-  const bkb = $('#bkb'); if (bkb) bkb.onclick = async () => { await createBackup(); bkb.closest('.wtxt').remove(); };
+  const bkb = $('#bkb'); if (bkb) bkb.onclick = async () => { const ok = await exportSaveWithName(false); if (ok) bkb.closest('.wtxt').remove(); };
 }
 const QK = 'quiz1';
 const qload = () => { try { return JSON.parse(localStorage.getItem(QK) || 'null') || { best: {} }; } catch (_) { return { best: {} }; } };
@@ -760,6 +760,7 @@ async function vCEdit(id) {
 
 /* profils et sauvegardes nommées */
 const ACTIVE_PROFILE_KEY = 'activeProfile1';
+const PROFILE_FILE_KEY = 'profileFile1';
 let profileTransition = false;
 let exitSavePromise = null;
 const cleanProfileName = (value, fallback = 'Explorateur') => {
@@ -770,12 +771,13 @@ const profileBaseName = value => cleanProfileName(value).replace(/\s*\d+$/, '').
 
 async function snapshotData() {
   const cols = await getAll('collections'), items = await getAll('items');
-  let mine = null, prof_ = null, quiz_ = null, bk = null;
+  let mine = null, prof_ = null, quiz_ = null, bk = null, fileName = null;
   try {
     mine = localStorage.getItem('mine1'); prof_ = localStorage.getItem('prof1');
     quiz_ = localStorage.getItem('quiz1'); bk = localStorage.getItem('bk1');
+    fileName = localStorage.getItem(PROFILE_FILE_KEY);
   } catch (_) {}
-  return { app: 'mes-collections', version: 1, exported: new Date().toISOString(), collections: cols, items, mine, prof: prof_, quiz: quiz_, bk };
+  return { app: 'mes-collections', version: 1, exported: new Date().toISOString(), collections: cols, items, mine, prof: prof_, quiz: quiz_, bk, fileName };
 }
 
 async function restoreData(data) {
@@ -784,7 +786,7 @@ async function restoreData(data) {
   for (const i of await getAll('items')) await del('items', i.id);
   for (const c of data.collections || []) await put('collections', c);
   for (const i of data.items || []) await put('items', i);
-  for (const [key, value] of [['mine1', data.mine], ['prof1', data.prof], ['quiz1', data.quiz], ['bk1', data.bk]]) {
+  for (const [key, value] of [['mine1', data.mine], ['prof1', data.prof], ['quiz1', data.quiz], ['bk1', data.bk], [PROFILE_FILE_KEY, data.fileName]]) {
     try {
       if (value === null || value === undefined) localStorage.removeItem(key);
       else localStorage.setItem(key, typeof value === 'string' ? value : JSON.stringify(value));
@@ -804,7 +806,7 @@ async function ensureProfiles() {
   let p = {};
   try { p = JSON.parse(data.prof || 'null') || {}; } catch (_) {}
   const now = Date.now();
-  const rec = { id: uid(), name: cleanProfileName(p.name, 'Explorateur1'), emoji: p.emoji || '🧭', photo: p.photo || '', created: now, updated: now, data };
+  const rec = { id: uid(), name: cleanProfileName(p.name, 'Explorateur1'), emoji: p.emoji || '🧭', photo: p.photo || '', fileName: data.fileName || '', created: now, updated: now, data };
   await put('profiles', rec);
   localStorage.setItem(ACTIVE_PROFILE_KEY, rec.id);
   return [rec];
@@ -822,6 +824,7 @@ async function saveCurrentProfile() {
   rec.name = cleanProfileName(p.name, rec.name);
   rec.emoji = p.emoji || rec.emoji;
   rec.photo = p.photo || '';
+  rec.fileName = data.fileName || '';
   rec.updated = Date.now();
   if (localStorage.getItem(ACTIVE_PROFILE_KEY) !== id) return;
   await put('profiles', rec);
@@ -831,8 +834,8 @@ async function profilesSheet() {
   const profiles = await ensureProfiles();
   const activeId = localStorage.getItem(ACTIVE_PROFILE_KEY);
   const bg = sheet(`<h2 style="margin-top:0">Changer de profil</h2>
-    <p class="hint">Choisis un profil sauvegardé dans la liste. Sa partie et ses sauvegardes seront restaurées.</p>
-    <label class="f"><span>Profils sauvegardés</span><select id="profile-choice" style="width:100%;padding:12px;border-radius:12px;border:1px solid #cdbb98;font-size:16px;background:#fff">${profiles.map(p => `<option value="${esc(p.id)}" ${p.id === activeId ? 'selected' : ''}>${esc(p.name)}${p.id === activeId ? ' (profil actuel)' : ''}</option>`).join('')}</select></label>
+    <p class="hint">Choisis un profil ayant joué sur ce téléphone. Sa partie et le nom de son fichier JSON seront restaurés.</p>
+    <label class="f"><span>Profils ayant joué sur ce téléphone</span><select id="profile-choice" style="width:100%;padding:12px;border-radius:12px;border:1px solid #cdbb98;font-size:16px;background:#fff">${profiles.map(p => `<option value="${esc(p.id)}" ${p.id === activeId ? 'selected' : ''}>${esc(p.name)}${p.id === activeId ? ' (profil actuel)' : ''}</option>`).join('')}</select></label>
     <button class="btn block" id="profile-open" style="margin-top:10px">Ouvrir ce profil</button>
     <h2 style="margin-top:20px">Nouveau profil</h2>
     <label class="f"><span>Nom du nouveau profil</span><input id="npn" maxlength="24" placeholder="Ex. : Alex" autocomplete="off"></label>
@@ -877,8 +880,8 @@ async function profilesSheet() {
       await saveCurrentProfile();
       const id = uid(), now = Date.now();
       const newProf = { name, emoji: '🧭', photo: '' };
-      const data = { app: 'mes-collections', version: 1, exported: new Date().toISOString(), collections: [], items: [], mine: null, prof: JSON.stringify(newProf), quiz: null, bk: null };
-      await put('profiles', { id, name, emoji: newProf.emoji, photo: '', created: now, updated: now, data });
+      const data = { app: 'mes-collections', version: 1, exported: new Date().toISOString(), collections: [], items: [], mine: null, prof: JSON.stringify(newProf), quiz: null, bk: null, fileName: '' };
+      await put('profiles', { id, name, emoji: newProf.emoji, photo: '', fileName: '', created: now, updated: now, data });
       await restoreData(data);
       localStorage.setItem(ACTIVE_PROFILE_KEY, id);
     } finally {
@@ -895,7 +898,7 @@ async function deleteCurrentProfile() {
   const id = localStorage.getItem(ACTIVE_PROFILE_KEY);
   const rec = await get('profiles', id);
   if (!rec) return toast('Profil introuvable');
-  if (!confirm(`Supprimer le profil « ${rec.name} » et toutes ses sauvegardes nommées ?`)) return;
+  if (!confirm(`Supprimer le profil « ${rec.name} » de ce téléphone ? Les fichiers .json déjà exportés seront conservés.`)) return;
   if (!confirm('Cette action est définitive. Veux-tu vraiment supprimer ce profil ?')) return;
   const next = profiles.find(p => p.id !== id);
   profileTransition = true;
@@ -968,12 +971,48 @@ async function loadBackup(id) {
 }
 
 /* export JSON avancé, import et réglages */
-async function exportSave(share) {
+const cleanJsonFileName = (value, fallback) => {
+  let name = String(value || '').replace(/[\\/:*?"<>|]/g, '').replace(/\s+/g, ' ').trim().slice(0, 80);
+  if (!name) name = fallback;
+  if (!/\.json$/i.test(name)) name += '.json';
+  return name;
+};
+
+async function exportSaveWithName(share) {
   await ensureProfiles();
-  try { localStorage.setItem('bk1', String(Date.now())); } catch (_) {}
+  const fallback = 'mes-collections-' + cleanProfileName(prof().name, 'explorateur') + '.json';
+  let current = '';
+  try { current = localStorage.getItem(PROFILE_FILE_KEY) || ''; } catch (_) {}
+  return new Promise(resolve => {
+    const bg = sheet(`<h2 style="margin-top:0">Nouvelle sauvegarde JSON</h2>
+      <p class="hint">Choisis le nom du fichier. Il contiendra toute la progression du profil actif.</p>
+      <label class="f"><span>Nom du fichier</span><input id="export-name" maxlength="80" value="${esc(current || fallback)}" autocomplete="off"></label>
+      <div class="row" style="margin-top:12px"><button class="btn sec" id="export-cancel" style="flex:1">Annuler</button><button class="btn" id="export-confirm" style="flex:1">Créer le fichier</button></div>`);
+    bg.querySelector('#export-cancel').onclick = () => { bg.remove(); resolve(false); };
+    bg.querySelector('#export-confirm').onclick = async () => {
+      const name = cleanJsonFileName(bg.querySelector('#export-name').value, fallback);
+      bg.remove();
+      try {
+        await exportSave(share, name);
+        resolve(true);
+      } catch (_) {
+        toast('La sauvegarde n’a pas pu être créée');
+        resolve(false);
+      }
+    };
+  });
+}
+
+async function exportSave(share, requestedName) {
+  await ensureProfiles();
+  const fallback = 'mes-collections-' + cleanProfileName(prof().name, 'explorateur') + '.json';
+  const name = cleanJsonFileName(requestedName || fallback, fallback);
+  try {
+    localStorage.setItem('bk1', String(Date.now()));
+    localStorage.setItem(PROFILE_FILE_KEY, name);
+  } catch (_) {}
   await saveCurrentProfile();
   const data = JSON.stringify(await snapshotData());
-  const name = 'mes-collections-' + cleanProfileName(prof().name, 'explorateur') + '.json';
   const blob = new Blob([data], { type: 'application/json' });
   if (share) {
     try {
@@ -991,46 +1030,27 @@ async function exportSave(share) {
 
 async function vSettings() {
   const profiles = await ensureProfiles();
-  const cols = await getAll('collections'), items = await getAll('items');
   const activeId = localStorage.getItem(ACTIVE_PROFILE_KEY);
   const activeProfile = profiles.find(p => p.id === activeId);
   const playerName = cleanProfileName(prof().name, activeProfile ? activeProfile.name : 'Explorateur');
-  const backups = (await getAll('backups')).filter(b => b.profileId === activeId).sort((a, b) => a.name.localeCompare(b.name, undefined, { numeric: true }));
-  let est = '';
-  try { const e = await navigator.storage.estimate(); est = ` · ~${(e.usage / 1048576).toFixed(1)} Mo utilisés`; } catch (_) {}
+  let fileName = '';
+  try { fileName = localStorage.getItem(PROFILE_FILE_KEY) || ''; } catch (_) {}
+  if (!fileName && activeProfile) fileName = activeProfile.fileName || (activeProfile.data && activeProfile.data.fileName) || '';
   app.innerHTML = header('Réglages', '#/') +
-    `<main><div class="wtxt" style="margin-bottom:16px"><h2 style="margin-top:0">Joueur : ${esc(playerName)}</h2><div class="row"><button class="btn sec" id="pchange" style="flex:1">Changer profil</button><button class="btn sec" id="pdelete" style="flex:1;color:#d1495b">Supprimer profil</button></div></div><h2>Sauvegardes de ${esc(playerName)}</h2>
-      <p class="hint">${cols.length} collection(s), ${items.length} fiche(s)${est}. Choisis une sauvegarde pour la charger ou la remplacer. Les noms sont créés automatiquement.</p>
-      <button class="btn block" id="bknew">💾 Nouvelle sauvegarde</button>
-      <div style="margin-top:12px">${backups.length ? backups.map(b => `<div class="wtxt" style="margin-bottom:10px"><b>${esc(b.name)}</b><br><small>${new Date(b.updated).toLocaleDateString('fr-FR')} · ${new Date(b.updated).toLocaleTimeString('fr-FR', { hour: '2-digit', minute: '2-digit' })}</small><div class="row" style="margin-top:8px"><button class="btn sec" style="flex:1" data-load="${b.id}">Charger</button><button class="btn sec" style="flex:1" data-over="${b.id}">Remplacer</button></div></div>`).join('') : '<p class="hint">Aucune sauvegarde pour ce profil.</p>'}</div>
-      <p class="hint">Ces sauvegardes restent sur ce téléphone. Pour les conserver ailleurs, utilise l’export JSON ci-dessous.</p>
+    `<main><div class="wtxt" style="margin-bottom:16px"><h2 style="margin-top:0">Joueur : ${esc(playerName)}</h2>
+      <small style="display:block;margin-bottom:14px;color:var(--mute)">${fileName ? 'Fichier JSON : ' + esc(fileName) : 'Aucun fichier JSON associé pour le moment.'}</small>
+      <button class="btn sec block" id="pchange" style="margin-bottom:9px">Changer de profil</button>
+      <button class="btn sec block" id="pdelete" style="margin-bottom:9px;color:#d1495b">Supprimer le profil</button>
+      <button class="btn block" id="impb">Charger un fichier de sauvegarde</button></div>
       <details style="margin-top:16px"><summary style="cursor:pointer;font-weight:700">Options avancées</summary>
-        <p class="hint" style="margin-top:10px">Exporter ou importer un fichier JSON. Le nom du fichier exporté reprend le nom du profil.</p>
-        <button class="btn sec block" id="exp">💾 Exporter un fichier JSON</button>
-        ${navigator.canShare ? '<button class="btn sec block" id="shr" style="margin-top:10px">📤 Envoyer (Drive, e-mail…)</button>' : ''}
-        <button class="btn sec block" id="impb" style="margin-top:10px">Importer un fichier JSON</button>
-      </details>
-      <h2 style="margin-top:18px">Code</h2><p class="hint">Un code peut débloquer des trouvailles ou des continents. Pense à faire une sauvegarde avant.</p>
-      <h2 style="margin-top:18px">Recommencer</h2><p class="hint">Efface toute la partie du profil actif : trouvailles, argent, équipe, grotte, sanctuaire, quiz et nom. Tes collections personnelles ne sont pas touchées.</p><button class="btn sec block" id="rst" style="color:#d1495b;margin-bottom:14px">🗑️ Réinitialiser le profil actif</button>
-      <div class="row"><input id="code" placeholder="Entrer un code" autocomplete="off" autocapitalize="off" style="flex:1;padding:12px;border-radius:12px;border:1px solid #cdbb98;font-size:16px"><button class="btn" id="codeb">Valider</button></div></main>`;
+        <p class="hint" style="margin-top:10px">Crée une nouvelle sauvegarde de la progression dans un fichier JSON dont tu choisis le nom.</p>
+        <button class="btn sec block" id="exp">Nouvelle sauvegarde JSON</button>
+      </details></main>`;
   $('#pchange').onclick = () => profilesSheet();
   $('#pdelete').onclick = () => deleteCurrentProfile();
-  $('#bknew').onclick = async () => { await createBackup(); await vSettings(); };
-  app.querySelectorAll('[data-over]').forEach(b => b.onclick = async () => { await overwriteBackup(b.dataset.over); await vSettings(); });
-  app.querySelectorAll('[data-load]').forEach(b => b.onclick = async () => { const ok = await loadBackup(b.dataset.load); if (ok) { location.hash = '#/'; route(); } else await vSettings(); });
-  $('#exp').onclick = () => exportSave(false);
-  const shb = $('#shr'); if (shb) shb.onclick = () => exportSave(true);
   $('#impb').onclick = () => $('#imp').click();
-  $('#rst').onclick = async () => {
-    if (!confirm('Réinitialiser TOUT le profil actif ? Les trouvailles, l’argent, l’équipe et le sanctuaire seront effacés (tes collections personnelles restent).')) return;
-    if (!confirm('Dernière confirmation : cette action est définitive. Continuer ?')) return;
-    for (const k of ['mine1', 'quiz1', 'prof1', 'bk1']) { try { localStorage.removeItem(k); } catch (_) {} }
-    await saveCurrentProfile();
-    toast('Profil réinitialisé'); setTimeout(() => { location.hash = '#/'; location.reload(); }, 400);
-  };
-  $('#codeb').onclick = () => { const v = $('#code').value.trim(); if (v.toLowerCase() === 'alexcadeau') return giftCode(); if (v.toLowerCase() === 'alexeuros') { const s = mload(); s.cash = (s.cash || 0) + 1000; msave(s); toast('💰 +1 000 € ! Tu as maintenant ' + Math.round(s.cash).toLocaleString('fr-FR') + ' €'); $('#code').value = ''; return; } if (SANC.cheat(v)) { toast('🔓 Tout est débloqué (trouvailles, continents, sanctuaire de test)'); $('#code').value = ''; } else toast('Code inconnu'); };
+  $('#exp').onclick = async () => { const ok = await exportSaveWithName(false); if (ok) await vSettings(); };
 }
-
 
 function giftCode() {
   const s = mload();
@@ -1047,14 +1067,32 @@ function giftCode() {
 }
 try { if (navigator.storage && navigator.storage.persist) navigator.storage.persist(); } catch (_) {}
 $('#imp').onchange = async e => {
-  const f = e.target.files[0]; if (!f) return;
+  const f = e.target.files[0];
+  if (!f) return;
   try {
     const d = JSON.parse(await f.text());
-    await restoreData(d);
-    await saveCurrentProfile();
-    toast('Import terminé'); route();
-  } catch (_) { toast('Fichier non reconnu'); }
-  e.target.value = '';
+    if (!d || d.app !== 'mes-collections') throw new Error('Sauvegarde non reconnue');
+    const profiles = await ensureProfiles();
+    const activeId = localStorage.getItem(ACTIVE_PROFILE_KEY);
+    const active = profiles.find(p => p.id === activeId);
+    const playerName = cleanProfileName(prof().name, active ? active.name : 'Explorateur');
+    const fileName = cleanJsonFileName(f.name, 'sauvegarde.json');
+    if (!confirm(`Charger « ${fileName} » dans le profil « ${playerName} » ? Les autres profils ne seront pas modifiés.`)) return;
+    profileTransition = true;
+    try {
+      if (exitSavePromise) await exitSavePromise;
+      await restoreData(d);
+      try { localStorage.setItem(PROFILE_FILE_KEY, fileName); } catch (_) {}
+      await saveCurrentProfile();
+    } finally {
+      profileTransition = false;
+    }
+    toast(`Fichier « ${fileName} » chargé`); route();
+  } catch (_) {
+    toast('Fichier non reconnu');
+  } finally {
+    e.target.value = '';
+  }
 };
 
 /* exploration */
