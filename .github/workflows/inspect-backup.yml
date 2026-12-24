@@ -14,26 +14,19 @@ jobs:
       - run: |
           python - <<'PY'
           from pathlib import Path
-          import re
           text = Path('index.html').read_text(encoding='utf-8')
-          pattern = re.compile(r'sauv|backup|export|import|joueur|player|utilisateur|user|localStorage|showSaveFilePicker|download', re.I)
-          matches = list(pattern.finditer(text))
-          out = [f'File length: {len(text)}; matches: {len(matches)}']
-          positions = []
-          for match in matches:
-              if any(abs(match.start() - pos) < 700 for pos in positions):
-                  continue
-              positions.append(match.start())
-              if len(positions) > 35:
-                  break
-              start = max(0, match.start() - 1200)
-              end = min(len(text), match.start() + 2500)
-              out.append(f'\n\n===== MATCH {match.group()!r} AT {match.start()} =====\n' + text[start:end])
+          terms = ['function mload', 'const mload', 'function msave', 'const msave', 'function idCard', 'const idCard', 'openDB()', 'function route', 'const route']
+          out = []
+          for term in terms:
+              start = text.find(term)
+              out.append(f'\n\n===== {term} AT {start} =====')
+              if start >= 0:
+                  out.append(text[max(0, start - 500):min(len(text), start + 4500)])
           Path('backup-inspect.txt').write_text('\n'.join(out), encoding='utf-8')
           PY
       - run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
           git add backup-inspect.txt
-          git commit -m "Inspect backup code" || echo "rien a committer"
+          git commit -m "Inspect profile initialization" || echo "rien a committer"
           git push
