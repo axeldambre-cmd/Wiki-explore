@@ -1,0 +1,6 @@
+OK: profiles and named backups applied
+Original index length: 1139408
+New index length: 1147096
+Index SHA256: 98c915f4580b06d2b3c456b62af214cb6b261d70006f524d0fedbbd995baf2c6
+Cache: collections-v52
+Temporary inspection file removed
