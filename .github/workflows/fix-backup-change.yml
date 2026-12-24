@@ -1,0 +1,32 @@
+name: Fix backup interactions
+on:
+  push:
+    paths:
+      - ".github/workflows/fix-backup-change.yml"
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  fix:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: echo 'ZnJvbSBwYXRobGliIGltcG9ydCBQYXRoCgpwYXRoID0gUGF0aCgnaW5kZXguaHRtbCcpCnMgPSBwYXRoLnJlYWRfdGV4dChlbmNvZGluZz0ndXRmLTgnKQpvcmlnaW5hbF9sZW5ndGggPSBsZW4ocykKCnJlcGxhY2VtZW50cyA9IFsKICAgICgKICAgICAgICAiYXN5bmMgZnVuY3Rpb24gY3JlYXRlQmFja3VwKCkge1xuICBhd2FpdCBlbnN1cmVQcm9maWxlcygpO1xuICBhd2FpdCBzYXZlQ3VycmVudFByb2ZpbGUoKTsiLAogICAgICAgICJhc3luYyBmdW5jdGlvbiBjcmVhdGVCYWNrdXAoKSB7XG4gIGF3YWl0IGVuc3VyZVByb2ZpbGVzKCk7XG4gIHRyeSB7IGxvY2FsU3RvcmFnZS5zZXRJdGVtKCdiazEnLCBTdHJpbmcoRGF0ZS5ub3coKSkpOyB9IGNhdGNoIChfKSB7fVxuICBhd2FpdCBzYXZlQ3VycmVudFByb2ZpbGUoKTsiLAogICAgICAgIDEsCiAgICApLAogICAgKAogICAgICAgICIgIGlmICghY29uZmlybShgUmVtcGxhY2VyIGxhIHNhdXZlZ2FyZGUgwqsgJHtyZWMubmFtZX0gwrsgcGFyIGzigJnDqXRhdCBhY3R1ZWwgP2ApKSByZXR1cm47XG4gIGF3YWl0IHNhdmVDdXJyZW50UHJvZmlsZSgpOyIsCiAgICAgICAgIiAgaWYgKCFjb25maXJtKGBSZW1wbGFjZXIgbGEgc2F1dmVnYXJkZSDCqyAke3JlYy5uYW1lfSDCuyBwYXIgbOKAmcOpdGF0IGFjdHVlbCA/YCkpIHJldHVybjtcbiAgdHJ5IHsgbG9jYWxTdG9yYWdlLnNldEl0ZW0oJ2JrMScsIFN0cmluZyhEYXRlLm5vdygpKSk7IH0gY2F0Y2ggKF8pIHt9XG4gIGF3YWl0IHNhdmVDdXJyZW50UHJvZmlsZSgpOyIsCiAgICAgICAgMSwKICAgICksCiAgICAoCiAgICAgICAgIiAgaWYgKCFyZWMgfHwgcmVjLnByb2ZpbGVJZCAhPT0gbG9jYWxTdG9yYWdlLmdldEl0ZW0oQUNUSVZFX1BST0ZJTEVfS0VZKSkgcmV0dXJuO1xuICBpZiAoIWNvbmZpcm0oYENoYXJnZXIgwqsgJHtyZWMubmFtZX0gwrsgPyBM4oCZw6l0YXQgYWN0dWVsIG5vbiBzYXV2ZWdhcmTDqSBzZXJhIHJlbXBsYWPDqS5gKSkgcmV0dXJuOyIsCiAgICAgICAgIiAgaWYgKCFyZWMgfHwgcmVjLnByb2ZpbGVJZCAhPT0gbG9jYWxTdG9yYWdlLmdldEl0ZW0oQUNUSVZFX1BST0ZJTEVfS0VZKSkgcmV0dXJuIGZhbHNlO1xuICBpZiAoIWNvbmZpcm0oYENoYXJnZXIgwqsgJHtyZWMubmFtZX0gwrsgPyBM4oCZw6l0YXQgYWN0dWVsIG5vbiBzYXV2ZWdhcmTDqSBzZXJhIHJlbXBsYWPDqS5gKSkgcmV0dXJuIGZhbHNlOyIsCiAgICAgICAgMSwKICAgICksCiAgICAoCiAgICAgICAgIiAgdG9hc3QoYFNhdXZlZ2FyZGUgwqsgJHtyZWMubmFtZX0gwrsgY2hhcmfDqWVgKTtcbn0iLAogICAgICAgICIgIHRvYXN0KGBTYXV2ZWdhcmRlIMKrICR7cmVjLm5hbWV9IMK7IGNoYXJnw6llYCk7XG4gIHJldHVybiB0cnVlO1xufSIsCiAgICAgICAgMSwKICAgICksCiAgICAoCiAgICAgICAgImFwcC5xdWVyeVNlbGVjdG9yQWxsKCdbZGF0YS1sb2FkXScpLmZvckVhY2goYiA9PiBiLm9uY2xpY2sgPSBhc3luYyAoKSA9PiB7IGF3YWl0IGxvYWRCYWNrdXAoYi5kYXRhc2V0LmxvYWQpOyBsb2NhdGlvbi5oYXNoID0gJyMvJzsgcm91dGUoKTsgfSk7IiwKICAgICAgICAiYXBwLnF1ZXJ5U2VsZWN0b3JBbGwoJ1tkYXRhLWxvYWRdJykuZm9yRWFjaChiID0+IGIub25jbGljayA9IGFzeW5jICgpID0+IHsgY29uc3Qgb2sgPSBhd2FpdCBsb2FkQmFja3VwKGIuZGF0YXNldC5sb2FkKTsgaWYgKG9rKSB7IGxvY2F0aW9uLmhhc2ggPSAnIy8nOyByb3V0ZSgpOyB9IGVsc2UgYXdhaXQgdlNldHRpbmdzKCk7IH0pOyIsCiAgICAgICAgMSwKICAgICksCiAgICAoCiAgICAgICAgIkxlIGZpY2hpZXIgc2UgcmVjaGFyZ2UgZGFucyBu4oCZaW1wb3J0ZSBxdWVsbGUgdmVyc2lvbi4iLAogICAgICAgICJSZXRyb3V2ZS1sYSBkYW5zIFLDqWdsYWdlcy4iLAogICAgICAgIDEsCiAgICApLAogICAgKAogICAgICAgICJjb25zdCBia2IgPSAkKCcjYmtiJyk7IGlmIChia2IpIGJrYi5vbmNsaWNrID0gYXN5bmMgKCkgPT4geyBhd2FpdCBleHBvcnRTYXZlKGZhbHNlKTsgYmtiLmNsb3Nlc3QoJy53dHh0JykucmVtb3ZlKCk7IH07IiwKICAgICAgICAiY29uc3QgYmtiID0gJCgnI2JrYicpOyBpZiAoYmtiKSBia2Iub25jbGljayA9IGFzeW5jICgpID0+IHsgYXdhaXQgY3JlYXRlQmFja3VwKCk7IGJrYi5jbG9zZXN0KCcud3R4dCcpLnJlbW92ZSgpOyB9OyIsCiAgICAgICAgMSwKICAgICksCl0KCmZvciBvbGQsIG5ldywgZXhwZWN0ZWQgaW4gcmVwbGFjZW1lbnRzOgogICAgY291bnQgPSBzLmNvdW50KG9sZCkKICAgIGlmIGNvdW50ICE9IGV4cGVjdGVkOgogICAgICAgIHJhaXNlIFN5c3RlbUV4aXQoZidFeHBlY3RlZCB7ZXhwZWN0ZWR9IG9jY3VycmVuY2UocyksIGZvdW5kIHtjb3VudH06IHtvbGRbOjEwMF0hcn0nKQogICAgcyA9IHMucmVwbGFjZShvbGQsIG5ldykKCnBhdGgud3JpdGVfdGV4dChzLCBlbmNvZGluZz0ndXRmLTgnKQpQYXRoKCdiYWNrdXAtZml4LWNoZWNrLnR4dCcpLndyaXRlX3RleHQoCiAgICAnT0s6IGJhY2t1cCBpbnRlcmFjdGlvbiBmaXhlcyBhcHBsaWVkXG4nCiAgICBmJ09yaWdpbmFsIGluZGV4IGxlbmd0aDoge29yaWdpbmFsX2xlbmd0aH1cbicKICAgIGYnTmV3IGluZGV4IGxlbmd0aDoge2xlbihzKX1cbicsCiAgICBlbmNvZGluZz0ndXRmLTgnLAopCg==' | base64 -d > /tmp/fix_backup.py
+      - run: python /tmp/fix_backup.py
+      - run: |
+          python - <<'PY'
+          from pathlib import Path
+          import re
+          text = Path('index.html').read_text(encoding='utf-8')
+          scripts = re.findall(r'<script>([\s\S]*?)</script>', text)
+          if not scripts:
+              raise RuntimeError('No script found')
+          Path('/tmp/wiki-app.js').write_text(max(scripts, key=len), encoding='utf-8')
+          PY
+          node --check /tmp/wiki-app.js
+      - run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add -A
+          git commit -m "Fix backup interactions"
+          git push
