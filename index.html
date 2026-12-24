@@ -760,6 +760,8 @@ async function vCEdit(id) {
 
 /* profils et sauvegardes nommées */
 const ACTIVE_PROFILE_KEY = 'activeProfile1';
+let profileTransition = false;
+let exitSavePromise = null;
 const cleanProfileName = (value, fallback = 'Explorateur') => {
   const name = String(value || '').replace(/[\\/:*?"<>|]/g, '').replace(/\s+/g, ' ').trim().slice(0, 32);
   return name || fallback;
@@ -821,47 +823,109 @@ async function saveCurrentProfile() {
   rec.emoji = p.emoji || rec.emoji;
   rec.photo = p.photo || '';
   rec.updated = Date.now();
+  if (localStorage.getItem(ACTIVE_PROFILE_KEY) !== id) return;
   await put('profiles', rec);
 }
 
 async function profilesSheet() {
   const profiles = await ensureProfiles();
   const activeId = localStorage.getItem(ACTIVE_PROFILE_KEY);
-  const bg = sheet(`<h2 style="margin-top:0">Profils</h2>
-    <p class="hint">Chaque profil a sa partie, ses collections et ses sauvegardes.</p>
-    <div>${profiles.map(p => `<button class="btn ${p.id === activeId ? '' : 'sec'} block" data-profile="${p.id}" style="margin-bottom:9px;text-align:left"><b>${esc(p.emoji || '🧭')} ${esc(p.name)}</b><br><small>${p.id === activeId ? 'Profil actif' : 'Utiliser ce profil'}</small></button>`).join('')}</div>
-    <label class="f" style="margin-top:14px"><span>Nom du nouveau profil</span><input id="npn" maxlength="24" placeholder="Ex. : Alex" autocomplete="off"></label>
+  const bg = sheet(`<h2 style="margin-top:0">Changer de profil</h2>
+    <p class="hint">Choisis un profil sauvegardé dans la liste. Sa partie et ses sauvegardes seront restaurées.</p>
+    <label class="f"><span>Profils sauvegardés</span><select id="profile-choice" style="width:100%;padding:12px;border-radius:12px;border:1px solid #cdbb98;font-size:16px;background:#fff">${profiles.map(p => `<option value="${esc(p.id)}" ${p.id === activeId ? 'selected' : ''}>${esc(p.name)}${p.id === activeId ? ' (profil actuel)' : ''}</option>`).join('')}</select></label>
+    <button class="btn block" id="profile-open" style="margin-top:10px">Ouvrir ce profil</button>
+    <h2 style="margin-top:20px">Nouveau profil</h2>
+    <label class="f"><span>Nom du nouveau profil</span><input id="npn" maxlength="24" placeholder="Ex. : Alex" autocomplete="off"></label>
     <button class="btn block" id="npcreate" style="margin-top:10px">Créer le profil</button>
     <button class="btn sec block" id="pedit" style="margin-top:10px">Modifier le profil actif</button>`);
-  bg.querySelectorAll('[data-profile]').forEach(b => b.onclick = async () => {
-    const id = b.dataset.profile;
+  const choice = bg.querySelector('#profile-choice');
+  const open = bg.querySelector('#profile-open');
+  const syncOpen = () => {
+    const current = choice.value === activeId;
+    open.disabled = current;
+    open.style.opacity = current ? '.55' : '1';
+  };
+  choice.onchange = syncOpen;
+  syncOpen();
+  open.onclick = async () => {
+    const id = choice.value;
     if (id === activeId) { bg.remove(); return; }
     const target = await get('profiles', id);
-    if (!target) return;
-    if (!confirm(`Passer au profil « ${target.name} » ?`)) return;
-    await saveCurrentProfile();
-    await restoreData(target.data);
-    localStorage.setItem(ACTIVE_PROFILE_KEY, id);
-    await saveCurrentProfile();
+    if (!target) return toast('Profil introuvable');
+    if (!confirm(`Passer au profil « ${target.name} » ? La partie actuelle sera sauvegardée avant le changement.`)) return;
+    profileTransition = true;
+    try {
+      if (exitSavePromise) await exitSavePromise;
+      await saveCurrentProfile();
+      await restoreData(target.data);
+      localStorage.setItem(ACTIVE_PROFILE_KEY, id);
+      await saveCurrentProfile();
+    } finally {
+      profileTransition = false;
+    }
     bg.remove(); toast(`Profil « ${target.name} » activé`); route();
-  });
+  };
   bg.querySelector('#npcreate').onclick = async () => {
     const input = bg.querySelector('#npn');
     const base = profileBaseName(input.value || prof().name);
     const names = profiles.map(p => p.name);
     let n = 1; while (names.includes(base + n)) n++;
     const name = base + n;
-    await saveCurrentProfile();
-    const id = uid(), now = Date.now();
-    const newProf = { name, emoji: '🧭', photo: '' };
-    const data = { app: 'mes-collections', version: 1, exported: new Date().toISOString(), collections: [], items: [], mine: null, prof: JSON.stringify(newProf), quiz: null, bk: null };
-    await put('profiles', { id, name, emoji: newProf.emoji, photo: '', created: now, updated: now, data });
-    await restoreData(data);
-    localStorage.setItem(ACTIVE_PROFILE_KEY, id);
+    profileTransition = true;
+    try {
+      if (exitSavePromise) await exitSavePromise;
+      await saveCurrentProfile();
+      const id = uid(), now = Date.now();
+      const newProf = { name, emoji: '🧭', photo: '' };
+      const data = { app: 'mes-collections', version: 1, exported: new Date().toISOString(), collections: [], items: [], mine: null, prof: JSON.stringify(newProf), quiz: null, bk: null };
+      await put('profiles', { id, name, emoji: newProf.emoji, photo: '', created: now, updated: now, data });
+      await restoreData(data);
+      localStorage.setItem(ACTIVE_PROFILE_KEY, id);
+    } finally {
+      profileTransition = false;
+    }
     bg.remove(); toast(`Profil « ${name} » créé`); route();
   };
   bg.querySelector('#pedit').onclick = () => { bg.remove(); profSheet(); };
 }
+
+async function deleteCurrentProfile() {
+  const profiles = await ensureProfiles();
+  if (profiles.length <= 1) return toast('Tu dois conserver au moins un profil');
+  const id = localStorage.getItem(ACTIVE_PROFILE_KEY);
+  const rec = await get('profiles', id);
+  if (!rec) return toast('Profil introuvable');
+  if (!confirm(`Supprimer le profil « ${rec.name} » et toutes ses sauvegardes nommées ?`)) return;
+  if (!confirm('Cette action est définitive. Veux-tu vraiment supprimer ce profil ?')) return;
+  const next = profiles.find(p => p.id !== id);
+  profileTransition = true;
+  try {
+    if (exitSavePromise) await exitSavePromise;
+    for (const b of await getAll('backups')) {
+      if (b.profileId === id) await del('backups', b.id);
+    }
+    await del('profiles', id);
+    await restoreData(next.data);
+    localStorage.setItem(ACTIVE_PROFILE_KEY, next.id);
+    await saveCurrentProfile();
+  } finally {
+    profileTransition = false;
+  }
+  toast(`Profil « ${rec.name} » supprimé`); route();
+}
+
+async function saveCurrentProfileOnExit() {
+  if (profileTransition || !localStorage.getItem(ACTIVE_PROFILE_KEY)) return;
+  if (!exitSavePromise) {
+    exitSavePromise = saveCurrentProfile().catch(() => {}).finally(() => { exitSavePromise = null; });
+  }
+  return exitSavePromise;
+}
+window.addEventListener('pagehide', () => { void saveCurrentProfileOnExit(); });
+document.addEventListener('visibilitychange', () => {
+  if (document.visibilityState === 'hidden') void saveCurrentProfileOnExit();
+});
+document.addEventListener('freeze', () => { void saveCurrentProfileOnExit(); });
 
 async function nextBackupName() {
   const activeId = localStorage.getItem(ACTIVE_PROFILE_KEY);
@@ -926,14 +990,16 @@ async function exportSave(share) {
 }
 
 async function vSettings() {
-  await ensureProfiles();
+  const profiles = await ensureProfiles();
   const cols = await getAll('collections'), items = await getAll('items');
   const activeId = localStorage.getItem(ACTIVE_PROFILE_KEY);
+  const activeProfile = profiles.find(p => p.id === activeId);
+  const playerName = cleanProfileName(prof().name, activeProfile ? activeProfile.name : 'Explorateur');
   const backups = (await getAll('backups')).filter(b => b.profileId === activeId).sort((a, b) => a.name.localeCompare(b.name, undefined, { numeric: true }));
   let est = '';
   try { const e = await navigator.storage.estimate(); est = ` · ~${(e.usage / 1048576).toFixed(1)} Mo utilisés`; } catch (_) {}
   app.innerHTML = header('Réglages', '#/') +
-    `<main><h2>Sauvegardes de ${esc(prof().name || 'ce profil')}</h2>
+    `<main><div class="wtxt" style="margin-bottom:16px"><h2 style="margin-top:0">Joueur : ${esc(playerName)}</h2><div class="row"><button class="btn sec" id="pchange" style="flex:1">Changer profil</button><button class="btn sec" id="pdelete" style="flex:1;color:#d1495b">Supprimer profil</button></div></div><h2>Sauvegardes de ${esc(playerName)}</h2>
       <p class="hint">${cols.length} collection(s), ${items.length} fiche(s)${est}. Choisis une sauvegarde pour la charger ou la remplacer. Les noms sont créés automatiquement.</p>
       <button class="btn block" id="bknew">💾 Nouvelle sauvegarde</button>
       <div style="margin-top:12px">${backups.length ? backups.map(b => `<div class="wtxt" style="margin-bottom:10px"><b>${esc(b.name)}</b><br><small>${new Date(b.updated).toLocaleDateString('fr-FR')} · ${new Date(b.updated).toLocaleTimeString('fr-FR', { hour: '2-digit', minute: '2-digit' })}</small><div class="row" style="margin-top:8px"><button class="btn sec" style="flex:1" data-load="${b.id}">Charger</button><button class="btn sec" style="flex:1" data-over="${b.id}">Remplacer</button></div></div>`).join('') : '<p class="hint">Aucune sauvegarde pour ce profil.</p>'}</div>
@@ -947,6 +1013,8 @@ async function vSettings() {
       <h2 style="margin-top:18px">Code</h2><p class="hint">Un code peut débloquer des trouvailles ou des continents. Pense à faire une sauvegarde avant.</p>
       <h2 style="margin-top:18px">Recommencer</h2><p class="hint">Efface toute la partie du profil actif : trouvailles, argent, équipe, grotte, sanctuaire, quiz et nom. Tes collections personnelles ne sont pas touchées.</p><button class="btn sec block" id="rst" style="color:#d1495b;margin-bottom:14px">🗑️ Réinitialiser le profil actif</button>
       <div class="row"><input id="code" placeholder="Entrer un code" autocomplete="off" autocapitalize="off" style="flex:1;padding:12px;border-radius:12px;border:1px solid #cdbb98;font-size:16px"><button class="btn" id="codeb">Valider</button></div></main>`;
+  $('#pchange').onclick = () => profilesSheet();
+  $('#pdelete').onclick = () => deleteCurrentProfile();
   $('#bknew').onclick = async () => { await createBackup(); await vSettings(); };
   app.querySelectorAll('[data-over]').forEach(b => b.onclick = async () => { await overwriteBackup(b.dataset.over); await vSettings(); });
   app.querySelectorAll('[data-load]').forEach(b => b.onclick = async () => { const ok = await loadBackup(b.dataset.load); if (ok) { location.hash = '#/'; route(); } else await vSettings(); });
