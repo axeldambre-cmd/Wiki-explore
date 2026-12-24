@@ -1,3 +1,0 @@
-OK: backup interaction fixes applied
-Original index length: 1147096
-New index length: 1147284
