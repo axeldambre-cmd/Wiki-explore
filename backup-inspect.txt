@@ -1,0 +1,1516 @@
+File length: 1139408; matches: 123
+
+
+===== MATCH 'import' AT 8873 =====
+5;margin-bottom:12px}
+.mapbox{position:relative;border-radius:16px;overflow:hidden;background:linear-gradient(#cfe9f4,#9fcfe4);touch-action:none;box-shadow:0 2px 8px rgba(0,0,0,.15)}
+.mapbox svg{display:block;width:100%;height:auto}
+.reg{cursor:pointer;transition:filter .15s}
+.reg:hover{filter:brightness(1.08)}
+.pbar{display:flex;align-items:center;gap:12px;width:100%;text-align:left;background:#fff;border:0;border-radius:var(--r);padding:10px 14px;margin-bottom:14px;box-shadow:0 1px 4px rgba(0,0,0,.1);cursor:pointer;font:inherit;color:inherit}
+.idc{background:linear-gradient(145deg,#33507a,#1d2c4a);color:#fff;border-radius:var(--r);padding:12px 14px;margin-bottom:14px;box-shadow:0 2px 8px rgba(0,0,0,.25);cursor:pointer}
+.idtop{display:flex;align-items:center;gap:12px}.idav{width:58px;height:58px;font-size:32px;flex:none;border:2px solid #f3d98a}
+.idtx{flex:1;min-width:0}.idtx small{display:block;color:#c9d6ee;font-size:12px}.idtx b{display:block;font-size:16px;margin:1px 0 4px}
+.idbar{height:7px;border-radius:4px;background:rgba(255,255,255,.2);overflow:hidden}.idbar i{display:block;height:100%;background:linear-gradient(90deg,#f3d98a,#e8a030)}
+.idnx{margin-top:3px;font-size:11px!important}
+.idcmp{flex:none;text-align:center;width:92px;margin:-6px -6px -4px 0}.idcmp small{font-size:10.5px;line-height:1.15;color:#f3d98a}.idcmp span{color:#f3d98a}
+.idst{display:flex;justify-content:space-between;margin:10px 0 8px;text-align:center;background:rgba(255,255,255,.1);border-radius:10px;padding:6px 4px}.idst div{flex:1}.idst b{display:block;font-size:16px}.idst small{font-size:10.5px;color:#c9d6ee}
+.idm{display:flex;gap:4px;justify-content:center;flex-wrap:wrap;font-size:17px}.idm span{background:rgba(255,255,255,.15);border-radius:50%;width:28px;height:28px;display:flex;align-items:center;justify-content:center}.idm span.off{filter:grayscale(1);opacity:.35}
+.pbar b{display:block;font-size:17px}.pbar small{color:var(--mute);font-size:12.5px}
+.av{display:inline-flex;align-items:center;justify-content:center;width:46px;height:46px;border-radius:50%;background:#e9e4d6 center/cover;font-size:26px;flex:none}
+.av.big{width:84px;height:84px;font-size:46px}
+.tiles{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.tile{display:flex;flex-direction:column;gap:2px;padding:12px 14px;border-radius:var(--r);color:#fff;box-shadow:0 2px 8px rgba(0,0,0,.15)}
+.tile .te{font-size:30px;line-height:1.1}.tile b{font-size:17px}.tile small{opacity:.9;font-size:12.5px}
+.room{margin:18px 0 8px;font-size:16px;display:flex;justify-content:space-between;align-items:baseline}
+details.tx{margin:6px 0;border-left:3px solid var(--line,#ddd);padding-left:8px}details.tx>summary{cursor:pointer;list-style:none;display:flex;justify-content:space-between;align-items:baseline;padding:8px 4px;font-weight:700}details.tx>summary::-webkit-details-marker{display:none}details.tx>summary::before{content:'▸';margin-right:6px;transition:transform .15s}details.tx[open]>summary::before{transform:rotate(90deg)}details.tx>summary>span{flex:1}details.tx>summary small{color:var(--mute);font-weight:400}details.tx0>summary{font-size:17px}details.tx1>summary{font-size:15px}details.tx2>summary{font-size:14px;font-weight:600}details.tx.done>summary small{color:#2e9e5b;font-weight:700}
+.room small{color:var(--mute);font-size:13px;font-weight:500}
+.cashbar{display:flex;justify-content:space-between;align-items:center;background:#fff7e0;border-radius:var(--r);padding:10px 14px;margin-bottom:10px;font-size:17px}
+.pt{width:100%;border-collapse:collapse;font-size:14px;margin-top:6px}
+.pt td{padding:7px 4px;border-bottom:1px solid var(--line);vertical-align:top}
+.pt tr:last-child td{border:0}
+.pt td:fi
+
+
+===== MATCH 'import' AT 13334 =====
+ght:1.25;text-align:center}
+.dcell{transform-box:fill-box;transform-origin:center}
+.dani{animation:hop .5s ease-in-out infinite alternate}@keyframes hop{to{transform:translateY(-4px)}}.dcell.tap{animation:tapk .14s ease-out}
+@keyframes tapk{0%{transform:scale(.93)}100%{transform:scale(1)}}
+.res .emo{font-size:70px}
+.mc b{display:block;font-size:13px;line-height:1.15;word-break:break-word}
+.mc small{display:block;color:var(--mute);font-size:12px}
+.mc.lock{opacity:.55}
+.cabpy{position:relative;margin:10px auto;max-width:360px;padding:14px 0 10px}
+.cabpy>svg{position:absolute;inset:0;width:100%;height:100%}
+.cabrow{position:relative;display:flex;justify-content:center;gap:6px;margin-bottom:8px}
+.niche{width:var(--ns,58px);height:var(--ns,58px);border-radius:12px;border:3px dashed #b79b64;background:rgba(255,255,255,.7);font-size:22px;color:#a78b52;display:flex;align-items:center;justify-content:center;padding:0;cursor:pointer;overflow:hidden}
+.niche.on{border-style:solid;background:#fffaf0;box-shadow:0 2px 6px rgba(0,0,0,.25)}
+.niche .emo{font-size:30px;line-height:1}.niche svg{width:calc(var(--ns,58px)*.69);height:calc(var(--ns,58px)*.69)}.niche .s3d{width:calc(var(--ns,58px) - 8px)!important;height:calc(var(--ns,58px) - 8px)!important}.s3d canvas{pointer-events:none}.s3di canvas{pointer-events:auto}
+.mc.lock svg{filter:grayscale(1) brightness(.7)}
+.res{border-radius:20px;padding:22px 16px;color:#fff;text-align:center;margin-bottom:14px;box-shadow:0 4px 16px rgba(0,0,0,.25)}
+.res svg{width:44%;height:auto;filter:drop-shadow(0 4px 6px rgba(0,0,0,.35))}
+.res h2{margin:10px 0 4px;color:#fff;font-size:26px;text-transform:none;letter-spacing:0}
+.mrow{display:flex;align-items:center;gap:8px;padding:8px 0;border-bottom:1px solid var(--line)}
+.mrow input{width:96px;padding:8px}
+.mrow:last-child{border:0}
+.mn{flex:none;width:36px;height:36px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-weight:700;color:#fff;font-size:15px}
+.src{font-size:13px;color:var(--mute);margin:0 0 16px}
+.src a{text-decoration:underline}
+.reci{margin:0;padding-left:20px;line-height:1.5}.reci li{margin-bottom:4px}
+</style>
+</head>
+<body>
+<div id="app"></div>
+<input type="file" id="cam" accept="image/*" capture="environment" hidden>
+<input type="file" id="gal" accept="image/*" multiple hidden>
+<input type="file" id="imp" accept="application/json,.json" hidden>
+<script>
+'use strict';
+/* ---------- utilitaires ---------- */
+const $ = (s, e = document) => e.querySelector(s);
+const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const uid = () => (crypto.randomUUID ? crypto.randomUUID() : Date.now().toString(36) + Math.random().toString(36).slice(2, 9));
+const app = $('#app');
+
+/* ---------- icônes (dessinées ici, libres de droits) ---------- */
+const ICONS = {
+  galet:  c => `<path d="M6 40c0-13 12-23 27-23s25 9 25 21-11 14-26 14S6 51 6 40z" fill="${c}"/><path d="M14 34c4-9 15-13 24-10" stroke="#fff" stroke-opacity=".5" stroke-width="3.5" fill="none" stroke-linecap="round"/><path d="M12 46c10 6 28 6 42-2" stroke="#000" stroke-opacity=".15" stroke-width="3" fill="none" stroke-linecap="round"/>`,
+  roche:  c => `<path d="M5 48l8-21 15-11 17 4 13 15-4 15-15 6-23-2z" fill="${c}"/><path d="M13 27l15 11 17-16M28 38l6 18" stroke="#000" stroke-opacity=".28" stroke-width="2" fill="none"/><path d="M13 27l15-11 17 4-17 18z" fill="#fff" fill-opacity=".28"/>`,
+  cristal:c => `<path d="M24 56V24l7-16 7 16v32z" fill="${c}"/><path d="M8 56V36l6-11 6 11v20z" fill="${c}" fill-opacity=".8"/><path d="M42 56V38l6-11 6 11v18z" fill="${c}" fill-opacity=".8"/><path d="M31 8v48M24 24l14 0" stroke=
+
+
+===== MATCH 'localStorage' AT 32670 =====
+(const c of cand) { const pg = byN[rd[c] || c]; if (pg && wikiOk(pg, sfx)) return wikiRes(pg); }
+  if (depth) return null;
+  name = full;
+  /* homonyme, page d’homonymie ou mauvais thème : on cherche parmi plusieurs résultats et on garde le premier du bon thème */
+  const s = await wq({ action: 'query', list: 'search', srsearch: q || (name + ' ' + sfx), srlimit: 6 });
+  const ts = ((s.query && s.query.search) || []).map(x => x.title).filter(t => t !== name);
+  if (!ts.length) return null;
+  const d2 = await wq({ ...P, titles: ts.join('|') });
+  const byT = {}; for (const p of Object.values((d2.query && d2.query.pages) || {})) byT[p.title] = p;
+  const norm2 = {}; for (const n of (d2.query && d2.query.redirects) || []) norm2[n.from] = n.to;
+  const words = s => norm(s).split(/[^a-z0-9]+/).filter(w => w.length > 2), nw = words(name);
+  const score = t => { const tw = words(t); return nw.filter(w => tw.includes(w)).length / nw.length - Math.max(0, tw.length - nw.length) * 0.05; };
+  ts.sort((a, b) => score(b) - score(a));
+  for (const t of ts) { const p = byT[norm2[t] || t]; if (p && wikiOk(p, sfx)) return wikiRes(p); }
+  return null;
+}
+const cacheGet = k => { try { return JSON.parse(localStorage.getItem('wiki:' + k)); } catch (_) { return null; } };
+const cacheSet = (k, v) => { try { localStorage.setItem('wiki:' + k, JSON.stringify(v)); } catch (_) {} };
+
+/* ---------- base de données locale (IndexedDB) ---------- */
+let db;
+const rq = r => new Promise((res, rej) => { r.onsuccess = () => res(r.result); r.onerror = () => rej(r.error); });
+const S = (n, m = 'readonly') => db.transaction(n, m).objectStore(n);
+const getAll = n => rq(S(n).getAll());
+const get = (n, k) => rq(S(n).get(k));
+const put = (n, o) => rq(S(n, 'readwrite').put(o));
+const del = (n, k) => rq(S(n, 'readwrite').delete(k));
+function openDB() {
+  return new Promise((res, rej) => {
+    const r = indexedDB.open('mes-collections', 1);
+    r.onupgradeneeded = () => {
+      r.result.createObjectStore('collections', { keyPath: 'id' });
+      r.result.createObjectStore('items', { keyPath: 'id' });
+    };
+    r.onsuccess = () => { db = r.result; res(); };
+    r.onerror = () => rej(r.error);
+  });
+}
+
+/* ---------- aides ---------- */
+function toast(t) { const d = document.createElement('div'); d.className = 'toast'; d.textContent = t; document.body.appendChild(d); setTimeout(() => d.remove(), 2200); }
+function fmt(f, v) {
+  if (v === undefined || v === null || v === '') return '';
+  if (f.type === 'date') { const d = new Date(v + 'T12:00:00'); return isNaN(d) ? v : d.toLocaleDateString('fr-FR', { day: 'numeric', month: 'long', year: 'numeric' }); }
+  if (f.type === 'yesno') return v === 'oui' ? 'Oui' : 'Non';
+  return String(v);
+}
+function titleOf(c, it) {
+  for (const f of c.fields) if ((f.type === 'text') && it.values[f.id]) return it.values[f.id];
+  for (const f of c.fields) if (it.values[f.id]) return fmt(f, it.values[f.id]);
+  return 'Sans nom';
+}
+function subOf(c, it) {
+  const out = []; let skipped = false;
+  for (const f of c.fields) {
+    const v = it.values[f.id]; if (!v || f.type === 'color' || f.type === 'longtext') continue;
+    if (!skipped && f.type === 'text') { skipped = true; continue; }
+    out.push(fmt(f, v)); if (out.length === 2) break;
+  }
+  return out.join(' · ');
+}
+function header(title, back, extra = '') {
+  return `<header class="top">${back ? `<a class="ib" href="${back}" aria-label="Retour">←</a>` : ''}<h1>${esc(title)}</h1>${extra}</header>`;
+}
+async function resize(file, max = 1200, q = 0.82) {
+  const url = URL.createObjectURL(file);
+  try {
+    const img = new Image(); img.src = url; await img.decode();
+    const k = Math.min(1, max / Math.max(img.
+
+
+===== MATCH 'localStorage' AT 36210 =====
+{
+  const url = URL.createObjectURL(file);
+  try {
+    const img = new Image(); img.src = url; await img.decode();
+    const k = Math.min(1, max / Math.max(img.naturalWidth, img.naturalHeight));
+    const cv = document.createElement('canvas');
+    cv.width = Math.round(img.naturalWidth * k); cv.height = Math.round(img.naturalHeight * k);
+    cv.getContext('2d').drawImage(img, 0, 0, cv.width, cv.height);
+    return cv.toDataURL('image/jpeg', q);
+  } finally { URL.revokeObjectURL(url); }
+}
+function sheet(html) {
+  const bg = document.createElement('div'); bg.className = 'sheetbg';
+  bg.innerHTML = `<div class="sheet">${html}</div>`;
+  bg.addEventListener('click', e => { if (e.target === bg) bg.remove(); });
+  document.body.appendChild(bg); return bg;
+}
+function viewer(src) {
+  const v = document.createElement('div'); v.className = 'viewer'; v.innerHTML = `<img src="${src}" alt="">`;
+  v.onclick = () => v.remove(); document.body.appendChild(v);
+}
+
+/* ---------- vues ---------- */
+/* ===================== PROFIL, ACCUEIL, QUIZ ===================== */
+const AVATARS = ['⛏️','🦖','🧙','🧑‍🚀','🦊','🐉','🧑‍🔬','🦉','🐺','🧗','🏴‍☠️','🤠','🦕','💎','🌋','🧭'];
+const prof = () => { try { return JSON.parse(localStorage.getItem('prof1') || 'null') || {}; } catch (_) { return {}; } };
+const profSave = p => { try { localStorage.setItem('prof1', JSON.stringify(p)); } catch (_) {} };
+const avatarHtml = (p, cls = 'av') => p.photo ? `<span class="${cls}" style="background-image:url(${p.photo})"></span>` : `<span class="${cls}">${esc(p.emoji || '⛏️')}</span>`;
+function profSheet() {
+  const p = prof(); let emoji = p.emoji || '⛏️', photo = p.photo || '';
+  const bg = sheet(`<h2 style="margin-top:0">Mon explorateur</h2>
+    <label class="f"><span>Nom de l’explorateur</span><input id="pn" maxlength="24" placeholder="Ex. : Indiana" value="${esc(p.name || '')}"></label>
+    <div class="hint" style="margin-bottom:4px"><b>Avatar</b></div>
+    <div style="text-align:center;margin-bottom:8px" id="pav"></div>
+    <div class="chips" id="pem">${AVATARS.map(e => `<button class="chip" data-e="${e}" style="font-size:22px;padding:4px 10px">${e}</button>`).join('')}</div>
+    <div class="row" style="margin-top:8px"><button class="btn sec" style="flex:1" id="pph">📷 Ma photo</button><button class="btn sec" id="prm">Retirer la photo</button></div>
+    <input type="file" id="pfile" accept="image/*" hidden>
+    <button class="btn block" id="psv" style="margin-top:14px">Enregistrer</button>`);
+  const draw = () => { bg.querySelector('#pav').innerHTML = avatarHtml({ emoji, photo }, 'av big'); bg.querySelectorAll('[data-e]').forEach(b => b.classList.toggle('on', !photo && b.dataset.e === emoji)); };
+  draw();
+  bg.querySelectorAll('[data-e]').forEach(b => b.onclick = () => { emoji = b.dataset.e; photo = ''; draw(); });
+  bg.querySelector('#pph').onclick = () => bg.querySelector('#pfile').click();
+  bg.querySelector('#pfile').onchange = async e => { const f = e.target.files[0]; if (!f) return; try { photo = await resize(f, 200, 0.8); draw(); } catch (_) { toast('Photo illisible'); } };
+  bg.querySelector('#prm').onclick = () => { photo = ''; draw(); };
+  bg.querySelector('#psv').onclick = () => { profSave({ name: bg.querySelector('#pn').value.trim(), emoji, photo }); bg.remove(); route(); };
+}
+
+/* ===== v46 : carte d'identité d'explorateur ===== */
+const LVL = [[0, 'Apprenti explorateur', '🌱'], [25, 'Prospecteur', '⛏️'], [100, 'Chercheur de trésors', '🔍'], [250, 'Aventurier', '🧭'], [500, 'Explorateur confirmé', '🏕️'], [900, 'Maître explorateur', '🏅'], [1400, 'Grand naturaliste', '🦉'], [2000, 'Légende vivante', '👑']];
+function idStats(s) {
+  const all = MINE.concat(FANT), total = all.length, 
+
+
+===== MATCH 'localStorage' AT 44689 =====
+st[m.n]).length, fm = MUSEUM.filter(m => s.first[m.n]).length;
+  const cards = cols.map(c => {
+    const n = items.filter(i => i.cid === c.id).length;
+    return `<a class="coll" href="#/c/${c.id}" style="background:${bgCss(c.bg)}">${svg(c.icon, c.color, 'ic')}<b>${esc(c.name)}</b><small>${n} élément${n > 1 ? 's' : ''}</small></a>`;
+  }).join('');
+  try { const st = idStats(s); let ch = false; if (s.lvl == null) { s.lvl = st.li; s.mdl = st.medals.filter(m => m[3]).map(m => m[1]); ch = true; } else { if (st.li > s.lvl) { jlog(s, st.lv[2], 'Nouveau niveau ' + (st.li + 1) + ' : ' + st.lv[1]); s.lvl = st.li; ch = true; } st.medals.filter(m => m[3] && !s.mdl.includes(m[1])).forEach(m => { jlog(s, m[0], 'Médaille obtenue : ' + m[1]); s.mdl.push(m[1]); ch = true; }); } if (ch) msave(s); } catch (e) { console.warn('lvl', e); }
+  const tile = (h, e, t, sub, g) => `<a class="tile" href="${h}" style="background:linear-gradient(145deg,${g[0]},${g[1]})"><span class="te">${e}</span><b>${t}</b><small>${sub}</small></a>`;
+  app.innerHTML = header('Mes collections', '', `<a class="ib" href="#/settings" aria-label="Réglages">⚙</a>`) + `<main>
+    ${idCard(s, p)}
+    ${(() => { let b = 0; try { b = +localStorage.getItem('bk1') || 0; } catch (_) {} return (Object.keys(s.first).length >= 3 || items.length) && (!b || Date.now() - b > 7 * 864e5) ? `<div class="wtxt" style="background:#fff3cd;display:flex;gap:10px;align-items:center"><span style="flex:1">💾 <b>Sauvegarde ta partie</b><br><small>${b ? 'Dernière : ' + new Date(b).toLocaleDateString('fr-FR') : 'Jamais sauvegardée'}. Le fichier se recharge dans n’importe quelle version.</small></span><button class="btn" id="bkb">Sauvegarder</button></div>` : ''; })()}
+    <div class="tiles">
+      ${tile('#/mine', '🧭', 'Exploration', 'Mines, fouilles, nature et creusage', ['#8a5a2b', '#2b1d10'])}
+      ${tile('#/explore/home', '🔎', 'Découverte', 'Minéraux et Wikipédia', ['#4c76b0', '#24406a'])}
+      ${tile('#/mine/dig', '⛏️', 'Creuser en direct', 'Pioche, animaux, insectes, arbres', ['#9a6b3a', '#3a2412'])}
+      ${tile('#/mine/cave', '🔦', 'Grotte', 'Torche, fouet et trésors', ['#3a3550', '#0d0b14'])}
+      ${tile('#/mine/museum', '🏛️', 'Musée', fm + ' / ' + MUSEUM.length + ' pièces', ['#a8486a', '#5e2439'])}
+      ${tile('#/mine/refinery', '🏭', 'Raffinerie', 'Transformer tes minerais', ['#c26a2e', '#5e2e12'])}
+      ${tile('#/mine/cabinet', '🏺', 'Cabinet', cabInfo(s).n + ' / ' + cabN(s) + ' pièces exposées', ['#8c6a3a', '#3d2a14'])}
+      ${tile('#/mine/sanctuary', '🦌', 'Sanctuaire', (s.sanc ? s.sanc.an.length : 0) + ' animaux · ' + (s.sanc ? s.sanc.pl.length : 0) + ' / ' + SANC.PL + ' plantes' + (s.sanc && s.sanc.hurt.length ? ' · 🩹 ' + s.sanc.hurt.length : ''), ['#5f9a4a', '#244a2a'])}
+      ${tile('#/mine/run', '🏃', 'Aventure de côté', s.runBest ? 'Record : ' + s.runBest + ' m' : 'Cours, vole ou nage pour explorer', ['#2f7a8a', '#163a4a'])}
+      ${tile('#/mine/journal', '📔', 'Journal de bord', (s.jr ? s.jr.length : 0) + ' entrée' + ((s.jr || []).length > 1 ? 's' : ''), ['#6a5a3a', '#2e2616'])}
+      ${tile('#/mine/alchemist', '⚗️', 'Alchimiste', 'Donne vie aux créatures légendaires', ['#7b3fb0', '#2a1450'])}
+      ${tile('#/mine/fantastic', '🐉', 'Animaux fantastiques', FANT.filter(m => s.fant && s.fant.made && s.fant.made[m.n]).length + ' / ' + FANT_N + ' créés', ['#9a4a8a', '#3a1440'])}
+      ${tile('#/mine/savane', '🦁', 'Savane', 'Fais survivre un animal', ['#c9a24a', '#6e4a14'])}
+      ${tile('#/mine/geo', '🌍', 'Géographie', 'Touche le bon pays sur la carte', ['#3d7a9a', '#1f3d52'])}
+      ${tile('#/mine/trade', '🤝', 'Échanges', 'Offrir un cadeau par QR code', ['#b5733a', '#5a3314'])}
+      ${tile('#/q
+
+
+===== MATCH 'user' AT 45476 =====
+s); } catch (e) { console.warn('lvl', e); }
+  const tile = (h, e, t, sub, g) => `<a class="tile" href="${h}" style="background:linear-gradient(145deg,${g[0]},${g[1]})"><span class="te">${e}</span><b>${t}</b><small>${sub}</small></a>`;
+  app.innerHTML = header('Mes collections', '', `<a class="ib" href="#/settings" aria-label="Réglages">⚙</a>`) + `<main>
+    ${idCard(s, p)}
+    ${(() => { let b = 0; try { b = +localStorage.getItem('bk1') || 0; } catch (_) {} return (Object.keys(s.first).length >= 3 || items.length) && (!b || Date.now() - b > 7 * 864e5) ? `<div class="wtxt" style="background:#fff3cd;display:flex;gap:10px;align-items:center"><span style="flex:1">💾 <b>Sauvegarde ta partie</b><br><small>${b ? 'Dernière : ' + new Date(b).toLocaleDateString('fr-FR') : 'Jamais sauvegardée'}. Le fichier se recharge dans n’importe quelle version.</small></span><button class="btn" id="bkb">Sauvegarder</button></div>` : ''; })()}
+    <div class="tiles">
+      ${tile('#/mine', '🧭', 'Exploration', 'Mines, fouilles, nature et creusage', ['#8a5a2b', '#2b1d10'])}
+      ${tile('#/explore/home', '🔎', 'Découverte', 'Minéraux et Wikipédia', ['#4c76b0', '#24406a'])}
+      ${tile('#/mine/dig', '⛏️', 'Creuser en direct', 'Pioche, animaux, insectes, arbres', ['#9a6b3a', '#3a2412'])}
+      ${tile('#/mine/cave', '🔦', 'Grotte', 'Torche, fouet et trésors', ['#3a3550', '#0d0b14'])}
+      ${tile('#/mine/museum', '🏛️', 'Musée', fm + ' / ' + MUSEUM.length + ' pièces', ['#a8486a', '#5e2439'])}
+      ${tile('#/mine/refinery', '🏭', 'Raffinerie', 'Transformer tes minerais', ['#c26a2e', '#5e2e12'])}
+      ${tile('#/mine/cabinet', '🏺', 'Cabinet', cabInfo(s).n + ' / ' + cabN(s) + ' pièces exposées', ['#8c6a3a', '#3d2a14'])}
+      ${tile('#/mine/sanctuary', '🦌', 'Sanctuaire', (s.sanc ? s.sanc.an.length : 0) + ' animaux · ' + (s.sanc ? s.sanc.pl.length : 0) + ' / ' + SANC.PL + ' plantes' + (s.sanc && s.sanc.hurt.length ? ' · 🩹 ' + s.sanc.hurt.length : ''), ['#5f9a4a', '#244a2a'])}
+      ${tile('#/mine/run', '🏃', 'Aventure de côté', s.runBest ? 'Record : ' + s.runBest + ' m' : 'Cours, vole ou nage pour explorer', ['#2f7a8a', '#163a4a'])}
+      ${tile('#/mine/journal', '📔', 'Journal de bord', (s.jr ? s.jr.length : 0) + ' entrée' + ((s.jr || []).length > 1 ? 's' : ''), ['#6a5a3a', '#2e2616'])}
+      ${tile('#/mine/alchemist', '⚗️', 'Alchimiste', 'Donne vie aux créatures légendaires', ['#7b3fb0', '#2a1450'])}
+      ${tile('#/mine/fantastic', '🐉', 'Animaux fantastiques', FANT.filter(m => s.fant && s.fant.made && s.fant.made[m.n]).length + ' / ' + FANT_N + ' créés', ['#9a4a8a', '#3a1440'])}
+      ${tile('#/mine/savane', '🦁', 'Savane', 'Fais survivre un animal', ['#c9a24a', '#6e4a14'])}
+      ${tile('#/mine/geo', '🌍', 'Géographie', 'Touche le bon pays sur la carte', ['#3d7a9a', '#1f3d52'])}
+      ${tile('#/mine/trade', '🤝', 'Échanges', 'Offrir un cadeau par QR code', ['#b5733a', '#5a3314'])}
+      ${tile('#/quiz', '🧠', 'Quiz', 'Reconnaître les trouvailles', ['#7a62b8', '#392e5e'])}
+      ${tile('#/mine/market', '🏪', 'Marché', 'Échanger et vendre', ['#d49a35', '#8a5a14'])}
+      ${tile('#/mine/tools', '🔧', 'Atelier', 'Améliorer les outils', ['#5a5f66', '#1e2124'])}
+      ${tile('#/mine/sell', '💰', fmtEur(s.cash), '🏛️ +' + fmtEur(museumRate(s) / 4) + ' toutes les 6 h', ['#33a0a0', '#165757'])}
+    </div>
+    <h2 style="margin:20px 0 10px">Mes collections</h2>
+    <div class="coll-grid"><a class="coll" href="#/mine/box" style="background:linear-gradient(145deg,#3f6b57,#1f3a2e)"><span style="font-size:46px;position:absolute;right:10px;bottom:6px">🎒</span><b>Entrepôt</b><small>${fs} espèce${fs > 1 ? 's' : ''}</small></a><a class="coll" href="#/countries" style="background:linear-gradie
+
+
+===== MATCH 'export' AT 50519 =====
+ef="#/library" style="background:linear-gradient(145deg,#7a4a1a,#33200c)"><span style="font-size:46px;position:absolute;right:10px;bottom:6px">📚</span><b>Bibliothèque</b><small>${LIBRARY.filter(m => s.first[m.n]).length} / ${LIBRARY.length}</small></a><a class="coll" href="#/music" style="background:linear-gradient(145deg,#5b4aa8,#251d52)"><span style="font-size:46px;position:absolute;right:10px;bottom:6px">🎻</span><b>Conservatoire</b><small>${MUSIC_ITEMS.filter(m => s.first[m.n]).length} / ${MUSIC_ITEMS.length}</small></a><a class=\"coll\" href=\"#/recipes\" style=\"background:linear-gradient(145deg,#c2693a,#5a2a12)\"><span style=\"font-size:46px;position:absolute;right:10px;bottom:6px\">🍲</span><b>Livre de recettes</b><small>${RECIPES.filter(m => s.first[m.n]).length} / ${RECIPES.length}</small></a></div>
+    <h2 style="margin:20px 0 10px">Mes collections perso</h2>
+    <div class="coll-grid">${cards}<a class="coll add" href="#/cedit/new"><span>+</span>Nouvelle collection</a></div></main>`;
+  $('#pb').onclick = profSheet; const idm = $('#idm'); if (idm) idm.onclick = e => { e.stopPropagation(); medalSheet(s); };
+  const bkb = $('#bkb'); if (bkb) bkb.onclick = async () => { await exportSave(false); bkb.closest('.wtxt').remove(); };
+}
+const QK = 'quiz1';
+const qload = () => { try { return JSON.parse(localStorage.getItem(QK) || 'null') || { best: {} }; } catch (_) { return { best: {} }; } };
+const shuffle = a => { a = a.slice(); for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; };
+let quiz = null;
+function vQuiz() {
+  const s = mload(), q = qload(), p = prof();
+  const nm = STONES.filter(m => s.first[m.n]).length, nu = MUSEUM.filter(m => s.first[m.n]).length, NAT = MINE.filter(m => m.nat), nn = NAT.filter(m => s.first[m.n]).length;
+  const modes = [['min', '💎 Minéraux et roches', nm, STONES], ['mus', '🏺 Fossiles et archéologie', nu, MUSEUM], ['nat', '🐾 Animaux et plantes', nn, NAT], ['all', '🎲 Tout mélangé', nm + nu + nn, MINE]];
+  quiz = null;
+  app.innerHTML = header('🧠 Quiz', '#/') + `<main>
+    <div class="wtxt">${p.name ? esc(p.name) + ', t' : 'T'}este tes connaissances : 10 questions à choix multiple, uniquement sur ce que tu as déjà trouvé. Indice : l’icône, la couleur, la rareté et une description.</div>
+    <a class="btn block" href="#/quiz/know" style="margin-bottom:10px;background:linear-gradient(145deg,#d1495b,#7a2335)">🧐 Connais-tu bien… ?<br><small style="opacity:.9">Une question tirée de Wikipédia sur un élément au hasard · gagne de l’XP pour tes explorateurs</small></a>
+    ${modes.map(([k, l, n]) => `<button class="btn ${n >= 4 ? '' : 'sec'} block" data-q="${k}" style="margin-bottom:10px" ${n >= 4 ? '' : 'disabled'}>${l}<br><small style="opacity:.85">${n >= 4 ? n + ' trouvailles · meilleur score : ' + (q.best[k] != null ? q.best[k] + ' / 10' : '—') : 'Trouve-en au moins 4 pour jouer'}</small></button>`).join('')}</main>`;
+  app.querySelectorAll('[data-q]').forEach(b => b.onclick = () => {
+    const mode = b.dataset.q, pool = modes.find(m => m[0] === mode)[3];
+    const known = shuffle(pool.filter(m => s.first[m.n])).slice(0, 10);
+    quiz = { mode, i: 0, score: 0, qs: known.map(m => {
+      const same = pool.filter(x => x.n !== m.n && x.cat === m.cat), other = pool.filter(x => x.n !== m.n);
+      const pref = shuffle(same.filter(x => s.first[x.n])).concat(shuffle(same.filter(x => !s.first[x.n])), shuffle(other));
+      const opts = []; for (const x of pref) { if (opts.length >= 3) break; if (!opts.includes(x)) opts.push(x); }
+      return { m, opts: shuffle([m, ...opts]) };
+    }) };
+    qStep();
+  });
+}
+function qStep() {
+  const Q = quiz
+
+
+===== MATCH 'localStorage' AT 54666 =====
+x">${rarBadge(m.r)}</div><p style="margin:8px 0 0;font-size:13px">${esc(m.cat)}${regs ? ' · ' + esc(regs) : ''}</p></div>
+    <div class="wtxt"><b>Qu’est-ce que c’est ?</b><br>${mask(m.note)}</div>
+    <div id="qo">${opts.map((o, k) => `<button class="btn sec block" data-k="${k}" style="margin-bottom:8px;text-align:left">${esc(o.n)}</button>`).join('')}</div>
+    <div id="qf"></div></main>`;
+  app.querySelectorAll('[data-k]').forEach(b => b.onclick = () => {
+    const ok = opts[+b.dataset.k] === m; if (ok) Q.score++;
+    app.querySelectorAll('[data-k]').forEach(x => { x.disabled = true; if (opts[+x.dataset.k] === m) x.style.cssText += ';background:#4caf72;color:#fff'; });
+    if (!ok) b.style.cssText += ';background:#d1495b;color:#fff';
+    $('#qf').innerHTML = `<div class="wtxt"><b>${ok ? '✅ Bravo !' : '❌ Raté…'}</b> C’était : <b>${esc(m.n)}</b>.<br>${esc(m.note)}</div><button class="btn block" id="qn">${Q.i + 1 >= Q.qs.length ? 'Voir mon score' : 'Question suivante'}</button>`;
+    $('#qn').onclick = () => { Q.i++; qStep(); };
+  });
+}
+function qEnd() {
+  const Q = quiz, q = qload(), n = Q.qs.length, rec = !(q.best[Q.mode] >= Q.score);
+  if (rec) { q.best[Q.mode] = Q.score; try { localStorage.setItem(QK, JSON.stringify(q)); } catch (_) {} }
+  const p = prof();
+  app.innerHTML = header('Résultat du quiz', '#/quiz') + `<main><div class="res" style="background:linear-gradient(145deg,#7a62b8,#392e5e)"><div style="display:flex;justify-content:center">${avatarHtml(p, 'av big')}</div><h2>${Q.score} / ${n}</h2><p>${Q.score === n ? 'Parfait, quel expert !' : Q.score >= n * 0.7 ? 'Très bien joué !' : Q.score >= n * 0.4 ? 'Pas mal, continue à explorer !' : 'Retourne fouiller et réessaie !'}${rec && n ? '<br>🏆 Nouveau record !' : ''}</p></div>
+    <button class="btn block" id="again">Rejouer</button><a class="btn sec block" style="margin-top:10px" href="#/">Accueil</a></main>`;
+  $('#again').onclick = vQuiz;
+}
+
+/* ---------- Connais-tu bien… ? ---------- */
+const KNOW_XP = { 1: 3, 2: 5, 3: 8, 4: 12 };
+let knowS = { n: 0, ok: 0, xp: 0 };
+function knowKinds(m) { const k = KIND_ORDER.filter(x => KIND_OK[x](m)); return k.length ? k : ['min']; }
+function knowMask(m, ex) {
+  let t = (ex || '').replace(/\([^)]*\)/g, '').replace(/\s+/g, ' ').trim();
+  const ss = t.split(/(?<=[.!?])\s+(?=[A-ZÉÈÀÂÊÎÔÛ«])/).filter(x => x.length > 25);
+  let out = ''; for (const x of ss) { if ((out + ' ' + x).length > 340 && out) break; out += (out ? ' ' : '') + x; if (out.length > 150) break; }
+  if (!out) return '';
+  for (const w of m.n.replace(/[()’'-]/g, ' ').split(/\s+/).filter(w => w.length >= 4)) {
+    const stem = w.slice(0, Math.max(4, w.length - 2)).replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+    out = out.replace(new RegExp('(?<![\\p{L}])' + stem + '\\p{L}*', 'giu'), '▒▒▒');
+  }
+  return out;
+}
+async function knowText(m) {
+  const stone = !m.mu && !m.nat && !m.mon && !m.ref && !m.lib && !m.mus && !m.rec, key = 'v3:know:' + m.n;
+  let r = cacheGet(key);
+  if (!r) { try { r = await wikiLookup(WK[m.n] || m.n, 0, stone ? 'minéral OR roche OR pierre' : museumQuery(m), WQ[m.n] || ''); if (r) cacheSet(key, r); } catch (_) { r = null; } }
+  const txt = r ? knowMask(m, r.extract) : '';
+  return txt.length >= 40 ? { txt, src: r } : { txt: knowMask(m, m.note) || m.note.split(m.n).join('▒▒▒'), src: null };
+}
+async function vKnow() {
+  const s = mload(), known = MINE.filter(m => s.first[m.n] && !m.ref), pool = known.length ? known : STONES.filter(m => m.r === 1);
+  const m = pool[Math.floor(Math.random() * pool.length)];
+  const same = MINE.filter(x => x.n !== m.n && x.cat === m.cat && (x.grp || '') === (m.grp || '') && !x.ref), other = MINE.filter(x => x.n !== m.n && x.cat ==
+
+
+===== MATCH 'export' AT 73089 =====
+ext')); renderC(); app.querySelectorAll('.fl')[cd.fields.length - 1].focus(); };
+  $('#csave').onclick = async () => {
+    syncC();
+    if (!cd.name.trim()) return toast('Donne un nom à la collection');
+    cd.fields = cd.fields.filter(f => f.label.trim()); cd.fields.forEach(f => f.label = f.label.trim());
+    if (!cd.fields.length) return toast('Ajoute au moins un champ');
+    const { tpl, created_saved, ...rec } = cd;
+    await put('collections', rec);
+    location.hash = '#/c/' + rec.id;
+  };
+  const d = $('#cdel');
+  if (d) d.onclick = async () => {
+    if (!confirm('Supprimer cette collection ET toutes ses fiches ? C’est définitif.')) return;
+    const items = (await getAll('items')).filter(i => i.cid === cd.id);
+    for (const i of items) await del('items', i.id);
+    await del('collections', cd.id); location.hash = '#/';
+  };
+}
+async function vCEdit(id) {
+  if (id === 'new') { cd = { id: uid(), created: Date.now(), tpl: 'vide', ...TPL.vide() }; cd.name = ''; }
+  else { const c = await get('collections', id); if (!c) return (location.hash = '#/'); cd = { ...c, fields: c.fields.map(f => ({ ...f })), explore: canExplore(c), created_saved: true }; }
+  renderC();
+}
+
+/* réglages, export / import */
+async function exportSave(share) {
+  const cols = await getAll('collections'), items = await getAll('items');
+  let mine = null, prof_ = null, quiz_ = null; try { mine = localStorage.getItem('mine1'); prof_ = localStorage.getItem('prof1'); quiz_ = localStorage.getItem('quiz1'); } catch (_) {}
+  const data = JSON.stringify({ app: 'mes-collections', version: 1, exported: new Date().toISOString(), collections: cols, items, mine, prof: prof_, quiz: quiz_ });
+  const name = 'mes-collections-' + new Date().toISOString().slice(0, 10) + '.json', blob = new Blob([data], { type: 'application/json' });
+  try { localStorage.setItem('bk1', String(Date.now())); } catch (_) {}
+  if (share) { try { const f = new File([blob], name, { type: 'application/json' }); if (navigator.canShare && navigator.canShare({ files: [f] })) { await navigator.share({ files: [f], title: 'Sauvegarde Mes collections' }); return toast('Sauvegarde envoyée'); } } catch (e) { if (e && e.name === 'AbortError') return; } }
+  const a = document.createElement('a'); a.href = URL.createObjectURL(blob); a.download = name;
+  document.body.appendChild(a); a.click(); a.remove(); setTimeout(() => URL.revokeObjectURL(a.href), 4000);
+  toast('Sauvegarde enregistrée dans tes téléchargements');
+}
+async function vSettings() {
+  const cols = await getAll('collections'), items = await getAll('items');
+  let est = '';
+  try { const e = await navigator.storage.estimate(); est = ` · ~${(e.usage / 1048576).toFixed(1)} Mo utilisés`; } catch (_) {}
+  app.innerHTML = header('Réglages', '#/') +
+    `<main><h2>Sauvegarde</h2>
+      <p class="hint">${cols.length} collection(s), ${items.length} fiche(s)${est}. Les données sont uniquement sur ce téléphone : fais une sauvegarde de temps en temps.</p>
+      <p class="hint">Dernière sauvegarde : <b>${(() => { let b = 0; try { b = +localStorage.getItem('bk1') || 0; } catch (_) {} return b ? new Date(b).toLocaleDateString('fr-FR') : 'jamais'; })()}</b>. Le fichier contient toute la partie (trouvailles, argent, équipe, grotte) et se recharge dans n’importe quelle version de l’appli.</p>
+      <button class="btn block" id="exp">💾 Enregistrer un fichier de sauvegarde</button>
+      ${navigator.canShare ? '<button class="btn sec block" id="shr" style="margin-top:10px">📤 Envoyer (Drive, e-mail…)</button>' : ''}
+      <button class="btn sec block" id="impb" style="margin-top:10px">Importer une sauvegarde</button>
+      <p class="hint" style="margin-top:14px">À l’import,
+
+
+===== MATCH 'Sauv' AT 73972 =====
+ === 'new') { cd = { id: uid(), created: Date.now(), tpl: 'vide', ...TPL.vide() }; cd.name = ''; }
+  else { const c = await get('collections', id); if (!c) return (location.hash = '#/'); cd = { ...c, fields: c.fields.map(f => ({ ...f })), explore: canExplore(c), created_saved: true }; }
+  renderC();
+}
+
+/* réglages, export / import */
+async function exportSave(share) {
+  const cols = await getAll('collections'), items = await getAll('items');
+  let mine = null, prof_ = null, quiz_ = null; try { mine = localStorage.getItem('mine1'); prof_ = localStorage.getItem('prof1'); quiz_ = localStorage.getItem('quiz1'); } catch (_) {}
+  const data = JSON.stringify({ app: 'mes-collections', version: 1, exported: new Date().toISOString(), collections: cols, items, mine, prof: prof_, quiz: quiz_ });
+  const name = 'mes-collections-' + new Date().toISOString().slice(0, 10) + '.json', blob = new Blob([data], { type: 'application/json' });
+  try { localStorage.setItem('bk1', String(Date.now())); } catch (_) {}
+  if (share) { try { const f = new File([blob], name, { type: 'application/json' }); if (navigator.canShare && navigator.canShare({ files: [f] })) { await navigator.share({ files: [f], title: 'Sauvegarde Mes collections' }); return toast('Sauvegarde envoyée'); } } catch (e) { if (e && e.name === 'AbortError') return; } }
+  const a = document.createElement('a'); a.href = URL.createObjectURL(blob); a.download = name;
+  document.body.appendChild(a); a.click(); a.remove(); setTimeout(() => URL.revokeObjectURL(a.href), 4000);
+  toast('Sauvegarde enregistrée dans tes téléchargements');
+}
+async function vSettings() {
+  const cols = await getAll('collections'), items = await getAll('items');
+  let est = '';
+  try { const e = await navigator.storage.estimate(); est = ` · ~${(e.usage / 1048576).toFixed(1)} Mo utilisés`; } catch (_) {}
+  app.innerHTML = header('Réglages', '#/') +
+    `<main><h2>Sauvegarde</h2>
+      <p class="hint">${cols.length} collection(s), ${items.length} fiche(s)${est}. Les données sont uniquement sur ce téléphone : fais une sauvegarde de temps en temps.</p>
+      <p class="hint">Dernière sauvegarde : <b>${(() => { let b = 0; try { b = +localStorage.getItem('bk1') || 0; } catch (_) {} return b ? new Date(b).toLocaleDateString('fr-FR') : 'jamais'; })()}</b>. Le fichier contient toute la partie (trouvailles, argent, équipe, grotte) et se recharge dans n’importe quelle version de l’appli.</p>
+      <button class="btn block" id="exp">💾 Enregistrer un fichier de sauvegarde</button>
+      ${navigator.canShare ? '<button class="btn sec block" id="shr" style="margin-top:10px">📤 Envoyer (Drive, e-mail…)</button>' : ''}
+      <button class="btn sec block" id="impb" style="margin-top:10px">Importer une sauvegarde</button>
+      <p class="hint" style="margin-top:14px">À l’import, les collections et fiches de même identifiant sont remplacées, les autres sont ajoutées.</p>
+      <h2 style="margin-top:18px">Code</h2><p class="hint">Un code peut débloquer des trouvailles ou des continents. Pense à faire une sauvegarde avant.</p>
+      <h2 style="margin-top:18px">Recommencer</h2><p class="hint">Efface toute la partie du jeu : trouvailles, argent, équipe, grotte, sanctuaire, quiz, nom de l’explorateur. Tes collections personnelles et leurs photos ne sont pas touchées. Fais d’abord une sauvegarde si tu hésites.</p><button class="btn sec block" id="rst" style="color:#d1495b;margin-bottom:14px">🗑️ Réinitialiser le jeu complet</button>
+      <div class="row"><input id="code" placeholder="Entrer un code" autocomplete="off" autocapitalize="off" style="flex:1;padding:12px;border-radius:12px;border:1px solid #cdbb98;font-size:16px"><button class="btn" id="cod
+
+
+===== MATCH 'Sauv' AT 74676 =====
+ed: new Date().toISOString(), collections: cols, items, mine, prof: prof_, quiz: quiz_ });
+  const name = 'mes-collections-' + new Date().toISOString().slice(0, 10) + '.json', blob = new Blob([data], { type: 'application/json' });
+  try { localStorage.setItem('bk1', String(Date.now())); } catch (_) {}
+  if (share) { try { const f = new File([blob], name, { type: 'application/json' }); if (navigator.canShare && navigator.canShare({ files: [f] })) { await navigator.share({ files: [f], title: 'Sauvegarde Mes collections' }); return toast('Sauvegarde envoyée'); } } catch (e) { if (e && e.name === 'AbortError') return; } }
+  const a = document.createElement('a'); a.href = URL.createObjectURL(blob); a.download = name;
+  document.body.appendChild(a); a.click(); a.remove(); setTimeout(() => URL.revokeObjectURL(a.href), 4000);
+  toast('Sauvegarde enregistrée dans tes téléchargements');
+}
+async function vSettings() {
+  const cols = await getAll('collections'), items = await getAll('items');
+  let est = '';
+  try { const e = await navigator.storage.estimate(); est = ` · ~${(e.usage / 1048576).toFixed(1)} Mo utilisés`; } catch (_) {}
+  app.innerHTML = header('Réglages', '#/') +
+    `<main><h2>Sauvegarde</h2>
+      <p class="hint">${cols.length} collection(s), ${items.length} fiche(s)${est}. Les données sont uniquement sur ce téléphone : fais une sauvegarde de temps en temps.</p>
+      <p class="hint">Dernière sauvegarde : <b>${(() => { let b = 0; try { b = +localStorage.getItem('bk1') || 0; } catch (_) {} return b ? new Date(b).toLocaleDateString('fr-FR') : 'jamais'; })()}</b>. Le fichier contient toute la partie (trouvailles, argent, équipe, grotte) et se recharge dans n’importe quelle version de l’appli.</p>
+      <button class="btn block" id="exp">💾 Enregistrer un fichier de sauvegarde</button>
+      ${navigator.canShare ? '<button class="btn sec block" id="shr" style="margin-top:10px">📤 Envoyer (Drive, e-mail…)</button>' : ''}
+      <button class="btn sec block" id="impb" style="margin-top:10px">Importer une sauvegarde</button>
+      <p class="hint" style="margin-top:14px">À l’import, les collections et fiches de même identifiant sont remplacées, les autres sont ajoutées.</p>
+      <h2 style="margin-top:18px">Code</h2><p class="hint">Un code peut débloquer des trouvailles ou des continents. Pense à faire une sauvegarde avant.</p>
+      <h2 style="margin-top:18px">Recommencer</h2><p class="hint">Efface toute la partie du jeu : trouvailles, argent, équipe, grotte, sanctuaire, quiz, nom de l’explorateur. Tes collections personnelles et leurs photos ne sont pas touchées. Fais d’abord une sauvegarde si tu hésites.</p><button class="btn sec block" id="rst" style="color:#d1495b;margin-bottom:14px">🗑️ Réinitialiser le jeu complet</button>
+      <div class="row"><input id="code" placeholder="Entrer un code" autocomplete="off" autocapitalize="off" style="flex:1;padding:12px;border-radius:12px;border:1px solid #cdbb98;font-size:16px"><button class="btn" id="codeb">Valider</button></div></main>`;
+  $('#exp').onclick = () => exportSave(false);
+  const shb = $('#shr'); if (shb) shb.onclick = () => exportSave(true);
+  $('#impb').onclick = () => $('#imp').click();
+  $('#rst').onclick = () => { if (!confirm('Réinitialiser TOUT le jeu ? Les trouvailles, l’argent, l’équipe et le sanctuaire seront effacés (tes collections personnelles restent).')) return; if (!confirm('Dernière confirmation : cette action est définitive. Continuer ?')) return; for (const k of ['mine1', 'quiz1', 'prof1', 'bk1']) { try { localStorage.removeItem(k); } catch (_) {} } toast('Jeu réinitialisé'); setTimeout(() => { location.hash = '#/'; location.reload(); }, 400); };
+  $('#codeb').on
+
+
+===== MATCH 'Import' AT 75499 =====
+4000);
+  toast('Sauvegarde enregistrée dans tes téléchargements');
+}
+async function vSettings() {
+  const cols = await getAll('collections'), items = await getAll('items');
+  let est = '';
+  try { const e = await navigator.storage.estimate(); est = ` · ~${(e.usage / 1048576).toFixed(1)} Mo utilisés`; } catch (_) {}
+  app.innerHTML = header('Réglages', '#/') +
+    `<main><h2>Sauvegarde</h2>
+      <p class="hint">${cols.length} collection(s), ${items.length} fiche(s)${est}. Les données sont uniquement sur ce téléphone : fais une sauvegarde de temps en temps.</p>
+      <p class="hint">Dernière sauvegarde : <b>${(() => { let b = 0; try { b = +localStorage.getItem('bk1') || 0; } catch (_) {} return b ? new Date(b).toLocaleDateString('fr-FR') : 'jamais'; })()}</b>. Le fichier contient toute la partie (trouvailles, argent, équipe, grotte) et se recharge dans n’importe quelle version de l’appli.</p>
+      <button class="btn block" id="exp">💾 Enregistrer un fichier de sauvegarde</button>
+      ${navigator.canShare ? '<button class="btn sec block" id="shr" style="margin-top:10px">📤 Envoyer (Drive, e-mail…)</button>' : ''}
+      <button class="btn sec block" id="impb" style="margin-top:10px">Importer une sauvegarde</button>
+      <p class="hint" style="margin-top:14px">À l’import, les collections et fiches de même identifiant sont remplacées, les autres sont ajoutées.</p>
+      <h2 style="margin-top:18px">Code</h2><p class="hint">Un code peut débloquer des trouvailles ou des continents. Pense à faire une sauvegarde avant.</p>
+      <h2 style="margin-top:18px">Recommencer</h2><p class="hint">Efface toute la partie du jeu : trouvailles, argent, équipe, grotte, sanctuaire, quiz, nom de l’explorateur. Tes collections personnelles et leurs photos ne sont pas touchées. Fais d’abord une sauvegarde si tu hésites.</p><button class="btn sec block" id="rst" style="color:#d1495b;margin-bottom:14px">🗑️ Réinitialiser le jeu complet</button>
+      <div class="row"><input id="code" placeholder="Entrer un code" autocomplete="off" autocapitalize="off" style="flex:1;padding:12px;border-radius:12px;border:1px solid #cdbb98;font-size:16px"><button class="btn" id="codeb">Valider</button></div></main>`;
+  $('#exp').onclick = () => exportSave(false);
+  const shb = $('#shr'); if (shb) shb.onclick = () => exportSave(true);
+  $('#impb').onclick = () => $('#imp').click();
+  $('#rst').onclick = () => { if (!confirm('Réinitialiser TOUT le jeu ? Les trouvailles, l’argent, l’équipe et le sanctuaire seront effacés (tes collections personnelles restent).')) return; if (!confirm('Dernière confirmation : cette action est définitive. Continuer ?')) return; for (const k of ['mine1', 'quiz1', 'prof1', 'bk1']) { try { localStorage.removeItem(k); } catch (_) {} } toast('Jeu réinitialisé'); setTimeout(() => { location.hash = '#/'; location.reload(); }, 400); };
+  $('#codeb').onclick = () => { const v = $('#code').value.trim(); if (v.toLowerCase() === 'alexcadeau') return giftCode(); if (v.toLowerCase() === 'alexeuros') { const s = mload(); s.cash = (s.cash || 0) + 1000; msave(s); toast('💰 +1 000 € ! Tu as maintenant ' + Math.round(s.cash).toLocaleString('fr-FR') + ' €'); $('#code').value = ''; return; } if (SANC.cheat(v)) { toast('🔓 Tout est débloqué (trouvailles, continents, sanctuaire de test)'); $('#code').value = ''; } else toast('Code inconnu'); };
+}
+
+function giftCode() {
+  const s = mload();
+  const now = dayStr(), pool = STONES.concat(MUSEUM), got = [];
+  for (const [r, n] of [[4, 1], [3, 8], [2, 8], [1, 20]]) {
+    const all = pool.filter(m => m.r === r), fresh = shuffle(all.filter(m => !s.first[m.n]));
+    const L = fresh.concat(shuffle(all.filter(m => s.first[m.n]))).slice(
+
+
+===== MATCH 'export' AT 76536 =====
+="btn sec block" id="shr" style="margin-top:10px">📤 Envoyer (Drive, e-mail…)</button>' : ''}
+      <button class="btn sec block" id="impb" style="margin-top:10px">Importer une sauvegarde</button>
+      <p class="hint" style="margin-top:14px">À l’import, les collections et fiches de même identifiant sont remplacées, les autres sont ajoutées.</p>
+      <h2 style="margin-top:18px">Code</h2><p class="hint">Un code peut débloquer des trouvailles ou des continents. Pense à faire une sauvegarde avant.</p>
+      <h2 style="margin-top:18px">Recommencer</h2><p class="hint">Efface toute la partie du jeu : trouvailles, argent, équipe, grotte, sanctuaire, quiz, nom de l’explorateur. Tes collections personnelles et leurs photos ne sont pas touchées. Fais d’abord une sauvegarde si tu hésites.</p><button class="btn sec block" id="rst" style="color:#d1495b;margin-bottom:14px">🗑️ Réinitialiser le jeu complet</button>
+      <div class="row"><input id="code" placeholder="Entrer un code" autocomplete="off" autocapitalize="off" style="flex:1;padding:12px;border-radius:12px;border:1px solid #cdbb98;font-size:16px"><button class="btn" id="codeb">Valider</button></div></main>`;
+  $('#exp').onclick = () => exportSave(false);
+  const shb = $('#shr'); if (shb) shb.onclick = () => exportSave(true);
+  $('#impb').onclick = () => $('#imp').click();
+  $('#rst').onclick = () => { if (!confirm('Réinitialiser TOUT le jeu ? Les trouvailles, l’argent, l’équipe et le sanctuaire seront effacés (tes collections personnelles restent).')) return; if (!confirm('Dernière confirmation : cette action est définitive. Continuer ?')) return; for (const k of ['mine1', 'quiz1', 'prof1', 'bk1']) { try { localStorage.removeItem(k); } catch (_) {} } toast('Jeu réinitialisé'); setTimeout(() => { location.hash = '#/'; location.reload(); }, 400); };
+  $('#codeb').onclick = () => { const v = $('#code').value.trim(); if (v.toLowerCase() === 'alexcadeau') return giftCode(); if (v.toLowerCase() === 'alexeuros') { const s = mload(); s.cash = (s.cash || 0) + 1000; msave(s); toast('💰 +1 000 € ! Tu as maintenant ' + Math.round(s.cash).toLocaleString('fr-FR') + ' €'); $('#code').value = ''; return; } if (SANC.cheat(v)) { toast('🔓 Tout est débloqué (trouvailles, continents, sanctuaire de test)'); $('#code').value = ''; } else toast('Code inconnu'); };
+}
+
+function giftCode() {
+  const s = mload();
+  const now = dayStr(), pool = STONES.concat(MUSEUM), got = [];
+  for (const [r, n] of [[4, 1], [3, 8], [2, 8], [1, 20]]) {
+    const all = pool.filter(m => m.r === r), fresh = shuffle(all.filter(m => !s.first[m.n]));
+    const L = fresh.concat(shuffle(all.filter(m => s.first[m.n]))).slice(0, n);
+    for (const m of L) { s.first[m.n] = s.first[m.n] || now; s.inv[m.n] = m.mu ? (s.inv[m.n] || 0) + 1 : +((s.inv[m.n] || 0) + (m.lo || 1)).toFixed(3); got.push(m); }
+  }
+  s.unl = s.unl || []; const lockedC = shuffle(Object.keys(CONTS).filter(k => !s.unl.includes(k))).slice(0, 2); s.unl.push(...lockedC);
+  s.gift1 = (s.gift1 || 0) + 1; msave(s);
+  sheet(`<div style="text-align:center"><div style="font-size:44px">🎁</div><h2 style="margin:4px 0">Cadeau ouvert !</h2></div><div class="wtxt"><b>🌍 Continents débloqués</b><br>${lockedC.length ? lockedC.map(k => esc(CONTS[k])).join(', ') : 'tous étaient déjà débloqués'}</div>` + [4, 3, 2, 1].map(r => `<div class="wtxt"><b>${RAR[r][0]}${r < 4 ? 's' : ''} (${got.filter(m => m.r === r).length})</b><br>${got.filter(m => m.r === r).map(m => esc(m.n)).join(', ')}</div>`).join(''));
+  $('#code').value = '';
+}
+try { if (navigator.storage && navigator.storage.persist) navigator.storage.persist(); } catch (_) {}
+$('#imp').onchange = async e => {
+  const f = e.target.files[0]; if (!
+
+
+===== MATCH 'localStorage' AT 79283 =====
+u ? (s.inv[m.n] || 0) + 1 : +((s.inv[m.n] || 0) + (m.lo || 1)).toFixed(3); got.push(m); }
+  }
+  s.unl = s.unl || []; const lockedC = shuffle(Object.keys(CONTS).filter(k => !s.unl.includes(k))).slice(0, 2); s.unl.push(...lockedC);
+  s.gift1 = (s.gift1 || 0) + 1; msave(s);
+  sheet(`<div style="text-align:center"><div style="font-size:44px">🎁</div><h2 style="margin:4px 0">Cadeau ouvert !</h2></div><div class="wtxt"><b>🌍 Continents débloqués</b><br>${lockedC.length ? lockedC.map(k => esc(CONTS[k])).join(', ') : 'tous étaient déjà débloqués'}</div>` + [4, 3, 2, 1].map(r => `<div class="wtxt"><b>${RAR[r][0]}${r < 4 ? 's' : ''} (${got.filter(m => m.r === r).length})</b><br>${got.filter(m => m.r === r).map(m => esc(m.n)).join(', ')}</div>`).join(''));
+  $('#code').value = '';
+}
+try { if (navigator.storage && navigator.storage.persist) navigator.storage.persist(); } catch (_) {}
+$('#imp').onchange = async e => {
+  const f = e.target.files[0]; if (!f) return;
+  try {
+    const d = JSON.parse(await f.text());
+    if (d.app !== 'mes-collections') throw 0;
+    for (const c of d.collections) await put('collections', c);
+    for (const i of d.items) await put('items', i);
+    if (d.mine) { try { localStorage.setItem('mine1', typeof d.mine === 'string' ? d.mine : JSON.stringify(d.mine)); } catch (_) {} }
+    for (const [k, v] of [['prof1', d.prof], ['quiz1', d.quiz]]) if (v) { try { localStorage.setItem(k, typeof v === 'string' ? v : JSON.stringify(v)); } catch (_) {} }
+    toast('Import terminé'); route();
+  } catch (_) { toast('Fichier non reconnu'); }
+  e.target.value = '';
+};
+
+/* exploration */
+let xCat = 'Tous', xq = '';
+const xHref = (cid, n) => `#/x/${cid}/${encodeURIComponent(n)}`;
+function surprise(cid) {
+  const e = CATALOG[Math.floor(Math.random() * CATALOG.length)];
+  location.hash = xHref(cid, e.n);
+}
+async function vExplore(cid) {
+  const c = cid === 'home' ? {} : await get('collections', cid); if (!c) return (location.hash = '#/');
+  const cats = ['Tous', ...CAT_LABELS];
+  app.innerHTML = header(cid === 'home' ? 'Découverte' : 'Explorer', cid === 'home' ? '#/' : '#/c/' + cid) +
+    `<main><div class="row" style="margin-bottom:10px"><a class="btn sec" style="flex:1" href="#/mohs/${cid}">📏 Échelle de Mohs</a><a class="btn sec" style="flex:1" href="#/crystals/${cid}">💎 Cristaux 3D</a></div>
+      <button class="btn block" id="surp" style="padding:16px;font-size:18px;background:linear-gradient(135deg,#7a62b8,#392e5e)">🎲 Pierre surprise</button>
+      <div class="tools" style="margin-top:14px"><input id="xq" type="search" placeholder="Chercher une pierre, un minéral…" value="${esc(xq)}"></div>
+      <div class="chips">${cats.map(k => `<button class="chip ${xCat === k ? 'on' : ''}" data-cat="${k}">${k}</button>`).join('')}</div>
+      <div id="xl"></div></main>`;
+  const draw = () => {
+    const q = norm(xq.trim());
+    const list = CATALOG.filter(e => (xCat === 'Tous' || e.c === xCat) && (!q || norm(e.n).includes(q)));
+    $('#xl').innerHTML = (list.map(e => `<a class="xrow" href="${xHref(cid, e.n)}"><b>${esc(e.n)}</b><small>${e.c}</small></a>`).join('') ||
+      '<div class="hint">Rien dans le catalogue pour cette recherche.</div>') +
+      (q ? `<button class="btn sec block" id="ws" style="margin-top:8px">🔎 Chercher « ${esc(xq.trim())} » sur Wikipédia</button><div id="wr" style="margin-top:10px"></div>` : '');
+    const ws = $('#ws');
+    if (ws) ws.onclick = async () => {
+      $('#wr').innerHTML = '<div class="hint">Recherche…</div>';
+      try {
+        const d = await wq({ action: 'query', list: 'search', srsearch: xq.trim(), srlimit: 10 });
+        const r = d.query.search;
+        $('#wr').innerHTML = r.length ? r.map(x => `<a cla
+
+
+===== MATCH 'sauv' AT 291638 =====
+
+KM|Comores|Moroni|0.85|MG
+MU|Maurice|Port-Louis|1.3|MG
+SC|Seychelles|Victoria|0.1|MG
+BH|Bahreïn|Manama|1.5|ME
+SG|Singapour|Singapour|5.9|SE
+BN|Brunei|Bandar Seri Begawan|0.46|SE
+TL|Timor oriental|Dili|1.4|ID
+MV|Maldives|Malé|0.52|LK
+TW|Taïwan|Taipei|23.4|CN
+FJ|Fidji|Suva|0.93|NZ
+SB|Îles Salomon|Honiara|0.74|NZ
+VU|Vanuatu|Port-Vila|0.33|NZ
+WS|Samoa|Apia|0.22|NZ
+TO|Tonga|Nukuʻalofa|0.1|NZ
+KI|Kiribati|Tarawa-Sud|0.13|NZ
+FM|États fédérés de Micronésie|Palikir|0.11|NZ
+PW|Palaos|Ngerulmud|0.02|NZ
+MH|Îles Marshall|Majuro|0.04|NZ
+NR|Nauru|Yaren|0.01|NZ
+TV|Tuvalu|Funafuti|0.01|NZ
+`;
+const COUNTRIES = COUNTRY_RAW.trim().split('\n').filter(l => l.trim()).map(l => { const a = l.split('|'); return { iso: a[0], n: a[1], cap: a[2], pop: +a[3], reg: a[4], wk: a[5] || a[1] }; });
+const CBY = Object.fromEntries(COUNTRIES.map(c => [c.iso, c]));
+const ANIMAL_RAW = `
+Raton laveur|Mammifère|1|🦝|US,CA,MX,AK|F,R,P,Z
+Cerf de Virginie|Mammifère|1|🦌|US,CA,MX,AC|F,P
+Écureuil gris|Mammifère|1|🐿️|US,CA|F
+Coyote|Mammifère|1|🐺|US,CA,MX,AK|P,D,M
+Ours noir|Mammifère|1|🐻|US,CA,AK,MX|F,M
+Castor du Canada|Mammifère|1|🦫|CA,US,AK|R,Z
+Crotale|Reptile|1|🐍|US,MX|D,P
+Colibri à gorge rubis|Oiseau|1|🐦|US,CA,MX,AC|F,P
+Dindon sauvage|Oiseau|1|🦃|US,MX|F
+Pélican brun|Oiseau|1|🐦|US,MX,AC,CU,CO,PE,CL|C
+Bison d’Amérique|Mammifère|2|🦬|US,CA|P|Le plus grand mammifère terrestre d’Amérique du Nord, presque disparu au XIXe siècle.
+Ours grizzly|Mammifère|2|🐻|CA,US,AK|F,M,R|Un ours brun géant qui pêche les saumons dans les rivières.
+Loup gris|Mammifère|2|🐺|CA,US,AK|F,N|Un chasseur de meute dont le retour à Yellowstone a transformé la forêt.
+Caribou|Mammifère|2|🦌|CA,AK|N,F|Il parcourt des milliers de kilomètres lors des plus grandes migrations terrestres.
+Pygargue à tête blanche|Oiseau|2|🦅|US,CA,AK|R,C,F|L’emblème des États-Unis, un puissant pêcheur à la tête blanche.
+Alligator d’Amérique|Reptile|2|🐊|US|Z,R|Un grand reptile des marais de Floride et de Louisiane.
+Papillon monarque|Insecte|2|🦋|US,CA,MX|P,F|Il migre sur 4 000 km jusqu’aux forêts du Mexique.
+Lamantin des Caraïbes|Marin|2||CU,US,AC,MX|C,Z|Une « vache de mer » douce qui broute les herbiers.
+Ours polaire|Mammifère|3|🐻‍❄️|CA,AK|N|Le plus grand carnivore terrestre, qui vit sur la banquise arctique.
+Tortue luth|Reptile|3|🐢|CU,AC,US,MX,CO,VE|C|La plus grande tortue marine du monde, qui pond sur les plages tropicales.
+Quetzal resplendissant|Oiseau|3||AC,MX|F,M|Un oiseau vert et rouge aux longues plumes, sacré chez les Mayas et les Aztèques.|GT,CR,MX
+Axolotl|Amphibien|3||MX|Z,R|Une salamandre qui garde ses branchies toute sa vie et peut régénérer ses membres.|MX
+Ours Kermode|Mammifère|4|🐻‍❄️|CA|F,C,R|Un ours noir au pelage crème, surnommé « ours esprit », rare et sacré pour les peuples autochtones.|CA
+Jaguar|Mammifère|3|🐆|MX,AC,VE,CO,BR,PE,BO,PY,AR|F,Z|Le plus grand félin d’Amérique, excellent nageur.
+Puma|Mammifère|2|🐆|@NA,@SA|M,F,D|Un félin discret qui vit des Rocheuses à la Patagonie.
+Ara rouge|Oiseau|2|🦜|MX,AC,CO,VE,PE,BR,BO|F|Un grand perroquet rouge, jaune et bleu qui vit en couple toute sa vie.
+Capybara|Mammifère|1|🐹|CO,VE,BR,BO,PY,AR|Z,R
+Lama|Mammifère|1|🦙|PE,BO,CL,AR|M,P
+Condor des Andes|Oiseau|2|🦅|PE,BO,CL,AR,CO,VE|M|Un des plus grands oiseaux volants, avec 3 mètres d’envergure.
+Paresseux à trois doigts|Mammifère|1|🦥|AC,CO,VE,PE,BR|F
+Toucan toco|Oiseau|1|🦜|BR,BO,PY,AR,PE|F,Z
+Fourmilier géant|Mammifère|2||AC,CO,VE,BR,BO,PY,AR|P,F,Z|Un animal sans dents qui mange des milliers de fourmis par jour.
+Anaconda vert|Reptile|2|🐍|CO,VE,BR,BO,PE|Z,R|Un des serpents les plus lourds du monde.
+Dauphin rose|Marin|2|🐬|CO,VE,BR,PE,BO|R|Un dauphin d’eau douce qui vit dans l’Amazone.
+Piranha|Poisson|1|🐟|CO,VE,BR,BO,PE,PY|R,Z
+Grenouille dendrobat
+
+
+===== MATCH 'sauv' AT 297332 =====
+rand rapace aux ailes de plus de 2 mètres.
+Macareux moine|Oiseau|2|🐧|IS,UK,SC,CA|C|Un oiseau marin au bec coloré, qui niche dans des terriers.
+Renne|Mammifère|2|🦌|SC,RU,IS,MN|N,F|Le cerf de Laponie, domestiqué depuis des siècles.
+Phoque gris|Marin|1|🦭|UK,IS,SC,CA,US,FR|C
+Orque|Marin|2|🐋|@ALL|C|Le plus grand dauphin du monde, un chasseur en groupe très intelligent.
+Baleine à bosse|Marin|2|🐋|@ALL|C|Elle chante des chansons qui se transmettent d’une baleine à l’autre.
+Lynx pardelle|Mammifère|3|🐈|ES|F,M|Le félin le plus menacé du monde, dans le sud de l’Espagne.|ES
+Ours brun d’Europe|Mammifère|2|🐻|ES,FR,IT,SC,RU,EE,GR,TR|F,M|Un grand omnivore qui hiberne dans les montagnes.
+Desman des Pyrénées|Mammifère|3||FR,ES|R,M|Un petit mammifère aquatique à la trompe mobile, que l’on ne trouve que dans les Pyrénées.|FR,ES
+Phoque moine de Méditerranée|Marin|3|🦭|GR,TR,IT,ES,MA|C,G|L’un des phoques les plus rares du monde.
+Foulque macroule|Oiseau|1|🐦|FR,UK,DE,ES,IT,EE,GR,TR,RU|Z,R
+Flamant rose|Oiseau|2|🦩|FR,ES,IT,GR,TR,MA,AO,AE,AA,ME,IN,CU,AC,VE,CO,PE,BO,CL,AR|Z,C|Un échassier rose dont la couleur vient de ce qu’il mange.
+Bison d’Europe|Mammifère|3|🦬|EE|F|Le plus grand mammifère terrestre d’Europe, sauvé de l’extinction.|PL,BY
+Tigre de Sibérie|Mammifère|3|🐅|RU,CN,KR|F,N|Le plus grand des félins, qui vit dans les forêts froides d’Extrême-Orient.|RU,CN
+Renard polaire|Mammifère|2|🦊|IS,SC,RU,CA,AK|N|Son pelage devient blanc l’hiver pour se camoufler dans la neige.
+Mouette rieuse|Oiseau|1|🐦|@EU,MA,EG|C,Z
+Lion d’Afrique|Mammifère|2|🦁|AE,AA,ZA,CD,AO|P|Le seul félin qui vit en groupe : la troupe est menée par des lionnes.|KE,TZ,ZA,BW
+Éléphant de savane|Mammifère|2|🐘|AE,AA,ZA,CD,AO|P,Z|Le plus grand animal terrestre, qui peut peser 6 tonnes.|KE,TZ,BW,ZA,ZM
+Girafe|Mammifère|1|🦒|AE,AA,ZA|P||KE,TZ,NA
+Zèbre de Burchell|Mammifère|1|🦓|AE,AA,ZA|P||KE,TZ,BW
+Gnou bleu|Mammifère|1|🐃|AE,AA,ZA|P||TZ,KE,ZA
+Hippopotame|Mammifère|1|🦛|AE,AA,ZA,CD,AO|R,Z
+Crocodile du Nil|Reptile|1|🐊|EG,AE,AA,ZA,CD,AO,MG|R,Z
+Autruche|Oiseau|1|🐦|AE,AA,ZA,MA,AO|P,D
+Phacochère|Mammifère|1|🐗|AE,AA,ZA,AO|P
+Guépard|Mammifère|2|🐆|AE,AA,ZA|P|Le sprinteur de la savane : il atteint 100 km/h en quelques secondes.|KE,TZ,NA,BW
+Léopard|Mammifère|2|🐆|AE,AA,ZA,CD,AO,IN,LK|F,M,P|Un félin solitaire qui monte ses proies dans les arbres.
+Rhinocéros blanc|Mammifère|3|🦏|ZA,AA,AE|P|Le plus grand des rhinocéros, très menacé par le braconnage.|ZA,NA,KE
+Gorille de montagne|Mammifère|3|🦍|CD,AE|F,M|Un grand singe pacifique dont il reste environ un millier d’individus.|RW,UG,CD
+Chimpanzé|Mammifère|2|🐒|CD,AO,AE|F|Notre plus proche cousin, qui fabrique et utilise des outils.|CD,TZ,UG
+Okapi|Mammifère|4|🦓|CD|F|Un cousin de la girafe à pattes de zèbre, découvert en 1901 et si discret qu’on le surnomme « licorne de la forêt ».|CD
+Bonobo|Mammifère|3|🐒|CD|F,Z|Un grand singe pacifique qui ne vit qu’au sud du fleuve Congo.|CD
+Suricate|Mammifère|1|🐾|AA,ZA|D,P||NA,BW,ZA
+Dromadaire|Mammifère|1|🐪|EG,MA,AE,ME,AF,IN,KZ|D
+Fennec|Mammifère|2|🦊|MA,EG,AO|D|Un petit renard du Sahara aux grandes oreilles qui évacuent la chaleur.
+Scorpion jaune|Arachnide|1|🦂|MA,EG,AO,ME|D
+Oryx|Mammifère|2||MA,EG,AE,AA,ME|D|Une antilope du désert aux longues cornes droites, capable de se passer d’eau longtemps.
+Ibis sacré|Oiseau|1|🐦|EG,AE,AA,ZA,AO,CD,MG|Z,R
+Flamant nain|Oiseau|1|🦩|AE,AA,ZA|Z||KE,TZ
+Aigle pêcheur d’Afrique|Oiseau|1|🦅|AE,AA,ZA,CD,AO|R,Z
+Mamba noir|Reptile|2|🐍|AE,AA,ZA,CD|P,F|Un des serpents les plus rapides et les plus dangereux d’Afrique.
+Caméléon de Jackson|Reptile|2|🦎|AE|F|Un caméléon à trois cornes qui change de couleur.|KE,TZ
+Manchot du Cap|Oiseau|2|🐧|ZA,AA|C|Il vit sur les plages d’Afrique du Sud et pousse des cris d’âne.|ZA,NA
+Grand requin 
+
+
+===== MATCH 'sauv' AT 301456 =====
+de Madagascar, qui ressemble à un puma.|MG
+Coelacanthe|Poisson|4|🐟|MG,AA,AE,ID|C,G|Un « fossile vivant » que l’on croyait disparu depuis 66 millions d’années, redécouvert en 1938.
+Panda géant|Mammifère|3|🐼|CN|F,M|Un ours qui ne mange presque que du bambou, symbole de la Chine.|CN
+Panda roux|Mammifère|3|🦊|IN,CN,MM|F,M|Un petit mammifère roux qui vit dans les arbres de l’Himalaya.|NP,IN,CN
+Tigre du Bengale|Mammifère|3|🐅|IN,LK,MM,SE|F,Z|Le félin emblème de l’Inde, qui vit dans les mangroves et les jungles.|IN,BD,NP
+Éléphant d’Asie|Mammifère|2|🐘|IN,LK,MM,SE,ID,CN|F,Z|Plus petit que son cousin d’Afrique, il est domestiqué depuis des millénaires.
+Rhinocéros indien|Mammifère|3|🦏|IN|Z,P|Un rhinocéros à une seule corne, protégé dans les parcs d’Assam.|IN,NP
+Paon bleu|Oiseau|1|🦚|IN,LK|F,P||IN,LK
+Macaque rhésus|Mammifère|1|🐒|IN,CN,AF,MM,SE|F,M
+Cobra royal|Reptile|2|🐍|IN,MM,SE,ID,CN|F|Le plus long serpent venimeux du monde, jusqu’à 5 mètres.
+Gavial|Reptile|3|🐊|IN|R|Un crocodile au museau très fin qui se nourrit de poissons.|IN,NP
+Dauphin du Gange|Marin|3|🐬|IN|R|Un dauphin presque aveugle qui vit dans les eaux boueuses du fleuve.|IN,BD
+Chat de Pallas|Mammifère|2|🐈|MN,KZ,CN,AF|P,M|Un petit chat sauvage au visage rond qui vit dans les steppes.|MN
+Léopard des neiges|Mammifère|3|🐆|CN,MN,KZ,AF,IN|M,N|Le « fantôme des montagnes », dont la queue épaisse sert d’écharpe.
+Yack|Mammifère|1|🐃|CN,IN,MN|M,P
+Chameau de Bactriane|Mammifère|2|🐫|MN,CN,KZ|D,P|Un chameau à deux bosses qui supporte −30 °C.|MN
+Saïga|Mammifère|2||KZ,MN,RU|P|Une antilope au nez étrange, qui filtre la poussière des steppes.|KZ,MN
+Grue du Japon|Oiseau|2|🦢|JP,KR,CN,RU|Z|Une grande grue blanche et rouge, symbole de longévité.|JP
+Macaque japonais|Mammifère|2|🐒|JP|M,F|Le singe des neiges qui se baigne dans les sources chaudes.|JP
+Tanuki|Mammifère|1|🦝|JP,KR,CN|F
+Ours à collier|Mammifère|1|🐻|JP,KR,CN,IN,AF|F,M
+Carpe koï|Poisson|1|🐟|JP,CN,KR|Z,R
+Chat viverrin|Mammifère|1|🦝|KR,JP,CN|F
+Orang-outan|Mammifère|3|🦧|ID|F|Le « homme de la forêt » de Bornéo et de Sumatra.|ID,MY
+Dragon de Komodo|Reptile|3|🦎|ID|D,P|Le plus grand lézard du monde, qui peut atteindre 3 mètres.|ID
+Tarsier|Mammifère|2||ID,SE|F|Un minuscule primate aux yeux énormes.
+Calao rhinocéros|Oiseau|2||SE,ID,MM|F|Un oiseau géant au bec surmonté d’un casque orange.
+Gibbon|Mammifère|1|🐒|SE,MM,ID,CN|F
+Varan|Reptile|1|🦎|SE,ID,IN,LK,MM,AU|F,Z
+Rhinocéros de Java|Mammifère|4|🦏|ID|F|L’un des grands mammifères les plus rares de la Terre : il en reste environ 80, tous sur une seule île.|ID
+Saola|Mammifère|4||SE|F,M|Une « licorne asiatique » découverte en 1992 : presque personne ne l’a jamais vue dans la nature.|VN,LA
+Pangolin|Mammifère|3||SE,ID,IN,CN,AO,CD|F|Le seul mammifère couvert d’écailles, victime du trafic d’animaux.
+Kangourou rouge|Mammifère|1|🦘|AU|P,D||AU
+Koala|Mammifère|2|🐨|AU|F|Il dort jusqu’à 20 heures par jour dans les eucalyptus.|AU
+Ornithorynque|Mammifère|3||AU|R,Z|Un mammifère qui pond des œufs et a un bec de canard.|AU
+Wombat|Mammifère|2||AU|F,P|Un marsupial qui fait des crottes cubiques.|AU
+Diable de Tasmanie|Mammifère|3||AU|F|Un petit marsupial carnivore à la morsure puissante.|AU
+Cacatoès|Oiseau|1|🦜|AU,ID|F,P
+Casoar|Oiseau|3|🐦|AU,ID|F|Un grand oiseau coureur à casque, dangereux avec ses griffes.|AU,PG
+Crocodile marin|Reptile|2|🐊|AU,ID,IN,SE|C,Z|Le plus grand reptile du monde, qui peut dépasser 5 mètres.
+Poisson-clown|Poisson|1|🐠|AU,ID,JP,SE,MG,NZ|C
+Raie manta|Marin|2||AU,ID,JP,MX,MG|C|Une immense raie qui plane comme un oiseau sous l’eau.
+Kiwi|Oiseau|2|🐦|NZ|F|Un oiseau qui ne vole pas, emblème de la Nouvelle-Zélande.|NZ
+Kakapo|Oiseau|3|🦜|NZ|F|Le seul perroquet qui ne vole pas, très rare.|NZ
+Tuatara|Reptile|3|🦎|NZ|C,G|Un reptile
+
+
+===== MATCH 'sauv' AT 309285 =====
+.
+Cygne tuberculé|Oiseau|1|🦢|@EU,TR,RU|Z,R|Un grand oiseau blanc des étangs et des rivières.
+Grue cendrée|Oiseau|2|🐦|@EU,RU|Z|Elle migre en formation en V, en poussant de grands cris.
+Lézard des murailles|Reptile|1|🦎|@EU,MA|M,P|Il se chauffe au soleil sur les vieux murs de pierre.
+Couleuvre à collier|Reptile|1|🐍|@EU,TR,MA|Z,R|Un serpent inoffensif qui nage très bien.
+Grenouille rousse|Amphibien|1|🐸|@EU,RU|Z,F|Elle pond ses œufs dans les mares dès la fin de l’hiver.
+Lucane cerf-volant|Insecte|2|🪲|@EU|F|Le plus grand coléoptère d’Europe : le mâle a de grandes « mandibules » en bois de cerf.
+Cigale|Insecte|1|🦗|ES,FR,IT,GR,TR,MA|P,F|Elle chante l’été en faisant vibrer son ventre.
+Lagopède alpin|Oiseau|2|🐦|FR,ES,IT,DE,SC,UK,IS,RU|M,N|Il devient blanc en hiver pour se cacher dans la neige.
+Escargot de Bourgogne|Mollusque|1|🐌|FR,DE,ES,IT|F,P|Il porte sa maison sur le dos et sort surtout après la pluie.
+Papillon machaon|Insecte|1|🦋|@EU,@AS,@NA,TR|P|Un grand papillon jaune rayé de noir, aux « queues » sur les ailes.
+Hyène tachetée|Mammifère|2|🐾|AE,AA,ZA,AO,CD|P|Elle est une redoutable chasseuse, pas seulement une charognarde.
+Buffle d’Afrique|Mammifère|2|🐃|AE,AA,ZA,CD,AO|P,Z|Un grand bovin sauvage qui vit en troupeaux.
+Impala|Mammifère|1|🦌|AE,AA,ZA|P|Une antilope capable de bonds de trois mètres de haut.
+Gazelle de Thomson|Mammifère|1|🦌|AE|P|Reconnaissable à sa bande noire sur le flanc, elle court à 80 km/h.
+Mandrill|Mammifère|2|🐒|CD,AO|F|Le plus grand des singes, au visage coloré de rouge et de bleu.
+Babouin|Mammifère|1|🐒|@AF|P,M|Un singe qui vit en grandes troupes très organisées.
+Serpentaire|Oiseau|2|🦅|AE,AA,ZA|P|Un rapace aux longues pattes qui chasse les serpents à coups de pied.
+Rhinocéros noir|Mammifère|3|🦏|AE,AA,ZA|P,F|Un rhinocéros menacé, à la lèvre pointue.
+Lycaon|Mammifère|3|🐕|AE,AA,ZA|P|Un chien sauvage qui chasse en meute et se partage la nourriture.
+Tortue léopard|Reptile|1|🐢|AE,AA,ZA|P|Sa carapace est tachetée comme un léopard.
+Varan du Nil|Reptile|1|🦎|@AF|R,Z|Un grand lézard nageur qui mange les œufs de crocodile.
+Marabout|Oiseau|1|🐦|@AF|P,Z|Un grand oiseau à la tête chauve et au long bec.
+Perroquet gris du Gabon|Oiseau|2|🦜|CD,AO|F|L’un des oiseaux les plus intelligents, capable d’imiter la voix humaine.
+Scarabée Goliath|Insecte|2|🪲|CD,AO,AE|F|L’un des plus lourds insectes du monde.
+Ours malais|Mammifère|2|🐻|SE,ID,MM,IN|F|Le plus petit des ours, avec une très longue langue pour attraper le miel.
+Panthère nébuleuse|Mammifère|3|🐆|SE,MM,IN,CN|F|Un félin aux grandes taches en nuages, excellent grimpeur.
+Loris lent|Mammifère|3|🐒|SE,ID,MM|F|Un petit primate aux grands yeux qui se déplace tout doucement.
+Binturong|Mammifère|3|🐾|SE,ID|F|Il sent le pop-corn et possède une queue qui s’enroule comme une main.
+Python réticulé|Reptile|2|🐍|SE,ID,MM,IN|F,Z|L’un des plus longs serpents du monde.
+Canard mandarin|Oiseau|2|🦆|CN,JP,KR|Z|Le mâle est l’un des plus colorés de tous les canards.
+Cerf sika|Mammifère|1|🦌|JP,KR,CN|F|Un cerf tacheté qui vit près des temples du Japon.
+Salamandre géante du Japon|Amphibien|3|🦎|JP|R|Un amphibien qui peut dépasser un mètre de long.
+Cheval de Przewalski|Mammifère|3|🐎|MN,CN,KZ|P|Le dernier vrai cheval sauvage, sauvé de l’extinction.
+Gerboise|Mammifère|1|🐭|MN,CN,KZ,ME|D|Un petit rongeur du désert qui avance par bonds, comme un kangourou.
+Aigle des steppes|Oiseau|2|🦅|KZ,MN,RU|P|Un grand rapace brun qui plane au-dessus des plaines.
+Dingo|Mammifère|1|🐕|AU|D,P|Le chien sauvage d’Australie.
+Échidné|Mammifère|2|🦔|AU|F,P|Un mammifère couvert de piquants qui pond des œufs.
+Émeu|Oiseau|1|🐦|AU|P|Un grand oiseau coureur qui ne vole pas.
+Kookaburra|Oiseau|1|🐦|AU|F|Son cri ressemble à un grand éclat de rire.
+Wallaby|Mammifè
+
+
+===== MATCH 'sauv' AT 311267 =====
+Reptile|1|🦎|@AF|R,Z|Un grand lézard nageur qui mange les œufs de crocodile.
+Marabout|Oiseau|1|🐦|@AF|P,Z|Un grand oiseau à la tête chauve et au long bec.
+Perroquet gris du Gabon|Oiseau|2|🦜|CD,AO|F|L’un des oiseaux les plus intelligents, capable d’imiter la voix humaine.
+Scarabée Goliath|Insecte|2|🪲|CD,AO,AE|F|L’un des plus lourds insectes du monde.
+Ours malais|Mammifère|2|🐻|SE,ID,MM,IN|F|Le plus petit des ours, avec une très longue langue pour attraper le miel.
+Panthère nébuleuse|Mammifère|3|🐆|SE,MM,IN,CN|F|Un félin aux grandes taches en nuages, excellent grimpeur.
+Loris lent|Mammifère|3|🐒|SE,ID,MM|F|Un petit primate aux grands yeux qui se déplace tout doucement.
+Binturong|Mammifère|3|🐾|SE,ID|F|Il sent le pop-corn et possède une queue qui s’enroule comme une main.
+Python réticulé|Reptile|2|🐍|SE,ID,MM,IN|F,Z|L’un des plus longs serpents du monde.
+Canard mandarin|Oiseau|2|🦆|CN,JP,KR|Z|Le mâle est l’un des plus colorés de tous les canards.
+Cerf sika|Mammifère|1|🦌|JP,KR,CN|F|Un cerf tacheté qui vit près des temples du Japon.
+Salamandre géante du Japon|Amphibien|3|🦎|JP|R|Un amphibien qui peut dépasser un mètre de long.
+Cheval de Przewalski|Mammifère|3|🐎|MN,CN,KZ|P|Le dernier vrai cheval sauvage, sauvé de l’extinction.
+Gerboise|Mammifère|1|🐭|MN,CN,KZ,ME|D|Un petit rongeur du désert qui avance par bonds, comme un kangourou.
+Aigle des steppes|Oiseau|2|🦅|KZ,MN,RU|P|Un grand rapace brun qui plane au-dessus des plaines.
+Dingo|Mammifère|1|🐕|AU|D,P|Le chien sauvage d’Australie.
+Échidné|Mammifère|2|🦔|AU|F,P|Un mammifère couvert de piquants qui pond des œufs.
+Émeu|Oiseau|1|🐦|AU|P|Un grand oiseau coureur qui ne vole pas.
+Kookaburra|Oiseau|1|🐦|AU|F|Son cri ressemble à un grand éclat de rire.
+Wallaby|Mammifère|1|🦘|AU|F,P|Un petit cousin du kangourou.
+Dragon barbu|Reptile|1|🦎|AU|D|Un lézard qui gonfle sa « barbe » pour impressionner.
+Perruche ondulée|Oiseau|1|🦜|AU|D,P|Elle vit en immenses nuées vertes et jaunes dans l’intérieur de l’Australie.
+Serpent taïpan|Reptile|3|🐍|AU|P|L’un des serpents les plus venimeux du monde, mais très discret.
+Oiseau de paradis|Oiseau|3|🐦|ID|F|Le mâle danse en déployant de magnifiques plumes.
+Takahé|Oiseau|3|🐦|NZ|M|Un grand oiseau bleu qu’on croyait disparu et qu’on a retrouvé en 1948.
+Manchot Adélie|Oiseau|2|🐧|AR,CL,NZ,AU|N,C|Un petit manchot de l’Antarctique qui construit son nid avec des cailloux.
+Faucon pèlerin|Oiseau|2|🦅|@ALL|M,C|L’animal le plus rapide du monde : il pique à plus de 300 km/h.
+Hirondelle rustique|Oiseau|1|🐦|@ALL|P,F|Elle migre chaque année sur des milliers de kilomètres.
+Fourmi rousse|Insecte|1|🐜|@EU,@AS,@NA|F|Elle construit d’énormes dômes d’aiguilles de pin dans les forêts.
+Bourdon terrestre|Insecte|1|🐝|@EU,@AS|P,F|Un gros insecte velu qui butine même par temps frais.
+Mante religieuse|Insecte|1|🦗|ES,IT,FR,GR,TR,MA,EG|P,D|Elle reste immobile, pattes avant repliées, puis capture ses proies d’un geste éclair.
+Libellule déprimée|Insecte|1|🦟|@EU,@AS,MA|Z,R|Elle chasse au-dessus des mares et peut voler dans tous les sens.
+Grillon champêtre|Insecte|1|🦗|@EU,MA|P|Le mâle chante devant son terrier en frottant ses ailes.
+Sauterelle verte|Insecte|1|🦗|@EU,@AS|P|Verte comme l’herbe, elle saute très loin avec ses pattes arrière.
+Criquet migrateur|Insecte|1|🦗|@AF,@AS,ES|P,D|Il vole en essaims qui peuvent dévorer des champs entiers.
+Perce-oreille|Insecte|1|🪲|@EU,@NA,@AS|F,P|Il porte une petite pince à l’arrière du corps et se cache sous les pierres.
+Cétoine dorée|Insecte|1|🪲|@EU,@AS|F,P|Un scarabée vert métallique, qui se pose sur les fleurs.
+Hanneton commun|Insecte|1|🪲|@EU,@AS|F,P|Il vole le soir au printemps, avec de belles antennes en éventail.
+Moustique tigre|Insecte|1|🦟|@AS,@AF,@SA,@NA,IT,ES,FR|Z,F,U|Rayé de noir
+
+
+===== MATCH 'sauv' AT 323027 =====
+,P|Un petit insecte des cactus dont on tire un colorant rouge.
+Scarabée de Noël|Insecte|1|🪲|AU|F,P|Un scarabée aux reflets métalliques qui vole en décembre.
+Ornithoptère de Richmond|Insecte|3|🦋|AU|F|Un grand papillon du Queensland, au vol lent et majestueux.
+Ver à soie|Insecte|1|🐛|CN,JP,KR,IN|F,U|Sa chenille fabrique un cocon de soie, élevée depuis plus de 5 000 ans en Chine.
+Apollon des Rocheuses|Insecte|2|🦋|CA,US|M|Un papillon blanc et rouge des hautes montagnes d’Amérique du Nord.
+Bec-en-sabot du Nil|Oiseau|2|🐦|@AF|Z,R|Un grand oiseau gris au bec énorme en forme de sabot, qui chasse les poissons dans les marais.|SS,UG,ZM
+Cobe de Mrs Gray|Mammifère|3|🦌|@AF|Z,P|Une antilope des marais du Nil, aux longues cornes en forme de lyre, qui migre en grands troupeaux.|SS,ET
+Gorille des plaines de l’Ouest|Mammifère|3|🦍|@AF|F|Un grand singe de la forêt tropicale d’Afrique centrale, qui se nourrit de feuilles et de fruits.|CF,CG,GA,CM
+Éléphant de forêt|Mammifère|2|🐘|@AF|F|Un éléphant plus petit que celui de la savane, aux défenses droites, qui vit sous la forêt tropicale.|CF,CG,GA,CM,CD
+Addax|Mammifère|3|🦌|@AF|D|Une antilope blanche du Sahara, aux cornes en spirale, presque disparue à l’état sauvage.|TD,NE
+Oryx algazelle|Mammifère|3|🦌|@AF|D|Une grande antilope du Sahara aux longues cornes droites, réintroduite au Tchad.|TD,NE
+Crocodile des gueltas|Reptile|3|🐊|@AF|D,Z|Un petit groupe de crocodiles du Nil isolés dans les points d’eau du massif de l’Ennedi.|TD
+Cichlidés du lac Malawi|Poisson|2|🐟|@AF|R|Des petits poissons très colorés qui vivent par centaines d’espèces dans le lac Malawi.|MW,TZ,MZ
+Isard|Mammifère|2|🐐|@EU|M|Le chamois des Pyrénées, un agile petit bovidé de montagne.|AD,ES,FR
+Lynx des Balkans|Mammifère|4|🐱|@EU|M,F|Un lynx très rare, l’un des félins les plus menacés d’Europe, qui vit dans les montagnes des Balkans.|XK,MK,AL
+Grue royale|Oiseau|2|🐦|@AF|P,Z|Une grande grue grise à la huppe dorée, emblème de l’Ouganda.|BI,UG,RW,KE
+Chimpanzé de l’Est|Mammifère|3|🐒|@AF|F|Un singe très intelligent qui utilise des outils et vit en groupes dans la forêt.|BI,RW,TZ,UG
+Hippopotame du Zambèze|Mammifère|1|🦛|@AF|R,Z|Un grand animal qui passe la journée dans l’eau et sort brouter la nuit.|ZM,ZW,MW
+Léopard de Luangwa|Mammifère|3|🐆|@AF|P,F|Un grand félin tacheté qui chasse la nuit dans les arbres et la savane de la vallée de la Luangwa.|ZM,ZW
+Chien sauvage d’Afrique|Mammifère|3|🐕|@AF|P|Un chasseur de meute aux taches orange, noir et blanc, qui coopère pour chasser.|ZW,BW,ZM,TZ
+Mouflon de Marco Polo|Mammifère|3|🐏|@AS|M|Un grand mouton sauvage aux cornes en spirale, qui vit sur les hauts plateaux du Pamir.|TJ,KG,AF
+Takin du Bhoutan|Mammifère|3|🐐|@AS|M,F|L’animal national du Bhoutan, un étrange bovidé de montagne qui tient à la fois de la chèvre et de la vache.|BT,NP,CN
+Grue à cou noir|Oiseau|3|🐦|@AS|Z,M|Un grand oiseau qui passe l’hiver dans les vallées du Bhoutan et suit une grande migration.|BT,CN,IN
+Ours brun des Carpates|Mammifère|2|🐻|@EU|F,M|Un grand ours des forêts de montagne, omnivore, qui hiberne l’hiver.|SK,HU,RO,MD
+Pélican frisé|Oiseau|3|🦢|@EU|Z|Un énorme oiseau au bec à poche, qui pêche dans les lacs des Balkans.|MK,AL,ME,RS
+Truite d’Ohrid|Poisson|3|🐟|@EU|R|Un poisson qui ne vit que dans le lac d’Ohrid, et nulle part ailleurs.|MK,AL
+Jaguar du Chaco|Mammifère|3|🐆|@SA|F|Le plus grand félin d’Amérique, qui chasse dans les forêts sèches du Chaco.|PY,BO,AR
+Tatou géant|Mammifère|3|🦔|@SA|F,P|Un tatou énorme, aux longues griffes, qui creuse des terriers de plus de deux mètres.|PY,BO,BR
+Chat sauvage d’Europe|Mammifère|2|🐱|@EU|F|Un petit félin tigré et discret des vieilles forêts, au pelage plus épais que celui du chat domestique.|LU,DE,BE,FR
+Casoar à
+
+
+===== MATCH 'sauv' AT 324199 =====
+, presque disparue à l’état sauvage.|TD,NE
+Oryx algazelle|Mammifère|3|🦌|@AF|D|Une grande antilope du Sahara aux longues cornes droites, réintroduite au Tchad.|TD,NE
+Crocodile des gueltas|Reptile|3|🐊|@AF|D,Z|Un petit groupe de crocodiles du Nil isolés dans les points d’eau du massif de l’Ennedi.|TD
+Cichlidés du lac Malawi|Poisson|2|🐟|@AF|R|Des petits poissons très colorés qui vivent par centaines d’espèces dans le lac Malawi.|MW,TZ,MZ
+Isard|Mammifère|2|🐐|@EU|M|Le chamois des Pyrénées, un agile petit bovidé de montagne.|AD,ES,FR
+Lynx des Balkans|Mammifère|4|🐱|@EU|M,F|Un lynx très rare, l’un des félins les plus menacés d’Europe, qui vit dans les montagnes des Balkans.|XK,MK,AL
+Grue royale|Oiseau|2|🐦|@AF|P,Z|Une grande grue grise à la huppe dorée, emblème de l’Ouganda.|BI,UG,RW,KE
+Chimpanzé de l’Est|Mammifère|3|🐒|@AF|F|Un singe très intelligent qui utilise des outils et vit en groupes dans la forêt.|BI,RW,TZ,UG
+Hippopotame du Zambèze|Mammifère|1|🦛|@AF|R,Z|Un grand animal qui passe la journée dans l’eau et sort brouter la nuit.|ZM,ZW,MW
+Léopard de Luangwa|Mammifère|3|🐆|@AF|P,F|Un grand félin tacheté qui chasse la nuit dans les arbres et la savane de la vallée de la Luangwa.|ZM,ZW
+Chien sauvage d’Afrique|Mammifère|3|🐕|@AF|P|Un chasseur de meute aux taches orange, noir et blanc, qui coopère pour chasser.|ZW,BW,ZM,TZ
+Mouflon de Marco Polo|Mammifère|3|🐏|@AS|M|Un grand mouton sauvage aux cornes en spirale, qui vit sur les hauts plateaux du Pamir.|TJ,KG,AF
+Takin du Bhoutan|Mammifère|3|🐐|@AS|M,F|L’animal national du Bhoutan, un étrange bovidé de montagne qui tient à la fois de la chèvre et de la vache.|BT,NP,CN
+Grue à cou noir|Oiseau|3|🐦|@AS|Z,M|Un grand oiseau qui passe l’hiver dans les vallées du Bhoutan et suit une grande migration.|BT,CN,IN
+Ours brun des Carpates|Mammifère|2|🐻|@EU|F,M|Un grand ours des forêts de montagne, omnivore, qui hiberne l’hiver.|SK,HU,RO,MD
+Pélican frisé|Oiseau|3|🦢|@EU|Z|Un énorme oiseau au bec à poche, qui pêche dans les lacs des Balkans.|MK,AL,ME,RS
+Truite d’Ohrid|Poisson|3|🐟|@EU|R|Un poisson qui ne vit que dans le lac d’Ohrid, et nulle part ailleurs.|MK,AL
+Jaguar du Chaco|Mammifère|3|🐆|@SA|F|Le plus grand félin d’Amérique, qui chasse dans les forêts sèches du Chaco.|PY,BO,AR
+Tatou géant|Mammifère|3|🦔|@SA|F,P|Un tatou énorme, aux longues griffes, qui creuse des terriers de plus de deux mètres.|PY,BO,BR
+Chat sauvage d’Europe|Mammifère|2|🐱|@EU|F|Un petit félin tigré et discret des vieilles forêts, au pelage plus épais que celui du chat domestique.|LU,DE,BE,FR
+Casoar à casque|Oiseau|3|🐦|@AS|F|Un grand oiseau de la jungle qui ne vole pas, au casque sur la tête et aux plumes noires.|PG
+Kangourou arboricole|Mammifère|3|🦘|@AS|F|Un kangourou qui grimpe aux arbres de la forêt tropicale.|PG
+Tarsier des Philippines|Mammifère|3|🐒|@AS|F|L’un des plus petits primates du monde, aux yeux énormes.|PH
+Éléphant du désert du Gourma|Mammifère|4|🐘|@AF|D|Les derniers éléphants du Mali, qui parcourent de longues distances en quête d’eau.|ML
+Hippopotame du Niger|Mammifère|2|🦛|@AF|R,Z|Un hippopotame qui vit dans les eaux du fleuve Niger.|ML,NE,BF
+Gelada|Mammifère|3|🐒|@AF|M|Un singe qui broute l’herbe sur les falaises des hauts plateaux d’Éthiopie, avec une tache rouge sur la poitrine.|ET
+Loup d’Éthiopie|Mammifère|4|🐺|@AF|M|Le canidé le plus rare d’Afrique, roux et fin, qui vit dans les hautes montagnes d’Éthiopie.|ET
+Bouquetin walia|Mammifère|4|🐐|@AF|M|Un bouquetin des falaises des monts Simien, que l’on ne trouve nulle part ailleurs au monde.|ET
+Rhinocéros blanc du Botswana|Mammifère|3|🦏|@AF|P|Un énorme herbivore des plaines qui broute l’herbe à longueur de journée.|BW,ZW,SZ
+Lycaon du Delta|Mammifère|3|🐕|@AF|P,Z|Un chien sauvage que l’on c
+
+
+===== MATCH 'sauv' AT 325366 =====
+allée de la Luangwa.|ZM,ZW
+Chien sauvage d’Afrique|Mammifère|3|🐕|@AF|P|Un chasseur de meute aux taches orange, noir et blanc, qui coopère pour chasser.|ZW,BW,ZM,TZ
+Mouflon de Marco Polo|Mammifère|3|🐏|@AS|M|Un grand mouton sauvage aux cornes en spirale, qui vit sur les hauts plateaux du Pamir.|TJ,KG,AF
+Takin du Bhoutan|Mammifère|3|🐐|@AS|M,F|L’animal national du Bhoutan, un étrange bovidé de montagne qui tient à la fois de la chèvre et de la vache.|BT,NP,CN
+Grue à cou noir|Oiseau|3|🐦|@AS|Z,M|Un grand oiseau qui passe l’hiver dans les vallées du Bhoutan et suit une grande migration.|BT,CN,IN
+Ours brun des Carpates|Mammifère|2|🐻|@EU|F,M|Un grand ours des forêts de montagne, omnivore, qui hiberne l’hiver.|SK,HU,RO,MD
+Pélican frisé|Oiseau|3|🦢|@EU|Z|Un énorme oiseau au bec à poche, qui pêche dans les lacs des Balkans.|MK,AL,ME,RS
+Truite d’Ohrid|Poisson|3|🐟|@EU|R|Un poisson qui ne vit que dans le lac d’Ohrid, et nulle part ailleurs.|MK,AL
+Jaguar du Chaco|Mammifère|3|🐆|@SA|F|Le plus grand félin d’Amérique, qui chasse dans les forêts sèches du Chaco.|PY,BO,AR
+Tatou géant|Mammifère|3|🦔|@SA|F,P|Un tatou énorme, aux longues griffes, qui creuse des terriers de plus de deux mètres.|PY,BO,BR
+Chat sauvage d’Europe|Mammifère|2|🐱|@EU|F|Un petit félin tigré et discret des vieilles forêts, au pelage plus épais que celui du chat domestique.|LU,DE,BE,FR
+Casoar à casque|Oiseau|3|🐦|@AS|F|Un grand oiseau de la jungle qui ne vole pas, au casque sur la tête et aux plumes noires.|PG
+Kangourou arboricole|Mammifère|3|🦘|@AS|F|Un kangourou qui grimpe aux arbres de la forêt tropicale.|PG
+Tarsier des Philippines|Mammifère|3|🐒|@AS|F|L’un des plus petits primates du monde, aux yeux énormes.|PH
+Éléphant du désert du Gourma|Mammifère|4|🐘|@AF|D|Les derniers éléphants du Mali, qui parcourent de longues distances en quête d’eau.|ML
+Hippopotame du Niger|Mammifère|2|🦛|@AF|R,Z|Un hippopotame qui vit dans les eaux du fleuve Niger.|ML,NE,BF
+Gelada|Mammifère|3|🐒|@AF|M|Un singe qui broute l’herbe sur les falaises des hauts plateaux d’Éthiopie, avec une tache rouge sur la poitrine.|ET
+Loup d’Éthiopie|Mammifère|4|🐺|@AF|M|Le canidé le plus rare d’Afrique, roux et fin, qui vit dans les hautes montagnes d’Éthiopie.|ET
+Bouquetin walia|Mammifère|4|🐐|@AF|M|Un bouquetin des falaises des monts Simien, que l’on ne trouve nulle part ailleurs au monde.|ET
+Rhinocéros blanc du Botswana|Mammifère|3|🦏|@AF|P|Un énorme herbivore des plaines qui broute l’herbe à longueur de journée.|BW,ZW,SZ
+Lycaon du Delta|Mammifère|3|🐕|@AF|P,Z|Un chien sauvage que l’on croise dans le delta de l’Okavango.|BW
+Python birman|Reptile|3|🐍|@AS|F,Z|Un très grand serpent constricteur des forêts d’Asie du Sud-Est.|MM,LA,TH
+Gaur|Mammifère|3|🐃|@AS|F|Le plus grand bovin sauvage du monde, au pelage sombre et aux chaussettes blanches.|MM,LA,KH,TH
+Gibbon à mains blanches|Mammifère|2|🐒|@AS|F|Un singe acrobate qui se balance de branche en branche en lançant des cris puissants.|LA,TH,MM
+Carpe de Bohême|Poisson|1|🐟|@EU|Z|Une carpe d’élevage des étangs tchèques, plat traditionnel de Noël.|CZ
+Élan|Mammifère|2|🫎|@EU|F,Z|Le plus grand cerf du monde, qui vit dans les forêts et les marais du nord.|EE,LV,LT,FI,BY
+Glouton|Mammifère|2|🐾|@NA|N,F|Un costaud des forêts du nord, redoutable malgré sa taille de petit chien.
+Fouine|Mammifère|1|🐾|@EU|F,P|Un petit carnivore agile qui se faufile dans les greniers et les vieux murs.
+Hermine|Mammifère|1|🐾|@EU|F,N|Son pelage devient blanc en hiver, avec seulement le bout de la queue noir.
+Loutre géante|Mammifère|3|🦦|@SA|Z,R|La plus longue des loutres, qui vit en famille dans les rivières d’Amazonie.
+Chacal doré|Mammifère|1|🐺|@AF|P,D|Un petit canidé rusé, qui vit en couple et mange de tout.
+Caracal|Mammifèr
+
+
+===== MATCH 'sauv' AT 326681 =====
+celui du chat domestique.|LU,DE,BE,FR
+Casoar à casque|Oiseau|3|🐦|@AS|F|Un grand oiseau de la jungle qui ne vole pas, au casque sur la tête et aux plumes noires.|PG
+Kangourou arboricole|Mammifère|3|🦘|@AS|F|Un kangourou qui grimpe aux arbres de la forêt tropicale.|PG
+Tarsier des Philippines|Mammifère|3|🐒|@AS|F|L’un des plus petits primates du monde, aux yeux énormes.|PH
+Éléphant du désert du Gourma|Mammifère|4|🐘|@AF|D|Les derniers éléphants du Mali, qui parcourent de longues distances en quête d’eau.|ML
+Hippopotame du Niger|Mammifère|2|🦛|@AF|R,Z|Un hippopotame qui vit dans les eaux du fleuve Niger.|ML,NE,BF
+Gelada|Mammifère|3|🐒|@AF|M|Un singe qui broute l’herbe sur les falaises des hauts plateaux d’Éthiopie, avec une tache rouge sur la poitrine.|ET
+Loup d’Éthiopie|Mammifère|4|🐺|@AF|M|Le canidé le plus rare d’Afrique, roux et fin, qui vit dans les hautes montagnes d’Éthiopie.|ET
+Bouquetin walia|Mammifère|4|🐐|@AF|M|Un bouquetin des falaises des monts Simien, que l’on ne trouve nulle part ailleurs au monde.|ET
+Rhinocéros blanc du Botswana|Mammifère|3|🦏|@AF|P|Un énorme herbivore des plaines qui broute l’herbe à longueur de journée.|BW,ZW,SZ
+Lycaon du Delta|Mammifère|3|🐕|@AF|P,Z|Un chien sauvage que l’on croise dans le delta de l’Okavango.|BW
+Python birman|Reptile|3|🐍|@AS|F,Z|Un très grand serpent constricteur des forêts d’Asie du Sud-Est.|MM,LA,TH
+Gaur|Mammifère|3|🐃|@AS|F|Le plus grand bovin sauvage du monde, au pelage sombre et aux chaussettes blanches.|MM,LA,KH,TH
+Gibbon à mains blanches|Mammifère|2|🐒|@AS|F|Un singe acrobate qui se balance de branche en branche en lançant des cris puissants.|LA,TH,MM
+Carpe de Bohême|Poisson|1|🐟|@EU|Z|Une carpe d’élevage des étangs tchèques, plat traditionnel de Noël.|CZ
+Élan|Mammifère|2|🫎|@EU|F,Z|Le plus grand cerf du monde, qui vit dans les forêts et les marais du nord.|EE,LV,LT,FI,BY
+Glouton|Mammifère|2|🐾|@NA|N,F|Un costaud des forêts du nord, redoutable malgré sa taille de petit chien.
+Fouine|Mammifère|1|🐾|@EU|F,P|Un petit carnivore agile qui se faufile dans les greniers et les vieux murs.
+Hermine|Mammifère|1|🐾|@EU|F,N|Son pelage devient blanc en hiver, avec seulement le bout de la queue noir.
+Loutre géante|Mammifère|3|🦦|@SA|Z,R|La plus longue des loutres, qui vit en famille dans les rivières d’Amazonie.
+Chacal doré|Mammifère|1|🐺|@AF|P,D|Un petit canidé rusé, qui vit en couple et mange de tout.
+Caracal|Mammifère|2|🐱|@AF|D,P|Un félin aux oreilles à pinceaux, capable de sauter pour attraper des oiseaux en vol.
+Serval|Mammifère|2|🐱|@AF|P,Z|Un félin aux grandes oreilles et aux longues pattes, excellent chasseur dans l’herbe haute.
+Chat des sables|Mammifère|3|🐱|@AF|D|Un petit chat du désert, aux coussinets couverts de poils pour marcher sur le sable brûlant.
+Lion d’Asie|Mammifère|3|🦁|@AS|F,P|Un lion rare, qui ne vit plus que dans une forêt de l’ouest de l’Inde.
+Hyène rayée|Mammifère|2|🐾|@AF|D,P|Une hyène discrète et nocturne, plus petite que la hyène tachetée.
+Mangouste rayée|Mammifère|1|🐾|@AF|P|Une petite mangouste qui vit en bande et casse les œufs sur des pierres.
+Civette africaine|Mammifère|2|🐾|@AF|F|Un animal nocturne à la fourrure tachetée, qui mange fruits, insectes et petits animaux.
+Daim|Mammifère|1|🦌|@EU|F,P|Un cerf tacheté de blanc en été, aux bois en forme de pelle.
+Cerf axis|Mammifère|2|🦌|@AS|F,P|Un cerf tacheté toute l’année, très courant dans les forêts de l’Inde.
+Wapiti|Mammifère|2|🦌|@NA|F,M|Un grand cerf d’Amérique du Nord dont le mâle pousse de grands cris en automne.
+Muntjac|Mammifère|2|🦌|@AS|F|Un petit cerf aboyeur d’Asie, dont les mâles ont de courtes défenses.
+Springbok|Mammifère|1|🐐|@AF|P,D|Une gazelle d’Afrique australe qui fait des bonds de plusieurs mètres.
+Grand koudou|Mammifère
+
+
+===== MATCH 'sauv' AT 329998 =====
+e l’année, très courant dans les forêts de l’Inde.
+Wapiti|Mammifère|2|🦌|@NA|F,M|Un grand cerf d’Amérique du Nord dont le mâle pousse de grands cris en automne.
+Muntjac|Mammifère|2|🦌|@AS|F|Un petit cerf aboyeur d’Asie, dont les mâles ont de courtes défenses.
+Springbok|Mammifère|1|🐐|@AF|P,D|Une gazelle d’Afrique australe qui fait des bonds de plusieurs mètres.
+Grand koudou|Mammifère|2|🐐|@AF|P,F|Une antilope aux superbes cornes en spirale.
+Éland du Cap|Mammifère|2|🐐|@AF|P|La plus grande des antilopes, qui peut peser près d’une tonne.
+Bouquetin de Sibérie|Mammifère|2|🐐|@AS|M|Un bouquetin des montagnes d’Asie centrale, aux immenses cornes recourbées.
+Chèvre des Rocheuses|Mammifère|2|🐐|@NA|M|Une chèvre blanche qui grimpe sur les falaises les plus abruptes.
+Antilope cervicapre|Mammifère|2|🐐|@AS|P|Une antilope de l’Inde, aux cornes en tire-bouchon.
+Nilgaut|Mammifère|2|🐐|@AS|P,F|La plus grande antilope d’Asie, de la taille d’un cheval.
+Buffle d’eau|Mammifère|1|🐃|@AS|Z|Un buffle qui adore se baigner et que l’on utilise dans les rizières.
+Babiroussa|Mammifère|3|🐗|@AS|F|Un sanglier d’Indonésie, aux défenses qui poussent à travers le museau.
+Pécari à collier|Mammifère|1|🐗|@SA|F|Un petit cochon sauvage d’Amérique qui vit en troupeau.
+Âne sauvage d’Afrique|Mammifère|3|🫏|@AF|D|L’ancêtre de nos ânes, devenu très rare dans les déserts de la Corne de l’Afrique.
+Zèbre de Grévy|Mammifère|3|🦓|@AF|P|Le plus grand des zèbres, aux fines rayures et aux grandes oreilles rondes.
+Kiang|Mammifère|3|🐴|@AS|M,P|Un âne sauvage du plateau tibétain, qui galope à plus de 60 km/h.
+Porc-épic|Mammifère|1|🦔|@AF|F,P|Un rongeur couvert de longs piquants qu’il dresse pour se défendre.
+Rat-taupe nu|Mammifère|3|🐀|@AF|D|Un petit rongeur sans poils qui vit sous terre en colonie, comme les abeilles.
+Agouti|Mammifère|1|🐀|@SA|F|Un rongeur qui enterre des graines et fait pousser sans le vouloir de nouveaux arbres.
+Mara|Mammifère|2|🐇|@SA|P|Un grand rongeur de Patagonie qui ressemble à un lièvre aux longues pattes.
+Écureuil volant|Mammifère|2|🐿️|@AS|F|Il plane d’arbre en arbre grâce à une peau tendue entre ses pattes.
+Rat musqué|Mammifère|1|🐀|@NA|Z|Un rongeur nageur des marais, qui construit des huttes en roseaux.
+Lièvre d’Europe|Mammifère|1|🐇|@EU|P|Un coureur rapide qui peut atteindre 70 km/h dans les champs.
+Lapin de garenne|Mammifère|1|🐇|@EU|P,F|Il vit en colonie dans des terriers appelés garennes.
+Pika|Mammifère|2|🐹|@AS|M|Un petit « lièvre siffleur » de montagne qui fait des réserves de foin pour l’hiver.
+Capucin|Mammifère|1|🐒|@SA|F|Un singe malin qui casse les noix avec des pierres.
+Saïmiri|Mammifère|2|🐒|@SA|F|Un petit singe écureuil d’Amazonie, très bruyant et très vif.
+Singe-araignée|Mammifère|2|🐒|@SA|F|Un singe aux longs membres et à la queue préhensile qui lui sert de cinquième main.
+Tamarin lion doré|Mammifère|3|🐒|@SA|F|Un tout petit singe roux, à la crinière dorée, de la forêt atlantique du Brésil.
+Colobe guéréza|Mammifère|2|🐒|@AF|F|Un singe noir et blanc aux longs poils, qui vit dans les arbres.
+Nasique|Mammifère|3|🐒|@AS|F,Z|Un singe de Bornéo au très long nez, qui nage bien.
+Sifaka|Mammifère|2|🐒|@AF|F|Un lémurien de Madagascar qui avance au sol en bondissant sur le côté.
+Indri|Mammifère|3|🐒|@AF|F|Le plus grand des lémuriens, dont le chant s’entend à des kilomètres.
+Pipistrelle commune|Mammifère|1|🦇|@EU|F,P|La plus petite chauve-souris d’Europe, qui mange des centaines de moustiques par nuit.
+Grand rhinolophe|Mammifère|2|🦇|@EU|F|Une chauve-souris qui s’enveloppe dans ses ailes pour dormir tête en bas.
+Renard volant|Mammifère|2|🦇|@AS|F|Une immense chauve-souris frugivore, dont les ailes mesurent plus d’un mètre.
+Vampire commun|Mammifère|2|🦇|@SA|F|Une chauve-souris qui se nou
+
+
+===== MATCH 'sauv' AT 345623 =====
+e un jet de liquide brûlant pour se défendre.
+Grand capricorne|Insecte|2|🪲|@EU|F|Un coléoptère aux très longues antennes, dont les larves vivent dans les vieux chênes.
+Rosalie des Alpes|Insecte|3|🪲|@EU|F,M|Un longicorne bleu-gris aux antennes tachetées de noir.
+Doryphore|Insecte|1|🪲|@NA|P|Un coléoptère rayé qui dévore les feuilles de pommes de terre.
+Criocère du lis|Insecte|1|🪲|@EU|P|Un petit coléoptère rouge vif qui mange les lis.
+Charançon rouge du palmier|Insecte|2|🪲|@AS|F|Un charançon qui ravage les palmiers.
+Coccinelle à deux points|Insecte|1|🐞|@EU|P|Une coccinelle rouge à deux gros points noirs, grande mangeuse de pucerons.
+Coccinelle orange|Insecte|1|🐞|@EU|F|Une coccinelle orange à seize petits points blancs.
+Lucane rhinocéros|Insecte|3|🪲|@AS|F|Un coléoptère à cornes de la forêt d’Asie.
+Bupreste|Insecte|2|🪲|@EU|F|Un coléoptère aux reflets de métal, très prisé des collectionneurs.
+Nécrophore|Insecte|2|🪲|@EU|F|Un coléoptère qui enterre les petits animaux morts.
+Taupin|Insecte|1|🪲|@EU|P|Un coléoptère qui claque et rebondit en l’air pour se retourner.
+Bourdon des champs|Insecte|1|🐝|@EU|P|Un bourdon roux, très courant dans les prairies.
+Osmie rousse|Insecte|2|🐝|@EU|P|Une abeille sauvage solitaire qui pollinise les arbres fruitiers.
+Andrène|Insecte|1|🐝|@EU|P|Une abeille sauvage qui creuse son nid dans le sol.
+Frelon européen|Insecte|2|🐝|@EU|F|Une grande guêpe brune et jaune, peu agressive si on la laisse tranquille.
+Frelon asiatique|Insecte|2|🐝|@AS|F|Un frelon noir à pattes jaunes, arrivé en Europe au début des années 2000.
+Polistes|Insecte|1|🐝|@EU|P|Une guêpe qui construit de petits nids en forme de pomme d’arrosoir.
+Fourmi noire des jardins|Insecte|1|🐜|@EU|P|La petite fourmi noire de nos jardins, qui élève des pucerons.
+Fourmi charpentière|Insecte|2|🐜|@EU|F|Une grande fourmi qui creuse ses galeries dans le bois.
+Tenthrède|Insecte|1|🐝|@EU|P|Une « fausse guêpe » dont les larves ressemblent à des chenilles.
+Ichneumon|Insecte|2|🐝|@EU|F|Une guêpe parasite aux très longues antennes.
+Cynips du chêne|Insecte|2|🐝|@EU|F|Une minuscule guêpe qui provoque des boules (galles) sur les feuilles de chêne.
+Œdipode turquoise|Insecte|2|🦗|@EU|P|Un criquet aux ailes bleues qui ne se voient qu’en vol.
+Dectique verrucivore|Insecte|2|🦗|@EU|P|Une grosse sauterelle qui mange d’autres insectes.
+Éphippigère|Insecte|2|🦗|@EU|P|Une sauterelle qui chante très fort en été.
+Grillon domestique|Insecte|1|🦗|@EU|P|Un grillon qui aime la chaleur des maisons.
+Sympétrum rouge sang|Insecte|1|🪰|@EU|Z|Une libellule dont le mâle devient rouge vif à maturité.
+Aeschne bleue|Insecte|2|🪰|@EU|Z|Une grande libellule bleue qui patrouille au-dessus des mares.
+Agrion jouvencelle|Insecte|1|🪰|@EU|Z|Une fine demoiselle bleue qui plie ses ailes au repos.
+Caloptéryx éclatant|Insecte|2|🪰|@EU|R|Une demoiselle aux ailes bleues métalliques, au bord des rivières.
+Empuse commune|Insecte|2|🦗|@EU|P|Une mante élancée à la tête en forme de « cornet ».
+Mante géante d’Asie|Insecte|3|🦗|@AS|F|L’une des plus grandes mantes du monde, longue de 15 cm.
+Phasme bâton indien|Insecte|1|🪲|@AS|F|Un insecte qui ressemble à une brindille.
+Phyllie|Insecte|3|🍃|@AS|F|Un « insecte-feuille » parfaitement camouflé en feuille verte.
+Blatte de Madagascar|Insecte|2|🪳|@AF|F|Une grosse blatte qui siffle quand on la dérange.
+Cafard germanique|Insecte|1|🪳|@EU|P|Une petite blatte brune qui vit dans les cuisines.
+Moustique commun|Insecte|1|🦟|@EU|Z|Le moustique de nos étés, dont la femelle pique pour pondre.
+Anophèle|Insecte|2|🦟|@AF|Z|Le moustique qui transmet le paludisme.
+Syrphe ceinturé|Insecte|1|🪰|@EU|P|Une mouche qui imite la guêpe mais ne pique pas.
+Mouche bleue|Insecte|1|🪰|@EU|P|Une grosse mouche au corps bleu métallique.
+
+
+
+===== MATCH 'sauv' AT 353216 =====
+re|3|🌲|US|F,M|Un des plus grands êtres vivants de la planète, vieux de plus de 3 000 ans.
+Séquoia à feuilles d’if|Arbre|2|🌲|US|F,C|L’arbre le plus haut du monde : plus de 110 mètres.
+Sapin Douglas|Arbre|1|🌲|US,CA|F,M
+Sarracénie pourpre|Fleur|2|🌿|US,CA|Z|Une plante carnivore qui piège les insectes dans un tube.
+Dionée attrape-mouche|Fleur|3|🌿|US|Z|Une plante carnivore dont les pièges se referment en un dixième de seconde.|US
+Cacaoyer|Plante utile|2|🍫|AC,CO,VE,PE,BR,BO|F|L’arbre dont les graines servent à fabriquer le chocolat.
+Vanillier|Plante utile|2|🌿|MX,AC,CU,MG|F|Une orchidée dont la gousse donne la vanille.
+Orchidée|Fleur|1|🌸|@SA,AC,CU,@AS,MG,AU|F
+Bromélia|Fleur|1|🌺|AC,CU,CO,VE,PE,BR,BO,MX|F
+Palmier à cire|Arbre|3|🌴|CO|M,F|Le plus grand palmier du monde, emblème de la Colombie, qui atteint 60 mètres.|CO
+Araucaria du Chili|Arbre|3|🌲|CL,AR|M,F|Le « désespoir des singes » : un arbre qui ressemble à ceux des dinosaures.|CL,AR
+Victoria amazonica|Plante aquatique|3|🪷|BR,VE,CO,BO,PE|Z,R|Un nénuphar géant dont les feuilles portent un enfant.
+Hévéa|Plante utile|2|🌳|BR,PE,BO,VE,CO,SE,ID|F|L’arbre dont la sève donne le caoutchouc.
+Quinoa|Plante utile|1|🌾|PE,BO,CL,AR,CO|M,P
+Pomme de terre sauvage|Plante utile|1|🥔|PE,BO,CL,AR|M,P
+Yerba maté|Plante utile|1|🌿|AR,PY,BR|F
+Cactus des Andes|Plante grasse|1|🌵|PE,BO,CL,AR|D,M
+Quinquina|Arbre|2|🌳|PE,BO,CO,VE|F,M|L’écorce de cet arbre fournit la quinine, un médicament contre le paludisme.
+Palétuvier (mangrove)|Arbre|1|🌳|AC,CU,CO,VE,BR,PE,ID,SE,IN,AE,AO,AU|C,Z
+Edelweiss|Fleur|2|🌼|FR,IT,DE,ES,EE|M|La « fleur des neiges » des Alpes, protégée dans de nombreux pays.
+Gentiane|Fleur|1|🌸|FR,IT,DE,ES,GR,TR|M
+Lavande|Fleur|1|💜|FR,ES,IT,GR,TR,MA|P,M
+Olivier|Arbre|1|🫒|ES,IT,GR,TR,MA,FR,EG,ME|P,M
+Chêne-liège|Arbre|2|🌳|ES,IT,FR,MA|F|Son écorce, récoltée tous les 9 ans, donne les bouchons.
+Cyprès|Arbre|1|🌲|IT,GR,TR,ES,FR,MA,ME|P,M
+Vigne|Plante utile|1|🍇|FR,ES,IT,DE,GR,TR,MA,ME|P
+Tournesol|Fleur|1|🌻|FR,ES,IT,EE,RU,TR,US,AR|P
+Gui|Arbuste|1|🌿|FR,UK,DE,ES,IT,EE,GR|F
+Sabot-de-Vénus|Fleur|3|🌸|FR,DE,IT,UK,EE,SC,RU|F,M|La plus grande orchidée sauvage d’Europe, protégée.
+Rose de Damas|Fleur|2|🌹|TR,ME,MA,IT,FR,EG|P|Une rose parfumée cultivée pour l’eau de rose et l’huile essentielle.
+Bruyère|Arbuste|1|🌿|UK,FR,ES,SC,IS,DE,EE,RU|P,M
+Pin parasol|Arbre|1|🌲|IT,ES,FR,GR,TR,MA|P,C
+Genévrier|Arbuste|1|🌿|@EU,KZ,CN,US,CA|M,P
+Lichen d’Islande|Fougère et mousse|1|🌿|IS,SC,RU,CA,UK|N,M
+Cèdre du Liban|Arbre|2|🌲|ME,TR,MA|M|L’emblème du Liban, utilisé depuis l’Antiquité pour construire des navires.|LB,TR
+Papyrus|Plante aquatique|2|🌿|EG,AE,AA,CD|Z,R|La plante des Égyptiens, dont les tiges servaient à fabriquer du papier.
+Palmier dattier|Arbre|1|🌴|EG,MA,ME,AO,AE,IN|D,Z
+Baobab|Arbre|2|🌳|AA,ZA,MG,AO,AE|P|Un arbre géant au tronc énorme qui stocke de l’eau, vieux de plus de 1 000 ans.
+Acacia parasol|Arbre|1|🌳|AE,AA,ZA,AO,EG|P
+Caféier|Plante utile|1|☕|AE,AO,CD,BR,CO,VE,IN,SE,ID|F,M
+Aloe vera|Plante grasse|1|🌿|EG,MA,AE,AA,ME,AO|D,P
+Strelitzia|Fleur|1|🌺|ZA,AA|P,C
+Protéa royal|Fleur|2|🌸|ZA|M,P|La fleur nationale d’Afrique du Sud, aux pétales raides comme un artichaut.|ZA
+Euphorbe cactiforme|Plante grasse|1|🌵|AE,AA,ZA,AO,MA|D,P
+Ravenala (arbre du voyageur)|Arbre|2|🌴|MG|F|Un palmier en éventail dont le pied conserve de l’eau de pluie.|MG
+Baobab de Grandidier|Arbre|3|🌳|MG|P|Un baobab élancé, orné d’une allée célèbre à Madagascar.|MG
+Welwitschia|Plante grasse|4|🌿|AA|D|Une plante du désert de Namibie vivant plus de 1 000 ans, avec seulement deux feuilles qui poussent sans cesse.|NA
+Bambou|Herbe|1|🎋|CN,JP,KR,IN,SE,ID,MM,LK|F
+Thé (théier)|Plante utile|1|🍵|CN,IN,LK,JP,KR,SE,MM,AE|M,F
+Riz|Herbe|1|🌾|CN,IN,SE,ID,JP,KR,MM,LK|Z,P
+Lotus sacré|Plante aquatique|2|🪷|IN
+
+
+===== MATCH 'sauv' AT 354104 =====
+un arbre qui ressemble à ceux des dinosaures.|CL,AR
+Victoria amazonica|Plante aquatique|3|🪷|BR,VE,CO,BO,PE|Z,R|Un nénuphar géant dont les feuilles portent un enfant.
+Hévéa|Plante utile|2|🌳|BR,PE,BO,VE,CO,SE,ID|F|L’arbre dont la sève donne le caoutchouc.
+Quinoa|Plante utile|1|🌾|PE,BO,CL,AR,CO|M,P
+Pomme de terre sauvage|Plante utile|1|🥔|PE,BO,CL,AR|M,P
+Yerba maté|Plante utile|1|🌿|AR,PY,BR|F
+Cactus des Andes|Plante grasse|1|🌵|PE,BO,CL,AR|D,M
+Quinquina|Arbre|2|🌳|PE,BO,CO,VE|F,M|L’écorce de cet arbre fournit la quinine, un médicament contre le paludisme.
+Palétuvier (mangrove)|Arbre|1|🌳|AC,CU,CO,VE,BR,PE,ID,SE,IN,AE,AO,AU|C,Z
+Edelweiss|Fleur|2|🌼|FR,IT,DE,ES,EE|M|La « fleur des neiges » des Alpes, protégée dans de nombreux pays.
+Gentiane|Fleur|1|🌸|FR,IT,DE,ES,GR,TR|M
+Lavande|Fleur|1|💜|FR,ES,IT,GR,TR,MA|P,M
+Olivier|Arbre|1|🫒|ES,IT,GR,TR,MA,FR,EG,ME|P,M
+Chêne-liège|Arbre|2|🌳|ES,IT,FR,MA|F|Son écorce, récoltée tous les 9 ans, donne les bouchons.
+Cyprès|Arbre|1|🌲|IT,GR,TR,ES,FR,MA,ME|P,M
+Vigne|Plante utile|1|🍇|FR,ES,IT,DE,GR,TR,MA,ME|P
+Tournesol|Fleur|1|🌻|FR,ES,IT,EE,RU,TR,US,AR|P
+Gui|Arbuste|1|🌿|FR,UK,DE,ES,IT,EE,GR|F
+Sabot-de-Vénus|Fleur|3|🌸|FR,DE,IT,UK,EE,SC,RU|F,M|La plus grande orchidée sauvage d’Europe, protégée.
+Rose de Damas|Fleur|2|🌹|TR,ME,MA,IT,FR,EG|P|Une rose parfumée cultivée pour l’eau de rose et l’huile essentielle.
+Bruyère|Arbuste|1|🌿|UK,FR,ES,SC,IS,DE,EE,RU|P,M
+Pin parasol|Arbre|1|🌲|IT,ES,FR,GR,TR,MA|P,C
+Genévrier|Arbuste|1|🌿|@EU,KZ,CN,US,CA|M,P
+Lichen d’Islande|Fougère et mousse|1|🌿|IS,SC,RU,CA,UK|N,M
+Cèdre du Liban|Arbre|2|🌲|ME,TR,MA|M|L’emblème du Liban, utilisé depuis l’Antiquité pour construire des navires.|LB,TR
+Papyrus|Plante aquatique|2|🌿|EG,AE,AA,CD|Z,R|La plante des Égyptiens, dont les tiges servaient à fabriquer du papier.
+Palmier dattier|Arbre|1|🌴|EG,MA,ME,AO,AE,IN|D,Z
+Baobab|Arbre|2|🌳|AA,ZA,MG,AO,AE|P|Un arbre géant au tronc énorme qui stocke de l’eau, vieux de plus de 1 000 ans.
+Acacia parasol|Arbre|1|🌳|AE,AA,ZA,AO,EG|P
+Caféier|Plante utile|1|☕|AE,AO,CD,BR,CO,VE,IN,SE,ID|F,M
+Aloe vera|Plante grasse|1|🌿|EG,MA,AE,AA,ME,AO|D,P
+Strelitzia|Fleur|1|🌺|ZA,AA|P,C
+Protéa royal|Fleur|2|🌸|ZA|M,P|La fleur nationale d’Afrique du Sud, aux pétales raides comme un artichaut.|ZA
+Euphorbe cactiforme|Plante grasse|1|🌵|AE,AA,ZA,AO,MA|D,P
+Ravenala (arbre du voyageur)|Arbre|2|🌴|MG|F|Un palmier en éventail dont le pied conserve de l’eau de pluie.|MG
+Baobab de Grandidier|Arbre|3|🌳|MG|P|Un baobab élancé, orné d’une allée célèbre à Madagascar.|MG
+Welwitschia|Plante grasse|4|🌿|AA|D|Une plante du désert de Namibie vivant plus de 1 000 ans, avec seulement deux feuilles qui poussent sans cesse.|NA
+Bambou|Herbe|1|🎋|CN,JP,KR,IN,SE,ID,MM,LK|F
+Thé (théier)|Plante utile|1|🍵|CN,IN,LK,JP,KR,SE,MM,AE|M,F
+Riz|Herbe|1|🌾|CN,IN,SE,ID,JP,KR,MM,LK|Z,P
+Lotus sacré|Plante aquatique|2|🪷|IN,CN,JP,SE,KR,AU|Z|Une fleur sacrée de l’Inde et de la Chine : ses feuilles repoussent l’eau.
+Cerisier du Japon|Arbre|2|🌸|JP,KR,CN|F,M|Le sakura : sa floraison éphémère est fêtée chaque printemps.|JP
+Ginkgo|Arbre|3|🍃|CN,JP,KR|F|Un « fossile vivant » : son espèce existe depuis plus de 200 millions d’années.|CN
+Pivoine arbustive|Fleur|2|🌸|CN,JP,KR|M|La fleur impériale chinoise.|CN
+Rhododendron|Arbuste|1|🌺|IN,CN,MM,JP,KR,MN,TR,ME|M,F
+Ginseng|Plante utile|2|🌿|CN,KR,JP,RU|F,M|Une racine utilisée depuis des siècles en médecine traditionnelle.
+Épicéa de Sibérie|Arbre|1|🌲|RU,MN,KZ,CN|F,N
+Mélèze de Sibérie|Arbre|1|🌲|RU,MN,KZ,CN|F,N
+Edelweiss de l’Himalaya|Fleur|2|🌼|IN,CN,AF,MN|M|Une fleur cotonneuse qui survit au-dessus de 3 000 mètres.
+Pavot bleu de l’Himalaya|Fleur|3|🌸|IN,CN,MM|M|Une fleur bleu ciel rare qui pousse en haute montagne.|BT,NP,CN
+Safran|Plante utile|2|🌸|ME,ES,IN,GR,MA|P,
+
+
+===== MATCH 'sauv' AT 358772 =====
+|AU
+Wollemia|Arbre|4|🌲|AU|F,G|Un « pin dinosaure » que l’on croyait disparu, redécouvert en 1994 dans un canyon près de Sydney.|AU
+Fougère arborescente|Fougère et mousse|1|🌿|NZ,AU,ID,MG,CL,SE|F
+Kauri de Nouvelle-Zélande|Arbre|3|🌲|NZ|F|Un géant de plus de 2 000 ans, dont la résine fossile donne l’ambre kauri.|NZ
+Pōhutukawa|Arbre|2|🌺|NZ|C|L’« arbre de Noël » néo-zélandais aux fleurs rouges.|NZ
+Fougère argentée|Fougère et mousse|2|🌿|NZ|F|Un emblème de la Nouvelle-Zélande dont le dessous des feuilles est blanc argenté.|NZ
+Herbe des Pampas|Herbe|1|🌾|AR,PY,BR,CL|P
+Blé|Herbe|1|🌾|@EU,TR,ME,EG,IN,CN,KZ,RU,US,CA,AR,AU|P
+Maïs|Herbe|1|🌽|MX,AC,US,BR,AR,PE,CN,AO,AA,ZA|P
+Canne à sucre|Plante utile|1|🌿|BR,IN,CN,CU,AA,ZA,MG,SE,ID,AU,MX|P,Z
+Papayer|Plante utile|1|🍈|MX,AC,CU,BR,IN,SE,ID,AO,AE|F
+Sapin de Noël (sapin nordmann)|Arbre|1|🎄|TR,EE,RU|M,F
+Sureau|Arbuste|1|🌿|@EU,TR,MA,US|F,Z
+Roseau|Herbe|1|🌾|@EU,@AS,@NA,@AF,AU|Z,R
+Nénuphar blanc|Plante aquatique|1|🪷|@EU,TR,RU|Z,R
+Jacinthe d’eau|Plante aquatique|1|🪷|BR,AC,CU,CO,VE,IN,SE,ID,AO,AE,AA|Z,R
+Cactus de Noël|Plante grasse|1|🌵|BR|F,M
+Fleur de lotus bleu|Plante aquatique|2|🪷|EG|Z|La fleur sacrée de l’Égypte antique, associée à la renaissance.|EG
+Tulipe sauvage|Fleur|2|🌷|TR,KZ,ME,AF,GR|P,M|Elle vient des steppes d’Asie centrale et de Turquie, avant d’aller aux Pays-Bas.
+Chardon|Fleur|1|🌸|@EU,TR,MA,US,AR|P
+Myrtille|Arbuste|1|🫐|@EU,CA,US,AK,RU|F,M
+Sarracénie jaune|Fleur|2|🌿|US|Z|Une plante carnivore des marais de Caroline.
+Aloès en spirale|Plante grasse|3|🌵|@AF|M|Une plante des hauts plateaux du Lesotho dont les feuilles forment une spirale parfaite.|LS
+Baobab africain|Arbre|2|🌳|@AF|P|Un arbre géant au tronc énorme qui stocke l’eau, parfois vieux de plusieurs siècles.|MW,ZM,ZW,BF,NE,ML
+Mopane|Arbre|1|🌳|@AF|P|Un arbre de la savane dont les feuilles ont la forme d’ailes de papillon.|ZM,ZW,BW,MW
+Acacia à parasol|Arbre|1|🌳|@AF|P,D|Un arbre au feuillage plat qui donne de l’ombre aux animaux de la savane.|ZM,ZW,BW,SZ,SS,TD
+Palmier doum|Arbre|2|🌴|@AF|D,R|Un palmier de la zone sèche du Sahel dont le fruit est comestible.|TD,NE,ML,BF
+Karité|Arbre|2|🌳|@AF|P|Un arbre du Sahel dont les graines donnent le beurre de karité.|BF,ML,TD,CF
+Théier du Malawi|Arbuste|1|🌿|@AF|M|Un arbuste cultivé sur les pentes du Mulanje pour son thé.|MW
+Café d’Arabica|Plante utile|2|☕|@AF|M|Un arbuste de montagne dont les graines torréfiées donnent le café, né en Éthiopie.|ET,BI,RW,UG
+Cyprès de Mulanje|Arbre|3|🌲|@AF|M|Un conifère rare qui ne pousse que sur le mont Mulanje et ses environs.|MW
+Gentiane bleue|Fleur|2|🌸|@EU|M|Une fleur d’un bleu intense des prairies de montagne, dont la racine sert à faire des boissons.|LI,AD,CH,FR
+Rhododendron des Pyrénées|Arbuste|1|🌺|@EU|M|Un arbuste aux fleurs roses des montagnes pyrénéennes.|AD,ES,FR
+Orchis pourpre|Fleur|1|🌸|@EU|P,F|Une orchidée sauvage aux fleurs violettes des prairies calcaires.|LU,BE,FR,DE
+Pivoine des Balkans|Fleur|2|🌺|@EU|M|Une grande fleur rouge qui pousse dans les prairies des montagnes balkaniques.|XK,MK,AL,ME
+Abricotier|Arbre|1|🍑|@AS|M,P|Un arbre fruitier qui fleurit au printemps dans les vallées d’Arménie et d’Asie centrale.|AM,UZ,TJ,AZ
+Grenadier|Arbre|1|🍎|@AS|P|Un arbre dont les fruits à écorce dure renferment des centaines de graines rouges.|AM,AZ,TM,AF,UZ
+Rhododendron arboré|Arbuste|2|🌺|@AS|M|Un arbre fleuri aux fleurs rouges, qui couvre les forêts de montagne de l’Himalaya.|BT,NP
+Tulipe de Greig|Fleur|3|🌷|@AS|M,P|Une tulipe rouge de l’Asie centrale, ancêtre sauvage des tulipes de jardin.|TJ,UZ,KZ,TM
+Pistachier sauvage|Arbre|2|🌳|@AS|M|Un arbre des montagnes sèches d’Asie centrale dont on mange les graines.|TM,TJ,UZ,AF
+Pomme sauvage de Tian Shan|Arbre|3|🍎|@AS|M|L’ancêtre sauvage de 
+
+
+===== MATCH 'sauv' AT 360391 =====
+in|Arbre|2|🌳|@AF|P|Un arbre géant au tronc énorme qui stocke l’eau, parfois vieux de plusieurs siècles.|MW,ZM,ZW,BF,NE,ML
+Mopane|Arbre|1|🌳|@AF|P|Un arbre de la savane dont les feuilles ont la forme d’ailes de papillon.|ZM,ZW,BW,MW
+Acacia à parasol|Arbre|1|🌳|@AF|P,D|Un arbre au feuillage plat qui donne de l’ombre aux animaux de la savane.|ZM,ZW,BW,SZ,SS,TD
+Palmier doum|Arbre|2|🌴|@AF|D,R|Un palmier de la zone sèche du Sahel dont le fruit est comestible.|TD,NE,ML,BF
+Karité|Arbre|2|🌳|@AF|P|Un arbre du Sahel dont les graines donnent le beurre de karité.|BF,ML,TD,CF
+Théier du Malawi|Arbuste|1|🌿|@AF|M|Un arbuste cultivé sur les pentes du Mulanje pour son thé.|MW
+Café d’Arabica|Plante utile|2|☕|@AF|M|Un arbuste de montagne dont les graines torréfiées donnent le café, né en Éthiopie.|ET,BI,RW,UG
+Cyprès de Mulanje|Arbre|3|🌲|@AF|M|Un conifère rare qui ne pousse que sur le mont Mulanje et ses environs.|MW
+Gentiane bleue|Fleur|2|🌸|@EU|M|Une fleur d’un bleu intense des prairies de montagne, dont la racine sert à faire des boissons.|LI,AD,CH,FR
+Rhododendron des Pyrénées|Arbuste|1|🌺|@EU|M|Un arbuste aux fleurs roses des montagnes pyrénéennes.|AD,ES,FR
+Orchis pourpre|Fleur|1|🌸|@EU|P,F|Une orchidée sauvage aux fleurs violettes des prairies calcaires.|LU,BE,FR,DE
+Pivoine des Balkans|Fleur|2|🌺|@EU|M|Une grande fleur rouge qui pousse dans les prairies des montagnes balkaniques.|XK,MK,AL,ME
+Abricotier|Arbre|1|🍑|@AS|M,P|Un arbre fruitier qui fleurit au printemps dans les vallées d’Arménie et d’Asie centrale.|AM,UZ,TJ,AZ
+Grenadier|Arbre|1|🍎|@AS|P|Un arbre dont les fruits à écorce dure renferment des centaines de graines rouges.|AM,AZ,TM,AF,UZ
+Rhododendron arboré|Arbuste|2|🌺|@AS|M|Un arbre fleuri aux fleurs rouges, qui couvre les forêts de montagne de l’Himalaya.|BT,NP
+Tulipe de Greig|Fleur|3|🌷|@AS|M,P|Une tulipe rouge de l’Asie centrale, ancêtre sauvage des tulipes de jardin.|TJ,UZ,KZ,TM
+Pistachier sauvage|Arbre|2|🌳|@AS|M|Un arbre des montagnes sèches d’Asie centrale dont on mange les graines.|TM,TJ,UZ,AF
+Pomme sauvage de Tian Shan|Arbre|3|🍎|@AS|M|L’ancêtre sauvage de toutes les pommes cultivées, qui pousse dans les forêts du Kazakhstan.|KZ,KG
+Bambou géant|Herbe|1|🎋|@AS|F|Une herbe géante qui pousse de plusieurs dizaines de centimètres par jour.|LA,MM,BT
+Quebracho|Arbre|2|🌳|@SA|F|Un arbre au bois très dur du Chaco, dont le nom veut dire « casse-hache ».|PY,AR,BO
+Lapacho|Arbre|2|🌸|@SA|F|Un arbre qui se couvre de fleurs roses au printemps, emblème du Paraguay.|PY,BO,AR,BR
+Coca des Andes|Plante utile|1|🍃|@SA|M|Un arbuste dont les feuilles sont mâchées ou en infusion en altitude.|BO,PE
+Polylepis|Arbre|3|🌳|@SA|M|L’un des arbres qui poussent le plus haut au monde, dans les Andes.|BO,PE
+Totora|Plante aquatique|2|🪷|@SA|Z|Un roseau du lac Titicaca avec lequel on construit des bateaux et des îles flottantes.|BO,PE
+Pin de Bhoutan|Arbre|2|🌲|@AS|M|Un grand pin aux longues aiguilles des forêts de l’Himalaya.|BT,NP
+Tilleul|Arbre|1|🌳|@EU|F|Un grand arbre aux fleurs parfumées dont on fait des tisanes.|LT,LV,EE,BY,CZ,HU
+Seigle|Herbe|1|🌾|@EU|P|Une céréale rustique qui sert à faire le pain noir.|LT,LV,EE,BY
+Bleuet|Fleur|1|🌸|@EU|P|Une fleur bleue des champs de blé, emblème de nombreux pays.|LT,LV,EE,CZ,HU,SK
+Paprika|Plante utile|1|🌶️|@EU|P|Un piment doux dont on fait la poudre rouge, emblème de la cuisine hongroise.|HU,SK,RS
+Tokaj|Plante utile|2|🍇|@EU|P,M|Une vigne qui donne un vin blanc doux réputé, dans la région de Tokaj.|HU,SK
+Prunier|Arbre|1|🍑|@EU|P|Un arbre fruitier dont les prunes donnent aussi une eau-de-vie.|RS,BA,HU,SK,CZ
+Noix de coco|Plante utile|1|🥥|@AS|C|Un palmier côtier dont le fruit donne de l’eau, du lait et de la chair.|MV,PG,TL,PH
+Orchidée du paradis|Fleur|3
+
+
+===== MATCH 'sauv' AT 361099 =====
+uste de montagne dont les graines torréfiées donnent le café, né en Éthiopie.|ET,BI,RW,UG
+Cyprès de Mulanje|Arbre|3|🌲|@AF|M|Un conifère rare qui ne pousse que sur le mont Mulanje et ses environs.|MW
+Gentiane bleue|Fleur|2|🌸|@EU|M|Une fleur d’un bleu intense des prairies de montagne, dont la racine sert à faire des boissons.|LI,AD,CH,FR
+Rhododendron des Pyrénées|Arbuste|1|🌺|@EU|M|Un arbuste aux fleurs roses des montagnes pyrénéennes.|AD,ES,FR
+Orchis pourpre|Fleur|1|🌸|@EU|P,F|Une orchidée sauvage aux fleurs violettes des prairies calcaires.|LU,BE,FR,DE
+Pivoine des Balkans|Fleur|2|🌺|@EU|M|Une grande fleur rouge qui pousse dans les prairies des montagnes balkaniques.|XK,MK,AL,ME
+Abricotier|Arbre|1|🍑|@AS|M,P|Un arbre fruitier qui fleurit au printemps dans les vallées d’Arménie et d’Asie centrale.|AM,UZ,TJ,AZ
+Grenadier|Arbre|1|🍎|@AS|P|Un arbre dont les fruits à écorce dure renferment des centaines de graines rouges.|AM,AZ,TM,AF,UZ
+Rhododendron arboré|Arbuste|2|🌺|@AS|M|Un arbre fleuri aux fleurs rouges, qui couvre les forêts de montagne de l’Himalaya.|BT,NP
+Tulipe de Greig|Fleur|3|🌷|@AS|M,P|Une tulipe rouge de l’Asie centrale, ancêtre sauvage des tulipes de jardin.|TJ,UZ,KZ,TM
+Pistachier sauvage|Arbre|2|🌳|@AS|M|Un arbre des montagnes sèches d’Asie centrale dont on mange les graines.|TM,TJ,UZ,AF
+Pomme sauvage de Tian Shan|Arbre|3|🍎|@AS|M|L’ancêtre sauvage de toutes les pommes cultivées, qui pousse dans les forêts du Kazakhstan.|KZ,KG
+Bambou géant|Herbe|1|🎋|@AS|F|Une herbe géante qui pousse de plusieurs dizaines de centimètres par jour.|LA,MM,BT
+Quebracho|Arbre|2|🌳|@SA|F|Un arbre au bois très dur du Chaco, dont le nom veut dire « casse-hache ».|PY,AR,BO
+Lapacho|Arbre|2|🌸|@SA|F|Un arbre qui se couvre de fleurs roses au printemps, emblème du Paraguay.|PY,BO,AR,BR
+Coca des Andes|Plante utile|1|🍃|@SA|M|Un arbuste dont les feuilles sont mâchées ou en infusion en altitude.|BO,PE
+Polylepis|Arbre|3|🌳|@SA|M|L’un des arbres qui poussent le plus haut au monde, dans les Andes.|BO,PE
+Totora|Plante aquatique|2|🪷|@SA|Z|Un roseau du lac Titicaca avec lequel on construit des bateaux et des îles flottantes.|BO,PE
+Pin de Bhoutan|Arbre|2|🌲|@AS|M|Un grand pin aux longues aiguilles des forêts de l’Himalaya.|BT,NP
+Tilleul|Arbre|1|🌳|@EU|F|Un grand arbre aux fleurs parfumées dont on fait des tisanes.|LT,LV,EE,BY,CZ,HU
+Seigle|Herbe|1|🌾|@EU|P|Une céréale rustique qui sert à faire le pain noir.|LT,LV,EE,BY
+Bleuet|Fleur|1|🌸|@EU|P|Une fleur bleue des champs de blé, emblème de nombreux pays.|LT,LV,EE,CZ,HU,SK
+Paprika|Plante utile|1|🌶️|@EU|P|Un piment doux dont on fait la poudre rouge, emblème de la cuisine hongroise.|HU,SK,RS
+Tokaj|Plante utile|2|🍇|@EU|P,M|Une vigne qui donne un vin blanc doux réputé, dans la région de Tokaj.|HU,SK
+Prunier|Arbre|1|🍑|@EU|P|Un arbre fruitier dont les prunes donnent aussi une eau-de-vie.|RS,BA,HU,SK,CZ
+Noix de coco|Plante utile|1|🥥|@AS|C|Un palmier côtier dont le fruit donne de l’eau, du lait et de la chair.|MV,PG,TL,PH
+Orchidée du paradis|Fleur|3|🌸|@AS|F|Une orchidée à fleurs éclatantes des forêts de Nouvelle-Guinée.|PG
+Mangrove|Arbre|2|🌳|@AS|C,Z|Un arbre qui pousse les pieds dans l’eau salée, et protège les côtes.|MV,TL,PG,PH
+Café de Nouvelle-Guinée|Plante utile|2|☕|@AS|M|Un café d’altitude cultivé par les familles des hautes terres.|PG
+Santal|Arbre|3|🌳|@AS|F|Un arbre au bois parfumé utilisé en parfumerie, typique du Timor.|TL
+Pin maritime|Arbre|1|🌲|@EU|C,F|Un pin des côtes sableuses, planté pour fixer les dunes.
+Sapin blanc|Arbre|1|🌲|@EU|M,F|Un grand sapin aux aiguilles plates, aux cônes dressés vers le ciel.
+Mélèze d’Europe|Arbre|2|🌲|@EU|M|Un conifère qui perd ses aiguilles à l’automne et les voit repousser en doré.
+Pin cembro|Arbre|2|🌲|
+
+
+===== MATCH 'sauv' AT 366503 =====
+.
+Noyer|Arbre|1|🌰|@EU|P|Un arbre dont les fruits sont des noix.
+Pommier|Arbre|1|🍎|@EU|P|L’arbre qui donne les pommes, cultivé depuis l’Antiquité.
+Cerisier|Arbre|1|🍒|@EU|P|Un arbre fruitier à fleurs blanches au printemps.
+Sorbier des oiseaux|Arbre|1|🌳|@EU|F,M|Un petit arbre à baies rouges très appréciées des oiseaux.
+Robinier faux-acacia|Arbre|1|🌳|@NA|F|Un arbre à grappes de fleurs blanches parfumées.
+Flamboyant|Arbre|2|🌳|@AF|P|Un arbre tropical couvert de fleurs rouge vif.
+Kapokier|Arbre|2|🌳|@SA|F|Un géant de la forêt tropicale à tronc épineux, dont les graines sont garnies de fibres soyeuses.
+Figuier|Arbre|1|🌳|@EU|P,C|Un arbre à fruits sucrés, cultivé depuis des millénaires autour de la Méditerranée.
+Banian|Arbre|3|🌳|@AS|F|Un figuier géant dont les racines aériennes forment une forêt à elles seules.
+Manguier|Arbre|1|🥭|@AS|P,F|Un grand arbre tropical qui donne la mangue.
+Oranger|Arbre|1|🍊|@AS|P|Un arbre aux fruits ronds et juteux, dont les fleurs parfument les vergers.
+Avocatier|Arbre|2|🥑|@SA|F|Un arbre dont les fruits ont un gros noyau et une chair onctueuse.
+Camphrier|Arbre|2|🌳|@AS|F|Un arbre dont les feuilles sentent fort le camphre.
+Palmier nain|Arbre|1|🌴|@EU|C|Le seul palmier sauvage d’Europe, qui pousse près de la Méditerranée.
+Palmier royal|Arbre|2|🌴|@SA|P|Un palmier au tronc droit et lisse, planté dans les avenues.
+Sagoutier|Arbre|2|🌴|@AS|Z|Un palmier dont le tronc contient une farine, le sagou.
+Callune|Arbuste|1|🌸|@EU|M,P|La bruyère rose qui couvre les landes en fin d’été.
+Airelle|Arbuste|1|🫐|@EU|M|Un petit arbuste de montagne à baies rouges ou bleues.
+Buis|Arbuste|1|🌿|@EU|M,F|Un arbuste aux petites feuilles vertes toute l’année, taillé en boules ou en haies.
+Houx|Arbuste|1|🌿|@EU|F|Un arbuste aux feuilles piquantes et aux baies rouges.
+Lilas|Arbuste|1|🌸|@EU|P|Un arbuste aux grappes de fleurs mauves très parfumées.
+Ronce|Arbuste|1|🌿|@EU|F|Un arbuste épineux qui donne les mûres.
+Églantier|Arbuste|1|🌹|@EU|F|Le rosier sauvage, dont les fruits rouges s’appellent des gratte-culs.
+Hortensia|Arbuste|1|🌸|@AS|P|Un arbuste aux grosses boules de fleurs bleues, roses ou blanches.
+Laurier-rose|Arbuste|1|🌸|@EU|R,C|Un arbuste méditerranéen à fleurs roses, toxique.
+Camélia|Arbuste|2|🌸|@AS|F|Un arbuste qui fleurit en hiver, de la même famille que le théier.
+Marguerite|Fleur|1|🌼|@EU|P|La fleur que l’on effeuille : « il m’aime, un peu… ».
+Souci|Fleur|1|🌼|@EU|P|Une fleur orange vif, dont on fait des pommades.
+Camomille|Fleur|1|🌼|@EU|P|Une petite fleur dont on fait des tisanes.
+Bouton d’or|Fleur|1|🌼|@EU|P|Une fleur jaune brillant des prairies.
+Anémone des bois|Fleur|1|🌸|@EU|F|Une petite fleur blanche qui annonce le printemps.
+Ancolie|Fleur|2|🌸|@EU|M|Une fleur en forme de petits cornets bleus ou violets.
+Hellébore|Fleur|2|🌸|@EU|F|La « rose de Noël », qui fleurit en plein hiver.
+Muguet|Fleur|1|🌸|@EU|F|Une fleur à clochettes blanches parfumées, toxique, offerte le 1er mai.
+Narcisse|Fleur|1|🌼|@EU|P|La jonquille jaune qui annonce le printemps.
+Perce-neige|Fleur|1|🌸|@EU|F,N|Une fleur qui perce la neige à la fin de l’hiver.
+Lis martagon|Fleur|2|🌸|@EU|M|Un lis sauvage à fleurs retombantes violettes tachetées.
+Crocus|Fleur|1|🌸|@EU|M,P|Une fleur de printemps qui sort de terre dès la fonte des neiges.
+Iris des marais|Fleur|1|🌼|@EU|Z|Un iris jaune des fossés humides.
+Primevère|Fleur|1|🌼|@EU|P,F|Une des premières fleurs du printemps, jaune pâle.
+Cyclamen|Fleur|2|🌸|@EU|F,M|Une fleur dont les pétales se retournent vers l’arrière.
+Violette|Fleur|1|🌸|@EU|F|Une petite fleur violette très parfumée.
+Rossolis|Fleur|2|🌸|@EU|Z|Une petite plante des tourbières dont les poils collants capturent les insectes.
+Utriculaire|Fleur|3|🌸|@EU|Z|Une plante d’eau qui aspire les pe
+
+
+===== MATCH 'sauv' AT 367260 =====
+es racines aériennes forment une forêt à elles seules.
+Manguier|Arbre|1|🥭|@AS|P,F|Un grand arbre tropical qui donne la mangue.
+Oranger|Arbre|1|🍊|@AS|P|Un arbre aux fruits ronds et juteux, dont les fleurs parfument les vergers.
+Avocatier|Arbre|2|🥑|@SA|F|Un arbre dont les fruits ont un gros noyau et une chair onctueuse.
+Camphrier|Arbre|2|🌳|@AS|F|Un arbre dont les feuilles sentent fort le camphre.
+Palmier nain|Arbre|1|🌴|@EU|C|Le seul palmier sauvage d’Europe, qui pousse près de la Méditerranée.
+Palmier royal|Arbre|2|🌴|@SA|P|Un palmier au tronc droit et lisse, planté dans les avenues.
+Sagoutier|Arbre|2|🌴|@AS|Z|Un palmier dont le tronc contient une farine, le sagou.
+Callune|Arbuste|1|🌸|@EU|M,P|La bruyère rose qui couvre les landes en fin d’été.
+Airelle|Arbuste|1|🫐|@EU|M|Un petit arbuste de montagne à baies rouges ou bleues.
+Buis|Arbuste|1|🌿|@EU|M,F|Un arbuste aux petites feuilles vertes toute l’année, taillé en boules ou en haies.
+Houx|Arbuste|1|🌿|@EU|F|Un arbuste aux feuilles piquantes et aux baies rouges.
+Lilas|Arbuste|1|🌸|@EU|P|Un arbuste aux grappes de fleurs mauves très parfumées.
+Ronce|Arbuste|1|🌿|@EU|F|Un arbuste épineux qui donne les mûres.
+Églantier|Arbuste|1|🌹|@EU|F|Le rosier sauvage, dont les fruits rouges s’appellent des gratte-culs.
+Hortensia|Arbuste|1|🌸|@AS|P|Un arbuste aux grosses boules de fleurs bleues, roses ou blanches.
+Laurier-rose|Arbuste|1|🌸|@EU|R,C|Un arbuste méditerranéen à fleurs roses, toxique.
+Camélia|Arbuste|2|🌸|@AS|F|Un arbuste qui fleurit en hiver, de la même famille que le théier.
+Marguerite|Fleur|1|🌼|@EU|P|La fleur que l’on effeuille : « il m’aime, un peu… ».
+Souci|Fleur|1|🌼|@EU|P|Une fleur orange vif, dont on fait des pommades.
+Camomille|Fleur|1|🌼|@EU|P|Une petite fleur dont on fait des tisanes.
+Bouton d’or|Fleur|1|🌼|@EU|P|Une fleur jaune brillant des prairies.
+Anémone des bois|Fleur|1|🌸|@EU|F|Une petite fleur blanche qui annonce le printemps.
+Ancolie|Fleur|2|🌸|@EU|M|Une fleur en forme de petits cornets bleus ou violets.
+Hellébore|Fleur|2|🌸|@EU|F|La « rose de Noël », qui fleurit en plein hiver.
+Muguet|Fleur|1|🌸|@EU|F|Une fleur à clochettes blanches parfumées, toxique, offerte le 1er mai.
+Narcisse|Fleur|1|🌼|@EU|P|La jonquille jaune qui annonce le printemps.
+Perce-neige|Fleur|1|🌸|@EU|F,N|Une fleur qui perce la neige à la fin de l’hiver.
+Lis martagon|Fleur|2|🌸|@EU|M|Un lis sauvage à fleurs retombantes violettes tachetées.
+Crocus|Fleur|1|🌸|@EU|M,P|Une fleur de printemps qui sort de terre dès la fonte des neiges.
+Iris des marais|Fleur|1|🌼|@EU|Z|Un iris jaune des fossés humides.
+Primevère|Fleur|1|🌼|@EU|P,F|Une des premières fleurs du printemps, jaune pâle.
+Cyclamen|Fleur|2|🌸|@EU|F,M|Une fleur dont les pétales se retournent vers l’arrière.
+Violette|Fleur|1|🌸|@EU|F|Une petite fleur violette très parfumée.
+Rossolis|Fleur|2|🌸|@EU|Z|Une petite plante des tourbières dont les poils collants capturent les insectes.
+Utriculaire|Fleur|3|🌸|@EU|Z|Une plante d’eau qui aspire les petits animaux dans ses minuscules pièges.
+Hibiscus|Fleur|1|🌺|@AS|P|Une grande fleur rouge ou rose des régions chaudes.
+Frangipanier|Fleur|1|🌸|@SA|P|Un arbre dont les fleurs parfumées servent à faire des colliers.
+Oiseau de paradis|Fleur|2|🌸|@AF|P|Une fleur orange et bleue qui ressemble à la tête d’un oiseau.
+Lupin|Fleur|1|🌸|@EU|M,P|Une fleur en grandes grappes colorées.
+Pois de senteur|Fleur|1|🌸|@EU|P|Une fleur grimpante très parfumée.
+Œillet|Fleur|1|🌸|@EU|P|Une fleur parfumée aux pétales dentelés.
+Campanule|Fleur|1|🌸|@EU|M,P|Une fleur en forme de clochette bleue.
+Myosotis|Fleur|1|🌸|@EU|R,Z|Une minuscule fleur bleue qui signifie « ne m’oubliez pas ».
+Géranium|Fleur|1|🌸|@AF|P|Une fleur de balcon qui vient d’Afrique du Sud.
+Ophrys abeille|Fleur|3|🌸|@
+
+
+===== MATCH 'sauv' AT 368399 =====
+x qui donne les mûres.
+Églantier|Arbuste|1|🌹|@EU|F|Le rosier sauvage, dont les fruits rouges s’appellent des gratte-culs.
+Hortensia|Arbuste|1|🌸|@AS|P|Un arbuste aux grosses boules de fleurs bleues, roses ou blanches.
+Laurier-rose|Arbuste|1|🌸|@EU|R,C|Un arbuste méditerranéen à fleurs roses, toxique.
+Camélia|Arbuste|2|🌸|@AS|F|Un arbuste qui fleurit en hiver, de la même famille que le théier.
+Marguerite|Fleur|1|🌼|@EU|P|La fleur que l’on effeuille : « il m’aime, un peu… ».
+Souci|Fleur|1|🌼|@EU|P|Une fleur orange vif, dont on fait des pommades.
+Camomille|Fleur|1|🌼|@EU|P|Une petite fleur dont on fait des tisanes.
+Bouton d’or|Fleur|1|🌼|@EU|P|Une fleur jaune brillant des prairies.
+Anémone des bois|Fleur|1|🌸|@EU|F|Une petite fleur blanche qui annonce le printemps.
+Ancolie|Fleur|2|🌸|@EU|M|Une fleur en forme de petits cornets bleus ou violets.
+Hellébore|Fleur|2|🌸|@EU|F|La « rose de Noël », qui fleurit en plein hiver.
+Muguet|Fleur|1|🌸|@EU|F|Une fleur à clochettes blanches parfumées, toxique, offerte le 1er mai.
+Narcisse|Fleur|1|🌼|@EU|P|La jonquille jaune qui annonce le printemps.
+Perce-neige|Fleur|1|🌸|@EU|F,N|Une fleur qui perce la neige à la fin de l’hiver.
+Lis martagon|Fleur|2|🌸|@EU|M|Un lis sauvage à fleurs retombantes violettes tachetées.
+Crocus|Fleur|1|🌸|@EU|M,P|Une fleur de printemps qui sort de terre dès la fonte des neiges.
+Iris des marais|Fleur|1|🌼|@EU|Z|Un iris jaune des fossés humides.
+Primevère|Fleur|1|🌼|@EU|P,F|Une des premières fleurs du printemps, jaune pâle.
+Cyclamen|Fleur|2|🌸|@EU|F,M|Une fleur dont les pétales se retournent vers l’arrière.
+Violette|Fleur|1|🌸|@EU|F|Une petite fleur violette très parfumée.
+Rossolis|Fleur|2|🌸|@EU|Z|Une petite plante des tourbières dont les poils collants capturent les insectes.
+Utriculaire|Fleur|3|🌸|@EU|Z|Une plante d’eau qui aspire les petits animaux dans ses minuscules pièges.
+Hibiscus|Fleur|1|🌺|@AS|P|Une grande fleur rouge ou rose des régions chaudes.
+Frangipanier|Fleur|1|🌸|@SA|P|Un arbre dont les fleurs parfumées servent à faire des colliers.
+Oiseau de paradis|Fleur|2|🌸|@AF|P|Une fleur orange et bleue qui ressemble à la tête d’un oiseau.
+Lupin|Fleur|1|🌸|@EU|M,P|Une fleur en grandes grappes colorées.
+Pois de senteur|Fleur|1|🌸|@EU|P|Une fleur grimpante très parfumée.
+Œillet|Fleur|1|🌸|@EU|P|Une fleur parfumée aux pétales dentelés.
+Campanule|Fleur|1|🌸|@EU|M,P|Une fleur en forme de clochette bleue.
+Myosotis|Fleur|1|🌸|@EU|R,Z|Une minuscule fleur bleue qui signifie « ne m’oubliez pas ».
+Géranium|Fleur|1|🌸|@AF|P|Une fleur de balcon qui vient d’Afrique du Sud.
+Ophrys abeille|Fleur|3|🌸|@EU|P|Une orchidée dont la fleur ressemble à une abeille pour attirer ses visiteurs.
+Orge|Herbe|1|🌾|@AS|P|Une céréale cultivée depuis plus de dix mille ans.
+Avoine|Herbe|1|🌾|@EU|P|Une céréale dont on fait des flocons.
+Sorgho|Herbe|1|🌾|@AF|P|Une céréale africaine qui résiste à la sécheresse.
+Millet|Herbe|1|🌾|@AS|P|Une céréale à petits grains, très ancienne.
+Fétuque|Herbe|1|🌾|@EU|P|Une herbe des prairies et des pelouses.
+Canne de Provence|Herbe|1|🌾|@EU|Z|Un grand roseau sec du pourtour méditerranéen.
+Laîche|Herbe|1|🌾|@EU|Z|Une herbe coupante des marais.
+Jonc|Herbe|1|🌾|@EU|Z|Une plante des marais aux tiges rondes, utilisée pour faire des paniers.
+Tomate|Plante utile|1|🍅|@SA|P|Un fruit d’Amérique du Sud que les Aztèques cultivaient déjà.
+Haricot|Plante utile|1|🌱|@SA|P|Une plante grimpante cultivée depuis plus de 8 000 ans.
+Soja|Plante utile|1|🌱|@AS|P|Une plante dont les graines donnent du lait, de l’huile et du tofu.
+Citrouille|Plante utile|1|🎃|@NA|P|Un gros fruit orange, cultivé depuis plus de 7 000 ans.
+Carotte|Plante utile|1|🥕|@AS|P|Une racine orange, d’abord violette ou blanche à l’origine.
+Bananier|Plante utile|1|🍌|@AS|F,
+
+
+===== MATCH 'joueur' AT 377591 =====
+ochers qui marche de côté.
+Homard européen|2|🦞|AM|C|Il est bleu foncé vivant et devient rouge à la cuisson.
+Poulpe commun|1|🐙|AMI|C|Un mollusque très malin qui change de couleur en un instant.
+Seiche|1|🦑|AMI|C|Elle se camoufle et lâche un nuage d’encre.
+Méduse commune|1|🪼|AMIP|C|Elle flotte au gré des courants et pique avec ses tentacules.
+Poisson-lune|2|🐟|AMIP|C|Le plus lourd des poissons osseux, qui ressemble à une grande assiette.
+Raie pastenague|1|🐟|AMP|C|Elle se cache dans le sable et porte un dard à la queue.
+Requin pèlerin|2|🦈|ANP|C|Le deuxième plus grand poisson du monde, qui se nourrit de plancton.
+Requin-marteau|3|🦈|AIP|C|Sa tête en forme de marteau l’aide à repérer ses proies.
+Requin bleu|2|🦈|AMIP|C|Un requin élancé qui voyage d’un océan à l’autre.
+Requin tigre|3|🦈|AIP|C|Un grand requin rayé qui mange presque tout.
+Requin du Groenland|3|🦈|N|C|Un requin des eaux glacées qui peut vivre plus de 250 ans.
+Tortue verte|2|🐢|AIP|C|Une grande tortue marine qui broute les herbiers.
+Tortue caouanne|2|🐢|AMI|C|Elle revient pondre sur la plage où elle est née.
+Tortue imbriquée|3|🐢|AIP|C|Une tortue au bec pointu et à la carapace aux belles écailles.
+Grand dauphin|1|🐬|AMIP|C|Un dauphin joueur et très intelligent.
+Dauphin bleu et blanc|1|🐬|M|C|Le dauphin de la Méditerranée, très acrobate.
+Marsouin commun|2|🐬|AN|C|Un petit cétacé timide, cousin du dauphin.
+Rorqual commun|2|🐋|AM|C|Le deuxième plus grand animal du monde, très rapide pour sa taille.
+Baleine bleue|3|🐋|AIPN|C|Le plus grand animal ayant jamais vécu sur Terre.
+Cachalot|3|🐋|AMIP|C|Il plonge à plus de 1 000 mètres pour chasser des calmars.
+Béluga|3|🐋|N|C|La « baleine blanche » de l’Arctique, qui siffle et gazouille.
+Baleine boréale|4|🐋|N|C|Une baleine de l’Arctique qui peut vivre plus de 200 ans.
+Phoque annelé|2|🦭|N|C|Le plus petit phoque de l’Arctique, qui creuse des trous dans la glace pour respirer.
+Otarie de Californie|1|🦭|P|C|Une otarie bruyante qui se prélasse sur les pontons.
+Lion de mer d’Amérique du Sud|2|🦭|AP|C|Le mâle porte une crinière épaisse autour du cou.|AR,CL,PE,UY
+Loutre de mer|3|🦦|P|C|Elle flotte sur le dos et casse les coquillages avec un caillou.|US,CA,RU,JP
+Éléphant de mer|3|🦭|AP|C|Le mâle a un gros nez en forme de trompe et pèse plusieurs tonnes.|AR,CL,AU,NZ,ZA,US
+Saumon du Pacifique|1|🐟|PN|C|Il remonte les rivières pour pondre là où il est né.
+Poisson-chirurgien|1|🐠|IP|C|Il porte de petits « scalpels » à la base de la queue.
+Poisson-perroquet|1|🐠|AIP|C|Il croque le corail avec son bec et fabrique du sable fin.
+Poisson-ange|1|🐠|AIP|C|Un poisson de récif aux couleurs vives.
+Poisson-lion|2|🐠|IP|C|Beau mais dangereux : ses épines sont venimeuses.
+Poisson-pierre|3|🐟|IP|C|Le poisson le plus venimeux du monde, parfait camouflage de caillou.
+Poisson-globe|1|🐡|AIP|C|Il se gonfle comme un ballon quand il est menacé.
+Murène|2|🐟|AMIP|C|Un poisson allongé qui se cache dans les trous de rocher.
+Napoléon|3|🐟|IP|C|Un grand poisson de récif avec une bosse sur le front.
+Raie aigle|2|🐟|AIP|C|Elle « vole » sous l’eau avec ses grandes ailes tachetées.
+Dugong|3|🦭|IP|C|Une « sirène » qui broute les herbiers marins.
+Pieuvre à anneaux bleus|3|🐙|IP|C|Toute petite, mais son venin est mortel.
+Nautile|3|🐚|IP|C|Un « fossile vivant » à la coquille spiralée, inchangé depuis des millions d’années.
+Crevette-mante|2|🦐|IP|C|Elle frappe plus vite qu’une balle de revolver.
+Crevette rose|1|🦐|AMI|C|Elle vit près du fond et devient rose à la cuisson.
+Poisson volant|1|🐟|AIP|C|Il plane au-dessus des vagues pour échapper aux prédateurs.
+Espadon|2|🐟|AMIP|C|Son « épée » lui sert à assommer ses proies.
+Marlin|3|🐟|AIP|C|Un grand poisson à voile, l’un des plus rapides de l’océan.
+Barracuda|2|🐟|AIP|C|Un cha
+
+
+===== MATCH 'sauv' AT 432738 =====
+.|Anne Frank
+Mozart|P|1|🎵|AT|B,Q|cl,ar|Compositeur autrichien, enfant prodige qui jouait à six ans devant les rois.|Wolfgang Amadeus Mozart
+Marie-Thérèse d’Autriche|P|3|👑|AT,HU|K,B|lm,ar|Impératrice qui a gouverné pendant 40 ans et a eu 16 enfants.|Marie-Thérèse d'Autriche
+Guillaume Tell|P|2|🏹|CH|A,K|ar,lm|Héros légendaire suisse, tireur à l’arbalète.|Guillaume Tell
+Johannes Gutenberg|P|2|🖨️|DE|B,Q|ar,lm|Inventeur de l’imprimerie à caractères mobiles vers 1450.|Johannes Gutenberg
+Ludwig van Beethoven|P|1|🎹|DE|B,Q|cl,ar|Compositeur devenu sourd, auteur de la « Neuvième Symphonie ».|Ludwig van Beethoven
+Albert Einstein|P|1|🧠|DE,CH,US|Q,B|cl,ar|Physicien de la relativité, célèbre pour E = mc².|Albert Einstein
+Johann Sebastian Bach|P|1|🎼|DE|A,B|cl,ar|Compositeur allemand, maître de la musique baroque.|Jean-Sébastien Bach
+Otto von Bismarck|P|3|⚓|DE|K,B|lm,ar|Chancelier qui a réuni l’Allemagne en 1871.|Otto von Bismarck
+Nicolas Copernic|P|2|🪐|PL|Q,B|ar,lm|Astronome qui a montré que la Terre tourne autour du Soleil.|Nicolas Copernic
+Frédéric Chopin|P|1|🎹|PL|B,Q|cl,ar|Pianiste et compositeur polonais, poète du piano.|Frédéric Chopin
+Jan III Sobieski|P|3|🐴|PL|K,A|lm,ar|Roi de Pologne qui a sauvé Vienne des Ottomans en 1683.|Jean III Sobieski
+Vlad l’Empaleur|P|2|🏰|RO|A,K|ar,lm|Prince de Valachie qui a inspiré la légende de Dracula.|Vlad l'Empaleur
+Nikola Tesla|P|2|⚡|RS,HR|Q,K|ar,lm|Inventeur du courant alternatif et des bobines qui portent son nom.|Nikola Tesla
+Marco Polo|P|1|🐪|IT|B,K|cl,ar|Marchand vénitien qui a décrit la Chine du XIIIᵉ siècle.|Marco Polo
+Bataille de Marathon|B|2|🏃|GR|K,B|ar,lm|En 490 av. J.-C., les Athéniens vainquent les Perses : un messager aurait couru jusqu’à Athènes.|Bataille de Marathon
+Bataille des Thermopyles|B|1|🛡️|GR|K,B|cl,ar|En 480 av. J.-C., 300 Spartiates et leurs alliés retiennent l’armée perse.|Bataille des Thermopyles (480 av. J.-C.)
+Bataille de Salamine|B|3|⛵|GR|K,B|lm,ar|En 480 av. J.-C., la flotte grecque coule les navires de Xerxès.|Bataille de Salamine
+Bataille de Gaugamèles|B|3|🐘|IQ|K,B|lm,ar|En 331 av. J.-C., Alexandre bat le roi perse Darius III.|Bataille de Gaugamèles
+Bataille de Cannes|B|2|🐘|IT|K,B|ar,lm|En 216 av. J.-C., Hannibal encercle l’armée romaine.|Bataille de Cannes
+Bataille de Zama|B|2|🐘|TN|K,B|ar,lm|En 202 av. J.-C., Scipion l’Africain vainc Hannibal.|Bataille de Zama
+Siège d’Alésia|B|1|🏰|FR|K,B|cl,ar|En 52 av. J.-C., César enferme Vercingétorix et gagne la Gaule.|Bataille d'Alésia
+Bataille d’Actium|B|3|⛵|GR|K,B|lm,ar|En 31 av. J.-C., Octave bat Marc Antoine et Cléopâtre.|Bataille d'Actium
+Bataille de la forêt de Teutobourg|B|3|🌲|DE|K,B|lm,ar|En 9, des Germains détruisent trois légions romaines.|Bataille de Teutobourg
+Bataille de Poitiers (732)|B|2|🐴|FR|K,A|ar,lm|Charles Martel arrête une armée venue d’Espagne.|Bataille de Poitiers (732)
+Bataille d’Hastings|B|1|🏹|GB|K,B|cl,ar|En 1066, Guillaume le Conquérant bat le roi Harold.|Bataille d'Hastings
+Bataille de Bouvines|B|1|⚔️|FR,BE|K,B|cl,ar|En 1214, le roi de France Philippe Auguste l’emporte.|Bataille de Bouvines
+Bataille de Hattin|B|2|⚔️|IL,SY|K,A|ar,lm|En 1187, Saladin bat les croisés.|Bataille de Hattin
+Bataille de Gengis Khan à Samarcande|B|3|🐎|UZ|K,A|lm,ar|Le siège de Samarcande, ville de la route de la soie, par les Mongols en 1220.|Siège de Samarcande (1220)
+Bataille d’Azincourt|B|2|🏹|FR|K,B|ar,lm|En 1415, les archers anglais écrasent la chevalerie française.|Bataille d'Azincourt (1415)
+Siège d’Orléans|B|1|⚔️|FR|K,A|cl,ar|En 1429, Jeanne d’Arc délivre la ville assiégée.|Siège d'Orléans
+Chute de Constantinople|B|1|🕌|TR|K,B|cl,ar|En 1453, les Ottomans prennent la ville : fin de l’Empire byzantin.|Siège de Constantinople (1453)
+Bat
