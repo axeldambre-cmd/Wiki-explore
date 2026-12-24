@@ -426,7 +426,7 @@ async function vHome() {
   const tile = (h, e, t, sub, g) => `<a class="tile" href="${h}" style="background:linear-gradient(145deg,${g[0]},${g[1]})"><span class="te">${e}</span><b>${t}</b><small>${sub}</small></a>`;
   app.innerHTML = header('Mes collections', '', `<a class="ib" href="#/settings" aria-label="Réglages">⚙</a>`) + `<main>
     ${idCard(s, p)}
-    ${(() => { let b = 0; try { b = +localStorage.getItem('bk1') || 0; } catch (_) {} return (Object.keys(s.first).length >= 3 || items.length) && (!b || Date.now() - b > 7 * 864e5) ? `<div class="wtxt" style="background:#fff3cd;display:flex;gap:10px;align-items:center"><span style="flex:1">💾 <b>Sauvegarde ta partie</b><br><small>${b ? 'Dernière : ' + new Date(b).toLocaleDateString('fr-FR') : 'Jamais sauvegardée'}. Le fichier se recharge dans n’importe quelle version.</small></span><button class="btn" id="bkb">Sauvegarder</button></div>` : ''; })()}
+    ${(() => { let b = 0; try { b = +localStorage.getItem('bk1') || 0; } catch (_) {} return (Object.keys(s.first).length >= 3 || items.length) && (!b || Date.now() - b > 7 * 864e5) ? `<div class="wtxt" style="background:#fff3cd;display:flex;gap:10px;align-items:center"><span style="flex:1">💾 <b>Sauvegarde ta partie</b><br><small>${b ? 'Dernière : ' + new Date(b).toLocaleDateString('fr-FR') : 'Jamais sauvegardée'}. Retrouve-la dans Réglages.</small></span><button class="btn" id="bkb">Sauvegarder</button></div>` : ''; })()}
     <div class="tiles">
       ${tile('#/mine', '🧭', 'Exploration', 'Mines, fouilles, nature et creusage', ['#8a5a2b', '#2b1d10'])}
       ${tile('#/explore/home', '🔎', 'Découverte', 'Minéraux et Wikipédia', ['#4c76b0', '#24406a'])}
@@ -453,7 +453,7 @@ async function vHome() {
     <h2 style="margin:20px 0 10px">Mes collections perso</h2>
     <div class="coll-grid">${cards}<a class="coll add" href="#/cedit/new"><span>+</span>Nouvelle collection</a></div></main>`;
   $('#pb').onclick = profilesSheet; const idm = $('#idm'); if (idm) idm.onclick = e => { e.stopPropagation(); medalSheet(s); };
-  const bkb = $('#bkb'); if (bkb) bkb.onclick = async () => { await exportSave(false); bkb.closest('.wtxt').remove(); };
+  const bkb = $('#bkb'); if (bkb) bkb.onclick = async () => { await createBackup(); bkb.closest('.wtxt').remove(); };
 }
 const QK = 'quiz1';
 const qload = () => { try { return JSON.parse(localStorage.getItem(QK) || 'null') || { best: {} }; } catch (_) { return { best: {} }; } };
@@ -874,6 +874,7 @@ async function nextBackupName() {
 
 async function createBackup() {
   await ensureProfiles();
+  try { localStorage.setItem('bk1', String(Date.now())); } catch (_) {}
   await saveCurrentProfile();
   const activeId = localStorage.getItem(ACTIVE_PROFILE_KEY);
   const name = await nextBackupName(), now = Date.now();
@@ -885,6 +886,7 @@ async function overwriteBackup(id) {
   const rec = await get('backups', id);
   if (!rec || rec.profileId !== localStorage.getItem(ACTIVE_PROFILE_KEY)) return;
   if (!confirm(`Remplacer la sauvegarde « ${rec.name} » par l’état actuel ?`)) return;
+  try { localStorage.setItem('bk1', String(Date.now())); } catch (_) {}
   await saveCurrentProfile();
   rec.data = await snapshotData(); rec.updated = Date.now();
   await put('backups', rec);
@@ -893,11 +895,12 @@ async function overwriteBackup(id) {
 
 async function loadBackup(id) {
   const rec = await get('backups', id);
-  if (!rec || rec.profileId !== localStorage.getItem(ACTIVE_PROFILE_KEY)) return;
-  if (!confirm(`Charger « ${rec.name} » ? L’état actuel non sauvegardé sera remplacé.`)) return;
+  if (!rec || rec.profileId !== localStorage.getItem(ACTIVE_PROFILE_KEY)) return false;
+  if (!confirm(`Charger « ${rec.name} » ? L’état actuel non sauvegardé sera remplacé.`)) return false;
   await restoreData(rec.data);
   await saveCurrentProfile();
   toast(`Sauvegarde « ${rec.name} » chargée`);
+  return true;
 }
 
 /* export JSON avancé, import et réglages */
@@ -946,7 +949,7 @@ async function vSettings() {
       <div class="row"><input id="code" placeholder="Entrer un code" autocomplete="off" autocapitalize="off" style="flex:1;padding:12px;border-radius:12px;border:1px solid #cdbb98;font-size:16px"><button class="btn" id="codeb">Valider</button></div></main>`;
   $('#bknew').onclick = async () => { await createBackup(); await vSettings(); };
   app.querySelectorAll('[data-over]').forEach(b => b.onclick = async () => { await overwriteBackup(b.dataset.over); await vSettings(); });
-  app.querySelectorAll('[data-load]').forEach(b => b.onclick = async () => { await loadBackup(b.dataset.load); location.hash = '#/'; route(); });
+  app.querySelectorAll('[data-load]').forEach(b => b.onclick = async () => { const ok = await loadBackup(b.dataset.load); if (ok) { location.hash = '#/'; route(); } else await vSettings(); });
   $('#exp').onclick = () => exportSave(false);
   const shb = $('#shr'); if (shb) shb.onclick = () => exportSave(true);
   $('#impb').onclick = () => $('#imp').click();
