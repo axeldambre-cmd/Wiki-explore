@@ -6,9 +6,6 @@ on:
   workflow_dispatch:
 permissions:
   contents: write
-concurrency:
-  group: apply-industry
-  cancel-in-progress: true
 jobs:
   apply:
     runs-on: macos-latest
