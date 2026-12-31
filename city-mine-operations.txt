@@ -1,0 +1,147 @@
+55,255,.55)'; ctx.lineWidth = 1.2; ctx.stroke();
+    }
+  };
+  const loop = () => { if (!document.body.contains(cv)) return; if (!drag) ry += 0.008; render(); requestAnimationFrame(loop); };
+  setShape(0); loop();
+}
+
+/* ===================== JEU : LA MINE ===================== */
+const REGION_RAW = `
+CA|Canada|NA|-105,57|-141,60.3 -141,90 -72.5,90 -72.5,77 -66,72 -62,70 -58,64 -50,62 -50,43 -66.5,43 -67,44.8 -67.8,45.7 -67.8,47 -69.2,47.4 -70.2,46.5 -71.5,45 -75,45 -76.5,43.8 -79,43 -82.5,43 -84.5,46.5 -89.5,48 -95.2,49 -123.3,49 -123,48.2 -125,48.3 -134,48.3 -134,53.5 -132.5,54.7 -130,54.7 -130,56 -133.5,58.5 -135.5,59.7 -139,60.3
+US|États-Unis|NA|-98,39|-123.3,49 -95.2,49 -89.5,48 -84.5,46.5 -82.5,43 -79,43 -76.5,43.8 -75,45 -71.5,45 -70.2,46.5 -69.2,47.4 -67.8,47 -67.8,45.7 -67,44.8 -65,42 -60,38 -70,30 -75,24.5 -79,24.5 -84,24.5 -91,25.5 -96,25.5 -97.2,25.9 -99.1,26.4 -99.5,27.5 -100.6,29.1 -102.4,29.8 -104.5,29.6 -106.5,31.8 -108.2,
+
+-----
+
+nne de Constantin IX Monomaque|3|couronne|o|Une couronne d’or et d’émaux d’un empereur byzantin, du XIe siècle.
+islam|Tapis d’Ardabil|4|rouleau|r|Un tapis persan de plus de 400 ans, fait de 26 millions de nœuds : un des plus beaux du monde.
+`;
+const MINE = MINE_RAW.trim().split('\n').map(l => {
+  const a = l.split('|');
+  return { n: a[0], cat: a[1], r: +a[2], p: +a[3], u: a[4], lo: +a[5], hi: +a[6], reg: a[7] === 'ALL' ? null : a[7].split(','), rel: a[8].split(','), tl: a[9].split(','), col: a[10], note: a[11], mu: a[1] === 'Fossile', room: a[1] === 'Fossile' ? 'fossile' : null };
+});
+const EUR_B = 'FR,UK,DE,ES,IT,EE,GR,SC,TR,RU';
+const ARCH_REG = { 'Herminette en pierre polie': 'AU,NZ', 'Hameçon en nacre polynésien': 'NZ', 'Boomerang ancien': 'AU', 'Poterie Lapita': 'NZ', 'Hei-tiki maori': 'NZ', 'Statue moai de l’île de Pâques': 'NZ', 'Disque de Nebra': 'DE', 'Homme des glaces (Ötzi)': 'DE,IT', 'Vénus paléolithique': EUR_B + ',KZ', 'É
+
+-----
+
+e', hache: 'tr,pe', coquillage: 'tr,pe', vase: 'br,tr', tablette: 'br,tr', rouleau: 'br,tr', colonne: 'br,tr', piece: 'de,ta', bague: 'de,ta', gemme: 'de,ta', epee: 'de,ta', bouclier: 'de,ge', etoile: 'de,ta', masque: 'br,ge', couronne: 'br,ge' };
+  MINE.push({ n, cat: 'Archéologie', r: +r, p: 0, u: 'pcs', lo: 1, hi: +r === 1 ? 3 : +r === 2 ? 2 : 1, reg: R.reg ? R.reg.split(',') : REGIONS.map(x => x[0]), rel: R.rel.split(','), tl: [...new Set([...(ATL[ico] || 'tr,br').split(','), ...(+r >= 2 ? ['ge'] : [])])], col: ACOL[ck], note: note || `Une trouvaille courante des fouilles : salle « ${roomName(room)} ».`, mu: true, room, ico });
+  if (ARCH_REG[n]) MINE[MINE.length - 1].reg = ARCH_REG[n].split(',');
+}
+const CONTS = { NA: 'Amérique du Nord', SA: 'Amérique du Sud', EU: 'Europe', AF: 'Afrique', AS: 'Asie', OC: 'Océanie' };
+const COUNTRY_RAW = `
+CA|Canada|Ottawa|40|CA
+US|États-Unis|Washington|335|US
+MX|Mexique|Mexico|129|MX
+GT|Guatemala|G
+
+-----
+
+ce(1) : (REGIONS.find(r => r[0] === f) || [])[2];
+    const where = reg.length > 40 ? 'presque partout dans le monde' : 'en ' + [...new Set(reg.map(k => CONTS[(REGIONS.find(r => r[0] === k) || [])[2]]).filter(Boolean))].slice(0, 2).join(' ou ');
+    MINE.push({ n: a[0], cat, grp: a[1], r: +a[2], p: 0, u: 'pcs', lo: 1, hi: 1, reg, rel: a[5].split(','), tl: NAT_TL[a[1]].split(','), col: '#4f8a63', note: a[6] || (cat === 'Animal' ? `Un animal assez courant, que l’on peut observer ${where}.` : `Une plante très répandue, que l’on rencontre ${where}.`), mu: true, nat: true, emo: a[3] || NAT_EMO[a[1]], cont, cn: a[7] ? a[7].split(',') : null });
+  }
+}
+natParse(ANIMAL_RAW, 'Animal'); natParse(PLANT_RAW, 'Plante');
+const MARINE_RAW = `
+Morue|1|🐟|AN|C|Le poisson qui a nourri l’Europe pendant des siècles.
+Hareng|1|🐟|AN|C|Il voyage en bancs de millions de poissons argentés.
+Sardine|1|🐟|AM|C|Un petit poisson argenté qui se déplace en gigantesques ba
+
+-----
+
+ys(COAST).filter(k => [...oc].some(o => COAST[k].includes(o)));
+    const reg = [...new Set(cn.map(k => CBY[k] && CBY[k].reg).filter(Boolean))];
+    const cs = [...new Set(reg.map(k => (REGIONS.find(r => r[0] === k) || [])[2]).filter(Boolean))];
+    MINE.push({ n: a[0], cat: 'Animal', grp: 'Marin', r: +a[1], p: 0, u: 'pcs', lo: 1, hi: 1, reg, rel: a[4].split(','), tl: NAT_TL.Marin.split(','), col: '#4f8a63', note: a[5], mu: true, nat: true, emo: a[2], cont: cs.length > 2 ? 'WORLD' : cs[0], cn });
+  }
+}
+marineParse(MARINE_RAW);
+const EPOCHS = [['N', 'Merveilles naturelles', '🌋'], ['H', 'Préhistoire', '🦴'], ['A', 'Antiquité', '🏛️'], ['M', 'Moyen Âge', '🏰'], ['T', 'Temps modernes', '👑'], ['C', 'Époque contemporaine', '🏙️']];
+const EPOCH_BY = Object.fromEntries(EPOCHS.map(e => [e[0], e]));
+const MONU_RAW = `
+Chutes du Niagara|N|1|🌊|CA,US|R|ap,bo|Trois chutes spectaculaires à la frontière du Canada et des États-Unis.
+Chutes Victoria|N|2|🌊|ZM
+
+-----
+
+, où l’on monte pour le lever du soleil.
+Plaine de Bagan|M|3|🛕|MM|P|ap,bo|Une plaine où se dressent des milliers de temples et de pagodes de briques.
+`;
+for (const l of MONU_RAW.trim().split('\n')) {
+  const a = l.split('|'), cn = a[4].split(',');
+  MINE.push({ n: a[0], cat: 'Monument', grp: EPOCH_BY[a[1]][1], era: a[1], r: +a[2], emo: a[3], cn, reg: [...new Set(cn.map(k => CBY[k] && CBY[k].reg).filter(Boolean))], rel: a[5].split(','), tl: a[6].split(','), note: a[7], wkx: a[8] || '', p: 0, u: 'pcs', lo: 1, hi: 1, mu: true, mon: true, col: '#8a6a3a' });
+}
+const LIB_RAW = `
+Napoléon Bonaparte|P|1|👑|FR|B,K|cl,ar|Empereur des Français, un chef de guerre qui a changé l’Europe au début du XIXᵉ siècle.|Napoléon Ier
+Jeanne d’Arc|P|1|⚔️|FR|A,B|cl,ar|Jeune paysanne devenue chef de guerre, elle a aidé à libérer Orléans en 1429.|Jeanne d'Arc
+Louis XIV|P|1|☀️|FR|B,K|cl,ar|Le Roi-Soleil, qui a régné 72 ans et fait construire le château de Versailles
+
+-----
+
+ que tout le monde puisse apprendre à lire.|
+`;
+const LIB_CATS = { P: ['Personnages célèbres', '👤'], B: ['Batailles', '⚔️'], T: ['Grands textes', '📜'] };
+for (const l of LIB_RAW.trim().split('\n')) {
+  const a = l.split('|'), cn = a[4].split(',');
+  MINE.push({ n: a[0], cat: 'Livre', grp: LIB_CATS[a[1]][0], lc: a[1], r: +a[2], emo: a[3], cn, reg: [...new Set(cn.map(k => CBY[k] && CBY[k].reg).filter(Boolean))], rel: a[5].split(','), tl: a[6].split(','), note: a[7], wkx: a[8] || '', p: 0, u: 'pcs', lo: 1, hi: 1, mu: true, lib: true, col: '#7a4a1a' });
+}
+const LIBRARY = MINE.filter(m => m.lib);
+const INS_RAW = `
+Cuillères québécoises|P|1|🥄|CA|J,T|Deux cuillères que l’on frappe sur la cuisse pour marquer le rythme des gigues.|Cuillères (instrument)
+Tambour inuit|P|3|🥁|CA|T,G|Un grand tambour sur cadre, frappé sur le bord avec un bâton, utilisé par les Inuits.|Qilaut
+Banjo|C|1|🪕|US|T,J|Un instrument à cordes avec une caisse ronde recouverte 
+
+-----
+
+onst INS_TL = { C: ['dt', 'er'], V: ['dt', 'cn'], P: ['er', 'dt'] };
+const regOf = cn => [...new Set(cn.map(k => CBY[k] && CBY[k].reg).filter(Boolean))];
+for (const l of INS_RAW.trim().split('\n')) {
+  const a = l.split('|'), cn = a[4].split(',');
+  MINE.push({ n: a[0], cat: 'Instrument', grp: INS_FAM[a[1]][0], lc: a[1], r: +a[2], emo: a[3], cn, reg: regOf(cn), rel: a[5].split(','), tl: INS_TL[a[1]], note: a[6], wkx: a[7] || '', p: 0, u: 'pcs', lo: 1, hi: 1, mu: true, mus: true, col: '#4a3a8a' });
+}
+for (const l of MEL_RAW.trim().split('\n')) {
+  const a = l.split('|'), cn = a[3].split(',');
+  MINE.push({ n: a[0], cat: 'Mélodie', grp: 'Mélodies', lc: 'M', r: +a[1], emo: a[2], cn, reg: regOf(cn), rel: a[4].split(','), tl: ['cn', 'er'], note: a[5], wkx: a[6] || '', bpm: +a[7], notes: a[8], mel: true, p: 0, u: 'pcs', lo: 1, hi: 1, mu: true, mus: true, col: '#4a3a8a' });
+}
+const REC_RAW = `
+Crêpes|D|1|🥞|FR|H,J|4 pers. · 30 min + 1 h de repo
+
+-----
+
+: regOf(cn), rel: a[5].split(','), tl: INS_TL[a[1]], note: a[6], wkx: a[7] || '', p: 0, u: 'pcs', lo: 1, hi: 1, mu: true, mus: true, col: '#4a3a8a' });
+}
+for (const l of MEL_RAW.trim().split('\n')) {
+  const a = l.split('|'), cn = a[3].split(',');
+  MINE.push({ n: a[0], cat: 'Mélodie', grp: 'Mélodies', lc: 'M', r: +a[1], emo: a[2], cn, reg: regOf(cn), rel: a[4].split(','), tl: ['cn', 'er'], note: a[5], wkx: a[6] || '', bpm: +a[7], notes: a[8], mel: true, p: 0, u: 'pcs', lo: 1, hi: 1, mu: true, mus: true, col: '#4a3a8a' });
+}
+const REC_RAW = `
+Crêpes|D|1|🥞|FR|H,J|4 pers. · 30 min + 1 h de repos|Les fines galettes sucrées de Bretagne, parfaites pour la Chandeleur.|Crêpe|250 g de farine; 3 œufs; 50 cl de lait; 2 c. à soupe de sucre; 1 pincée de sel; 30 g de beurre fondu|Mélange la farine, le sucre et le sel dans un saladier; Creuse un puits, casse les œufs dedans et mélange; Verse le lait peu à peu en fouettant pour éviter les grumeaux; Aj
+
+-----
+
+🍲'], S: ['Soupes et salades', '🥣'], B: ['Pains et en-cas', '🥖'] };
+const REC_TL = { D: ['kr', 'kc'], P: ['kc', 'km'], S: ['kc', 'km'], B: ['kr', 'km'] };
+for (const l of REC_RAW.trim().split('\n')) {
+  const a = l.split('|'), cn = a[4].split(',');
+  MINE.push({ n: a[0], cat: 'Recette', grp: REC_FAM[a[1]][0], lc: a[1], r: +a[2], emo: a[3], cn, reg: regOf(cn), rel: a[5].split(','), tl: REC_TL[a[1]], pt: a[6], note: a[7], wkx: a[8] || '', ing: a[9].split(';').map(x => x.trim()), steps: a[10].split(';').map(x => x.trim()), rec: true, p: 0, u: 'pcs', lo: 1, hi: 1, mu: true, col: '#b5532a' });
+}
+const MUSIC_ITEMS = MINE.filter(m => m.mus);
+const RECIPES = MINE.filter(m => m.rec);
+const ANIMALS = MINE.filter(m => m.cat === 'Animal' && !isIns(m)), INSECTS = MINE.filter(m => isIns(m)), PLANTS = MINE.filter(m => m.cat === 'Plante');
+const REG_ADD = { AK: ['US'], CU: ['MX', 'AC'], VE: ['CO', 'BR'], PY: ['AR', 'BR'], EE: ['DE', 'RU'], GR: ['TR', 'I
+
+-----
+
+o: 1, hi: 1, reg: [], rel: [], tl: [], col: '#8a8f98', ref: true };
+});
+{ const ore = Object.fromEntries(MINE.map(m => [m.n, m]));
+  for (const p of REFINED) { p.p = +(2 * p.from.reduce((t, f) => t + ore[f.o].p / f.k, 0) / p.from.length).toFixed(4); MINE.push(p); } }
+const MBY = Object.fromEntries(MINE.map(m => [m.n, m]));
+const STONES = MINE.filter(m => !m.mu && !m.ref), MUSEUM = MINE.filter(m => m.mu && !m.nat && !m.mon && !m.lib && !m.mus && !m.rec);
+/* ===== v42 : animaux fantastiques ===== */
+const FANT = [];
+{
+  const add = (n, iso, emo, wk, d, at, fl, plan, L, body, acc, fx, clue, note) => {
+    const m = { n, cat: 'Animal', grp: 'Fantastique', r: 4, p: 0, u: 'pcs', lo: 1, hi: 1, reg: null, rel: [], tl: [], col: body, note, mu: true, nat: true, emo, cn: [iso], fant: { iso, wk, d, at: { vit: at[0], frc: at[1], end: at[2], swim: /s/.test(fl), climb: /[cf]/.test(fl), fly: /f/.test(fl) }, plan, L, body, acc, fx, clue } };
+    FANT.pu

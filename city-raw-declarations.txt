@@ -1,0 +1,1057 @@
+===== CAT_RAW =====
+Declaration non textuelle
+
+===== REGION_RAW =====
+
+CA|Canada|NA|-105,57|-141,60.3 -141,90 -72.5,90 -72.5,77 -66,72 -62,70 -58,64 -50,62 -50,43 -66.5,43 -67,44.8 -67.8,45.7 -67.8,47 -69.2,47.4 -70.2,46.5 -71.5,45 -75,45 -76.5,43.8 -79,43 -82.5,43 -84.5,46.5 -89.5,48 -95.2,49 -123.3,49 -123,48.2 -125,48.3 -134,48.3 -134,53.5 -132.5,54.7 -130,54.7 -130,56 -133.5,58.5 -135.5,59.7 -139,60.3
+US|États-Unis|NA|-98,39|-123.3,49 -95.2,49 -89.5,48 -84.5,46.5 -82.5,43 -79,43 -76.5,43.8 -75,45 -71.5,45 -70.2,46.5 -69.2,47.4 -67.8,47 -67.8,45.7 -67,44.8 -65,42 -60,38 -70,30 -75,24.5 -79,24.5 -84,24.5 -91,25.5 -96,25.5 -97.2,25.9 -99.1,26.4 -99.5,27.5 -100.6,29.1 -102.4,29.8 -104.5,29.6 -106.5,31.8 -108.2,31.8 -108.2,31.3 -111,31.3 -114.8,32.5 -117.1,32.5 -118.5,32 -125,32 -125,48.3 -123,48.3
+AK|Alaska|NA|-152,64|-139,60.3 -135.5,59.7 -133.5,58.5 -130,56 -130,54.7 -132.5,54.7 -137,55 -150,57 -165,52 -175,52 -175,66 -170,72 -141,72 -141,60.3
+MX|Mexique|NA|-102,23|-117.1,32.5 -114.8,32.5 -111,31.3 -108.2,31.3 -108.2,31.8 -106.5,31.8 -104.5,29.6 -102.4,29.8 -100.6,29.1 -99.5,27.5 -99.1,26.4 -97.2,25.9 -96,25.5 -93,24 -86,22.3 -86,18.5 -88.3,18.5 -89.2,17.8 -90.9,17.8 -91.4,17.3 -90.5,16.2 -92.2,14.5 -93,13 -105,14 -111,21 -115,27 -118,31
+AC|Amérique centrale|NA|-87,14.5|-92.2,14.5 -91.4,17.3 -90.9,17.8 -89.2,17.8 -88.3,18.5 -85,19 -80,15 -77.3,9 -77.35,8.6 -78,7.5 -80,6.5 -93,12
+CU|Caraïbes|NA|-77,20.5|-85.5,23.6 -72,23.6 -65,19.5 -65,17.5 -79,17.5 -85.5,20
+CO|Colombie|SA|-73.5,4|-77.35,8.6 -75,13 -71.5,12.8 -71.1,12 -72.4,11.2 -72.1,9.1 -72.4,8 -70.8,7 -67.8,6.2 -67.3,1.8 -69.5,1 -70,-0.5 -69.8,-4.2 -73.3,-3.8 -75.3,-0.1 -77,0.4 -78.8,1.4 -81,1.4 -81,7.5
+VE|Venezuela et Guyanes|SA|-65.5,7|-71.1,12 -65,13.5 -55,12 -48,7 -51.6,4.2 -54.5,2.3 -56.5,1.9 -58.5,1.3 -60.2,1.8 -60.7,4 -62.5,4 -64,4.2 -66,1.5 -67.3,1.8 -67.8,6.2 -70.8,7 -72.4,8 -72.1,9.1 -72.4,11.2
+PE|Pérou et Équateur|SA|-75,-9|-78.8,1.4 -75.3,-0.1 -73.3,-3.8 -69.9,-4.2 -71.3,-4.5 -72.8,-7.5 -73.8,-9.2 -72.2,-10 -70.6,-11 -69.6,-10.9 -68.9,-12.6 -69.1,-14.5 -69.1,-16.3 -69.4,-17.8 -70.4,-18.3 -75,-20 -85,-18 -85,1.4
+BR|Brésil|SA|-52,-11|-75,5 -51.6,4.2 -48,4 -30,-3 -30,-30 -50,-34 -58,-30 -58,-20 -70,-12 -75,-8
+BO|Bolivie|SA|-64.5,-17|-69.6,-10.9 -65.4,-9.7 -64,-12.3 -60.5,-13.6 -60,-16.3 -58.2,-16.3 -58,-20 -62.6,-22.2 -64,-22 -66,-22.1 -67,-22.8 -67.8,-22.9 -68.4,-21.5 -68.5,-19.5 -69.4,-17.8 -69.1,-16.3 -69.1,-14.5 -68.9,-12.6
+PY|Paraguay et Uruguay|SA|-58.5,-23.5|-62.6,-22.2 -57.9,-22.1 -55.8,-22.3 -54.6,-24 -54.2,-25.5 -55.9,-27.3 -58.2,-27.3 -57.6,-25.3;-53.4,-33.7 -53.3,-32.8 -55.6,-30.8 -57.6,-30.2 -58.2,-32.5 -58.4,-33.9 -56,-35.2 -53,-34.8
+AR|Argentine|SA|-65,-35|-62.6,-22.2 -57.6,-25.3 -58.2,-27.3 -55.9,-27.3 -54.2,-25.8 -53.7,-26.3 -53.8,-27.2 -57.6,-30.2 -58.2,-32.5 -58.4,-33.9 -56,-36.5 -50,-35 -50,-57 -68.4,-57 -68.6,-54.8 -68.6,-52.6 -69.5,-52.2 -72.3,-51.5 -73.5,-50.4 -72.5,-49 -72,-46 -71.8,-43 -71.7,-40.5 -71.2,-38 -70.6,-36 -70.1,-33.5 -70,-31 -69,-29 -68.3,-27 -68.5,-24.5 -67.8,-23 -67,-22.8 -66,-22.1 -64,-22
+CL|Chili|SA|-70.8,-30|-70.4,-18.3 -69.4,-17.8 -68.5,-19.5 -68.4,-21.5 -67.8,-22.9 -68.5,-24.5 -68.3,-27 -69,-29 -70,-31 -70.1,-33.5 -70.6,-36 -71.2,-38 -71.7,-40.5 -71.8,-43 -72,-46 -72.5,-49 -73.5,-50.4 -72.3,-51.5 -69.5,-52.2 -68.6,-52.6 -68.6,-54.8 -68,-56 -80,-56 -80,-18
+IS|Islande|EU|-19,64.8|-24.6,63.3 -24.6,66.5 -13,66.7 -13,63.3
+UK|Royaume-Uni et Irlande|EU|-2.5,53.5|-11,49.8 -11,61 2,61 2,49.8
+FR|France|EU|2.5,46.8|2.55,51.2 2.6,50.8 3.6,50.4 4.2,49.95 4.8,49.95 5.8,49.5 6.4,49.45 7,49.1 8.2,48.95 7.6,47.6 6.9,47.4 6.1,46.2 6.8,45.9 7,45.1 7.5,43.8 7.5,42.5 3.5,42 3.2,42.4 1.7,42.5 0.7,42.8 -0.7,42.9 -1.78,43.37 -3,44 -5.5,48 -5.5,49 1,50.5;8.4,41.4 9.7,41.4 9.7,43.1 8.4,43.1
+ES|Espagne et Portugal|EU|-3.7,40|-1.78,43.37 -0.7,42.9 0.7,42.8 1.7,42.5 3.2,42.4 5,40.5 0,37.9 -2,36.9 -5.6,36.15 -7.5,36.1 -11,36.3 -11,44 -1.8,44
+IT|Italie|EU|12.5,42.5|7.5,43.8 7,45.1 6.8,45.9 7.9,45.9 8.4,46.5 9,46 9.3,46.5 10.5,46.9 12,47 13.7,46.5 13.6,45.6 14,44 17,41.5 19,40 18.5,39.7 17.3,38.9 16.2,37.8 15.5,38 15.3,39.2 14.5,39.8 13.3,40.9 11.5,41.8 10,43.4 8,43.9;8,38.8 9.9,38.8 9.9,41.3 8,41.3;12.2,36.5 15.8,36.5 15.8,38.4 12.2,38.4
+DE|Europe centrale|EU|10.5,51|2.55,51.2 2.6,50.8 3.6,50.4 4.2,49.95 4.8,49.95 5.8,49.5 6.4,49.45 7,49.1 8.2,48.95 7.6,47.6 6.9,47.4 6.1,46.2 6.8,45.9 7.9,45.9 8.4,46.5 9,46 9.3,46.5 10.5,46.9 12,47 13.7,46.5 15,46.6 16.1,46.9 16.5,47.7 17.1,48 18.8,47.8 20.5,48.55 22.1,48.4 22.5,49.1 21.5,49.4 19.5,49.4 18.8,49.7 17.8,50.3 16.5,50.4 15,50.9 14.8,51.5 14.6,52.8 14.3,53.9 14,54.6 12.65,55 12.65,56.2 11,57.9 9,58.3 7,57.5 5,56 4,53.8 2,52
+EE|Europe de l’Est|EU|28,50.5|14.3,53.9 14.6,52.8 14.8,51.5 15,50.9 16.5,50.4 17.8,50.3 18.8,49.7 19.5,49.4 21.5,49.4 22.5,49.1 22.1,48.4 20.5,48.55 18.8,47.8 17.1,48 16.5,47.7 16.1,46.9 16.6,46.5 18.5,45.8 19,45.4 20.3,45 20.4,44.8 22.5,44.6 22.7,43.9 25,43.7 26.5,44 28,43.8 29.5,43 36,43.3 38.3,46 37.8,47.1 39.8,48 40.1,49.5 38,50.5 35.3,51.7 34.2,52.2 32.9,52.3 31.8,53.1 30.9,53.8 31.2,54.2 30.8,55.6 29.9,56 28.2,56.2 27.5,57.5 27.4,58.1 28.2,59.4 28,59.9 24.5,59.9 21,59.3 21,57.2 17,55
+GR|Grèce et Balkans|EU|22.5,40|13.6,45.6 13.7,46.5 15,46.6 16.1,46.9 16.6,46.5 18.5,45.8 19,45.4 20.3,45 20.4,44.8 22.5,44.6 22.7,43.9 25,43.7 26.5,44 28,43.8 29.5,43 28,41.9 26.3,41.7 26.1,40.85 26.1,40.2 26.6,39.3 26.5,38.5 26.9,37.7 27.3,37 28,36.3 28.2,35 22,34 20,35.5 19.5,37 19.2,39 19.3,40 17,41.5 14.3,44
+SC|Scandinavie et Finlande|EU|16,62|3,57 3,81 32,81 32,71 31,70.2 30.8,69.8 28.8,68.5 29,66.8 30,65.6 29.6,64 31.5,62.9 30.3,61.5 28.9,60.9 28.7,60.5 28,59.9 24.5,59.9 21,59.3 21,57.2 17,55 14.5,54.9 12.65,55 12.65,56.2 11,57.9 8.5,57.3
+TR|Turquie et Caucase|EU|33,39|28,41.9 33,43.5 40,43.5 42.7,43.1 44.8,42.7 46.5,41.9 48.5,41.8 49,39 48,38.4 46,38.9 44.3,39.4 44.5,37.2 42.4,37.1 41,37.1 38.8,36.7 36.7,36.8 36,35.9 34,35.9 28.2,35 28.2,36.3 27.3,37 26.9,37.7 26.5,38.5 26.6,39.3 26.1,40.2 26.1,40.85 26.3,41.7;32,34.4 34.8,34.4 34.8,35.9 32,35.9
+RU|Russie|EU|90,62|27,42 27,82 180,82 180,42
+MA|Maghreb et Libye|AF|5,29|-18,36
+
+===== LAKE_RAW =====
+
+SUPERIOR|-92.1,46.7 -89.5,48.0 -88.2,48.8 -85.5,48.0 -84.5,46.5 -87.4,46.6
+MICHIGAN|-87.8,41.8 -87.8,43.5 -87.0,45.5 -85.2,45.9 -86.2,44.0 -86.5,42.0
+HURON|-84.5,45.8 -82.0,46.0 -80.0,44.7 -81.7,43.0 -83.8,43.6
+ERIE|-83.4,41.7 -80.0,42.7 -78.9,42.9 -81.5,41.5
+ONTARIO|-79.8,43.3 -76.3,43.6 -76.5,44.2 -79.5,43.8
+CASPIAN|47.8,45.7 49.0,46.5 50.0,46.5 51.9,47.1 50.3,44.5 52.3,43.0 52.8,41.6 53.0,40.0 53.9,39.0 54.0,37.4 53.5,36.9 51.0,36.7 49.0,38.4 49.9,40.4 47.5,43.0
+VICTORIA|31.8,-0.5 33.0,0.3 34.0,-0.5 34.0,-1.5 33.0,-2.7 32.0,-2.5 31.7,-1.2
+BAIKAL|103.7,51.5 106.0,52.5 109.5,55.5 109.8,55.8 108.5,54.0 105.5,51.7
+
+
+===== MINE_RAW =====
+
+Quartz|Minéral|1|0.01|g|100|3000|ALL|M,R,P|pi,ma,pe,ta|#d8d2e8|Le minéral le plus répandu à la surface de la Terre : on en trouve presque partout, dans les roches et dans le sable des rivières.
+Calcite|Minéral|1|0.01|g|100|2000|ALL|G,M,P|ma,pi|#efe6c8|Elle forme les calcaires et tapisse les grottes (stalactites). Facile à rayer, elle réagit au vinaigre.
+Granite|Roche|1|0.0005|g|3000|20000|ALL|M|pi,fo|#b9a79a|Roche des montagnes anciennes, refroidie lentement sous terre ; on la reconnaît à ses grains visibles.
+Calcaire|Roche|1|0.0003|g|3000|20000|ALL|P,M,C|pi,pe|#e4dccb|Roche née de coquilles et de boues marines accumulées : falaises, plaines et collines en sont faites.
+Basalte|Roche|1|0.0005|g|3000|20000|IS,IT,US,MX,ID,JP,AE,NZ,IN,BR,CN,RU,MG|V,M|pi,fo,ma|#4b4f54|Roche volcanique sombre, issue de coulées de lave refroidies.
+Grès|Roche|1|0.0004|g|3000|15000|ALL|D,P,M|pi,pe|#d3a76f|Du sable cimenté : on le trouve dans les déserts, les falaises et les anciennes plages.
+Argile|Roche|1|0.0002|g|5000|30000|ALL|P,R|pe|#b77c5a|Une roche très fine qui se modèle quand elle est mouillée, au fond des vallées et des plaines.
+Silex|Roche|1|0.002|g|500|5000|FR,UK,DE,SC,ES,US,IT,AU,EG|C,P|pe,ma|#7b7467|Dans la craie, il forme des rognons très durs : la matière des premiers outils de l’humanité.
+Gypse|Minéral|1|0.002|g|500|5000|ES,FR,IT,US,MX,TR,IN,CN,AU,ME,EG,DE|P,D,G|pe,pi|#f1eee3|Un minéral si tendre qu’on le raye à l’ongle ; il se forme quand des mers peu profondes s’évaporent.
+Mica|Minéral|1|0.01|g|100|1500|IN,BR,US,MG,CN,RU,CA|M|pi,ma|#a8a58f|Il se détache en fines feuilles brillantes ; l’Inde en est un grand producteur.
+Feldspath|Minéral|1|0.002|g|500|5000|ALL|M|pi,ma|#e3b8a0|Le groupe de minéraux le plus abondant de la croûte terrestre ; il colore le granite en rose.
+Ardoise|Roche|1|0.001|g|2000|15000|FR,UK,ES,DE,BR,CN,US,CA|M|pi,ma|#5d6670|Roche feuilletée qui se débite en plaques : parfaite pour les toits.
+Marbre|Roche|1|0.001|g|2000|15000|IT,ES,TR,CN,IN,BR,FR,EG|M|pi,fo|#ece9e1|Du calcaire transformé par la chaleur et la pression, poli et sculpté depuis l’Antiquité.
+Pierre ponce|Roche|1|0.001|g|300|3000|IS,IT,ID,JP,NZ,MX,US,TR|V,C|pe,ma|#c8c3b6|Une lave pleine de bulles, si légère qu’elle flotte sur l’eau.
+Pyrite|Minéral|1|0.05|g|50|800|ES,PE,US,IT,CN,ZA,MX,FR,CO|M,G,P|ma,pi|#d4b44a|L’« or des fous » : jaune et brillante, mais bien plus dure et cassante que l’or.
+Hématite|Minéral|1|0.01|g|200|3000|BR,AU,CA,US,CN,IN,RU,ZA,SC,AO|M,P|pi,fo|#6b3b3b|Le principal minerai de fer ; sa poudre est rouge.
+Halite|Minéral|1|0.001|g|500|5000|ES,DE,US,ME,AF,PE,CL,IN,EG,MA|D,G,P|pe,pi|#f2ece4|Le sel de cuisine à l’état naturel, laissé par des mers disparues.
+Charbon|Roche|1|0.0002|g|3000|20000|CN,US,RU,IN,AU,DE,ZA,UK,CO,ID|P,M,G|pi,fo,pe|#25272b|D’anciennes forêts enfouies et transformées : une énergie utilisée depuis des siècles.
+Fluorite|Minéral|2|0.15|g|20|400|UK,ES,US,MX,CN,DE,FR,ZA,AO,MN,IT|M,G|ma,pi|#8b6ad6|Des cubes colorés qui brillent sous la lumière ultraviolette ; elle se raye au couteau.
+Barytine|Minéral|2|0.03|g|100|2000|MA,US,CN,DE,UK,IN,AO,FR|M,G|ma,pi|#e9d6b3|Très lourde pour sa taille ; elle forme des lames et des roses.
+Galène|Minéral|2|0.1|g|50|800|UK,DE,US,CN,AU,PE,MA,ES,AA|M,G|pi,ma|#8d95a0|Le minerai de plomb : gris métallique, très lourd, il se casse en petits cubes.
+Malachite|Minéral|2|0.3|g|10|300|CD,AU,US,RU,ME,AA,MX,CL,CN|M,G|ma,pi|#2e9a6a|D’un vert intense, souvent en bandes ; un minerai de cuivre aussi utilisé comme pierre ornementale.
+Azurite|Minéral|2|1.5|g|5|100|US,MA,AU,CN,MX,FR,CD,AA|G,M|ma|#2f4fa8|D’un bleu profond ; elle apparaît souvent au contact de la malachite, sur les gisements de cuivre.
+Améthyste|Gemme|2|0.2|g|20|500|BR,AA,RU,IN,US,MG,MX|G,V,M|ma,pi|#8e5bd0|Du quartz violet qui cristallise dans les cavités (géodes) de roches volcaniques.
+Agate|Gemme|2|0.05|g|50|800|BR,MX,IN,US,DE,MN,AA,AU,IS,TR,JP,ID|V,R,C|pe,ma,ta|#c07a62|Du quartz en fines bandes colorées, formé dans les cavités de roches volcaniques.
+Jaspe|Gemme|2|0.03|g|100|1000|MG,RU,IN,US,MX,BR,AU,TR,MN|R,D,P|pe,ma|#b5402d|Un quartz opaque coloré par le fer ; on le ramasse souvent sous forme de galets.
+Obsidienne|Roche|2|0.02|g|100|1500|IS,MX,US,IT,JP,TR,NZ,AE,AC|V|ma,pi,pe|#1c1c22|Un verre volcanique noir : cassée, elle donne des bords coupants comme un rasoir.
+Grenat|Gemme|2|0.4|g|10|200|IN,MG,LK,BR,US,AE,RU,AU|M,R|ta,ma|#a1272f|De petits cristaux rouges très durs, que l’on trouve dans les schistes et dans les rivières.
+Tourmaline|Gemme|2|2|g|5|80|BR,MG,AF,US,AO,AA,SC|M|ma,pi|#2f7f6a|Elle existe dans presque toutes les couleurs ; ses cristaux sont des prismes striés.
+Topaze|Gemme|2|3|ct|20|400|BR,RU,MX,AF,LK,AO,MG|M,R|ma,ta|#e8b04a|Très dure (8 sur l’échelle de Mohs), souvent incolore ou bleu clair.
+Citrine|Gemme|2|0.1|g|20|400|BR,MG,RU,ES,AA|M,G|ma|#e0a233|Du quartz jaune-orangé ; une grande partie des citrines vendues sont des améthystes chauffées.
+Quartz rose|Minéral|2|0.05|g|100|1500|BR,MG,IN,ZA,US|M|pi,ma|#e8b4c4|Un quartz rosé, rarement en beaux cristaux, le plus souvent en masses.
+Cristal de roche|Minéral|2|0.08|g|50|1500|FR,BR,US,MG,AF,CN,CO|M,G|ma,pi|#e7eef2|Du quartz limpide ; ses cristaux se forment dans les fentes des montagnes, que les cristalliers appellent des « fours ».
+Œil-de-tigre|Gemme|2|0.1|g|50|500|ZA,AU,IN,BR,MX|M,D|pi,ma|#a8742b|Un quartz fibreux qui reflète la lumière comme un œil de félin.
+Lapis-lazuli|Gemme|2|1.5|g|5|100|AF,CL,RU|M|ma,pi|#2a3c8e|D’un bleu profond ; extrait en Afghanistan depuis des millénaires.
+Turquoise|Gemme|2|3|g|3|50|ME,US,CN,EG,MX|D,M|pi,ma|#3fb6b0|Bleu-vert, formée dans les régions sèches là où l’eau fait circuler du cuivre.
+Opale|Gemme|2|2|g|5|100|AU,MX,AE,US|D,P|pi,fo,pe|#e8dff0|Un jeu de couleurs dans la pierre ; l’Australie en produit l’essentiel, dans ses déserts.
+Jade|Gemme|2|1|g|20|400|CN,MM,NZ,RU,US,AC,JP|R,M|ta,pe,ma|#4faa73|Néphrite ou jadéite : on la ramasse en galets dans les rivières ou on l’extrait de veines en montagne.
+Cuivre natif|Minéral|2|0.
+
+===== ARCH_RAW =====
+
+prehisto|Éclat de silex|1|pointe|g
+prehisto|Silex taillé|1|pointe|p
+prehisto|Grattoir en silex|1|pointe|p
+prehisto|Racloir|1|pointe|g
+prehisto|Burin|1|pointe|p
+prehisto|Lame de silex|1|pointe|g
+prehisto|Nucléus|1|roche|p
+prehisto|Pointe de flèche|1|pointe|p
+prehisto|Herminette en pierre polie|1|hache|g
+prehisto|Hameçon en nacre polynésien|1|coquillage|f
+prehisto|Boomerang ancien|2|pointe|o|Un bois courbé et sculpté par les Aborigènes d’Australie, utilisé pour la chasse et le jeu.
+prehisto|Poterie Lapita|2|vase|o|Des poteries décorées de motifs géométriques, laissées il y a plus de 3000 ans par les premiers navigateurs du Pacifique.
+prehisto|Hei-tiki maori|3|gemme|f|Un pendentif en jade (pounamu) de Nouvelle-Zélande, gardé de génération en génération.
+prehisto|Statue moai de l’île de Pâques|4|colonne|g|Une immense tête de pierre sculptée par les Rapa Nui sur une petite île isolée du Pacifique.
+prehisto|Hache polie|1|hache|v
+prehisto|Meule en pierre|1|roche|p
+prehisto|Perle en coquillage|1|coquillage|i
+prehisto|Poinçon en os|1|pointe|i
+prehisto|Harpon en os|1|pointe|i
+prehisto|Tesson de poterie|1|vase|t
+prehisto|Fusaïole|1|galet|t
+prehisto|Galet gravé|1|galet|g
+prehisto|Pendentif en dent|1|dent|i
+prehisto|Hache à douille en bronze|1|hache|b
+prehisto|Épingle en bronze|1|epee|b
+prehisto|Biface acheuléen|2|pointe|p|Un outil taillé sur les deux faces, utilisé il y a plus de 300 000 ans.
+prehisto|Vénus paléolithique|2|oeuf|i|Une petite statuette féminine sculptée il y a plus de 20 000 ans.
+prehisto|Flûte en os|2|pointe|i|Un des plus anciens instruments de musique connus.
+prehisto|Lampe à graisse en pierre|2|galet|p|Une lampe creusée dans la pierre, qui éclairait les grottes ornées.
+prehisto|Épée de l’âge du bronze|2|epee|b|Une arme coulée dans le bronze il y a plus de 3 000 ans.
+prehisto|Disque de Nebra|3|etoile|f|Un disque de bronze incrusté d’or qui montre le ciel : la plus ancienne représentation du ciel connue.
+egypte|Scarabée en faïence|1|galet|f
+egypte|Ouchebti|1|vase|f
+egypte|Perle en faïence|1|galet|f
+egypte|Tesson d’amphore|1|vase|t
+egypte|Ostracon|1|tablette|i
+egypte|Amulette œil d’Oudjat|1|etoile|f
+egypte|Amulette ankh|1|bague|f
+egypte|Pot à khôl|1|vase|g
+egypte|Palette à fard|1|tablette|g
+egypte|Miroir en cuivre poli|1|piece|b
+egypte|Peigne en bois|1|pointe|d
+egypte|Sandale en papyrus|1|feuille|d
+egypte|Fragment de papyrus|1|rouleau|i
+egypte|Brique crue|1|roche|t
+egypte|Hameçon en cuivre|1|pointe|b
+egypte|Poids de balance|1|galet|g
+egypte|Bague-sceau|1|bague|o
+egypte|Stèle votive|1|tablette|p
+egypte|Masque funéraire|2|masque|o|Il recouvrait le visage de la momie pour lui offrir un visage éternel.
+egypte|Vase canope|2|vase|m|Un vase qui contenait les organes d’une momie.
+egypte|Chat momifié|2|galet|i|Les chats étaient sacrés : on les momifiait par milliers.
+egypte|Statuette d’Anubis|2|masque|n|Le dieu à tête de chacal qui guidait les morts.
+egypte|Papyrus du Livre des morts|2|rouleau|i|Des formules magiques pour guider le défunt dans l’au-delà.
+egypte|Pierre de Rosette|3|tablette|n|Elle a permis à Champollion de déchiffrer les hiéroglyphes en 1822.
+meso|Tablette cunéiforme|1|tablette|t
+meso|Sceau-cylindre|1|colonne|g
+meso|Brique cuite inscrite|1|roche|t
+meso|Cône d’argile|1|pointe|t
+meso|Tesson de céramique peinte|1|vase|t
+meso|Perle de lapis-lazuli|1|gemme|f
+meso|Statuette d’orant|1|vase|p
+meso|Pointe de lance en bronze|1|epee|b
+meso|Jeton d’argile|1|galet|t
+meso|Bol en terre cuite|1|vase|t
+meso|Lampe à huile mésopotamienne|1|vase|b
+meso|Fragment de bas-relief|1|tablette|i
+meso|Clou de fondation|1|pointe|b
+meso|Poids en forme de canard|1|galet|g
+meso|Bracelet en argent|1|bague|a
+meso|Plaque d’ivoire|1|tablette|i
+meso|Sceau-cachet|1|bague|g
+meso|Casque assyrien|2|bouclier|b|Un casque de bronze porté par les soldats des grands rois d’Assyrie.
+meso|Coupe d’or achéménide|2|vase|o|Un vase de luxe de l’Empire perse, à l’époque de Darius.
+meso|Lyre d’Ur|2|colonne|o|Un instrument de musique royal vieux de 4 500 ans.
+meso|Statue de Gudea|2|masque|g|Un roi-prêtre de la cité de Lagash, il y a plus de 4 000 ans.
+meso|Tablette de l’Épopée de Gilgamesh|2|tablette|t|Le plus ancien grand récit héroïque connu.
+meso|Code de Hammurabi|3|colonne|n|Une stèle de basalte gravée de lois il y a environ 3 800 ans.
+grece|Tesson à figures noires|1|vase|n
+grece|Tesson à figures rouges|1|vase|r
+grece|Fragment d’amphore grecque|1|vase|t
+grece|Drachme en argent|1|piece|a
+grece|Ostrakon|1|tablette|t
+grece|Lécythe|1|vase|i
+grece|Kylix|1|vase|t
+grece|Figurine de Tanagra|1|masque|t
+grece|Poids de tisserand|1|galet|t
+grece|Lampe à huile grecque|1|vase|t
+grece|Fibule grecque|1|bague|b
+grece|Pointe de lance grecque|1|epee|b
+grece|Strigile|1|epee|b
+grece|Plomb de fronde|1|galet|g
+grece|Anneau en bronze|1|bague|b
+grece|Fragment de colonne cannelée|1|colonne|m
+grece|Tuile de toit grecque|1|roche|t
+grece|Fragment de frise|1|tablette|m
+grece|Casque corinthien|2|bouclier|b|Le casque des hoplites, qui protégeait tout le visage.
+grece|Couronne de laurier en or|2|couronne|o|Une couronne offerte aux vainqueurs et aux grands personnages.
+grece|Kouros|2|masque|m|Une statue de jeune homme debout, sculptée il y a plus de 2 500 ans.
+grece|Vase d’Exékias|2|vase|n|Un chef-d’œuvre de la céramique à figures noires.
+grece|Tétradrachme au hibou|2|piece|a|La monnaie d’Athènes, décorée de la chouette d’Athéna.
+grece|Mécanisme d’Anticythère|3|piece|b|Un « ordinateur » à engrenages qui prédisait les éclipses, retrouvé dans une épave.
+rome|Denier romain|1|piece|a
+rome|As en bronze|1|piece|b
+rome|Fibule romaine|1|bague|b
+rome|Tesson de sigillée|1|vase|r
+rome|Tegula|1|roche|t
+rome|Clou romain|1|pointe|g
+rome|Lampe à huile romaine|1|vase|t
+rome|Poids romain|1|galet|b
+rome|Épingle à cheveux en os|1|pointe|i
+rome|Dé à jouer en os|1|galet|i
+rome|Pion de jeu en verre|1|galet|f
+rome|Fragment de mosaïque|1|tablette|v
+rome|Fragment d’amphore romaine|1|vase|t
+rome|Strigile romain|1|epee|b
+rome|Stylet|1|pointe|b
+rome|Anneau-sceau romain|1|bague|o
+rome|Boucl
+
+===== COUNTRY_RAW =====
+
+CA|Canada|Ottawa|40|CA
+US|États-Unis|Washington|335|US
+MX|Mexique|Mexico|129|MX
+GT|Guatemala|Guatemala|17.6|AC
+HN|Honduras|Tegucigalpa|10.6|AC
+NI|Nicaragua|Managua|7|AC
+CR|Costa Rica|San José|5.2|AC
+PA|Panama|Panama|4.5|AC
+SV|Salvador|San Salvador|6.3|AC|Salvador (pays)
+BZ|Belize|Belmopan|0.4|AC
+CU|Cuba|La Havane|11|CU
+HT|Haïti|Port-au-Prince|11.7|CU
+DO|République dominicaine|Saint-Domingue|11.3|CU
+JM|Jamaïque|Kingston|2.8|CU
+CO|Colombie|Bogota|52|CO
+VE|Venezuela|Caracas|28.4|VE
+GY|Guyana|Georgetown|0.8|VE
+SR|Suriname|Paramaribo|0.6|VE
+PE|Pérou|Lima|34|PE
+EC|Équateur|Quito|18|PE|Équateur (pays)
+BR|Brésil|Brasilia|212|BR
+BO|Bolivie|Sucre|12.4|BO
+PY|Paraguay|Asunción|6.8|PY
+UY|Uruguay|Montevideo|3.4|PY
+AR|Argentine|Buenos Aires|46|AR
+CL|Chili|Santiago|19.6|CL
+IS|Islande|Reykjavik|0.4|IS
+GB|Royaume-Uni|Londres|68|UK
+IE|Irlande|Dublin|5.3|UK|Irlande (pays)
+FR|France|Paris|68|FR
+ES|Espagne|Madrid|48.6|ES
+PT|Portugal|Lisbonne|10.4|ES
+IT|Italie|Rome|59|IT
+DE|Allemagne|Berlin|84|DE
+AT|Autriche|Vienne|9.1|DE
+CH|Suisse|Berne|8.8|DE
+PL|Pologne|Varsovie|36.6|DE
+CZ|Tchéquie|Prague|10.9|DE
+HU|Hongrie|Budapest|9.6|DE
+SK|Slovaquie|Bratislava|5.4|DE
+BE|Belgique|Bruxelles|11.8|DE
+NL|Pays-Bas|Amsterdam|17.9|DE
+UA|Ukraine|Kiev|37|EE
+RO|Roumanie|Bucarest|19|EE
+BG|Bulgarie|Sofia|6.4|EE
+BY|Biélorussie|Minsk|9.2|EE
+MD|Moldavie|Chișinău|2.5|EE
+LT|Lituanie|Vilnius|2.9|EE
+LV|Lettonie|Riga|1.9|EE
+EE|Estonie|Tallinn|1.4|EE
+GR|Grèce|Athènes|10.4|GR
+RS|Serbie|Belgrade|6.7|GR
+HR|Croatie|Zagreb|3.9|GR
+AL|Albanie|Tirana|2.8|GR
+BA|Bosnie-Herzégovine|Sarajevo|3.2|GR
+MK|Macédoine du Nord|Skopje|1.8|GR
+SI|Slovénie|Ljubljana|2.1|GR
+ME|Monténégro|Podgorica|0.6|GR
+NO|Norvège|Oslo|5.5|SC
+SE|Suède|Stockholm|10.5|SC
+FI|Finlande|Helsinki|5.6|SC
+DK|Danemark|Copenhague|5.9|SC
+TR|Turquie|Ankara|85|TR
+GE|Géorgie|Tbilissi|3.7|TR|Géorgie (pays)
+AM|Arménie|Erevan|3|TR
+AZ|Azerbaïdjan|Bakou|10.1|TR
+RU|Russie|Moscou|146|RU
+MA|Maroc|Rabat|37|MA
+DZ|Algérie|Alger|45|MA
+TN|Tunisie|Tunis|12|MA
+LY|Libye|Tripoli|7|MA
+EG|Égypte|Le Caire|112|EG
+SD|Soudan|Khartoum|48|EG
+SN|Sénégal|Dakar|18|AO
+ML|Mali|Bamako|23|AO
+CI|Côte d’Ivoire|Yamoussoukro|28|AO
+GH|Ghana|Accra|34|AO
+NG|Nigeria|Abuja|224|AO
+NE|Niger|Niamey|27|AO
+BF|Burkina Faso|Ouagadougou|23|AO
+GN|Guinée|Conakry|14|AO|Guinée
+CD|République démocratique du Congo|Kinshasa|102|CD
+CM|Cameroun|Yaoundé|28|CD
+GA|Gabon|Libreville|2.4|CD
+CG|Congo|Brazzaville|6.1|CD|République du Congo
+CF|Centrafrique|Bangui|5.7|CD|République centrafricaine
+TD|Tchad|N’Djamena|18|CD
+ET|Éthiopie|Addis-Abeba|126|AE
+KE|Kenya|Nairobi|55|AE
+TZ|Tanzanie|Dodoma|67|AE
+UG|Ouganda|Kampala|49|AE
+SO|Somalie|Mogadiscio|18|AE
+ER|Érythrée|Asmara|3.7|AE
+RW|Rwanda|Kigali|14|AE
+ZM|Zambie|Lusaka|20|AA
+ZW|Zimbabwe|Harare|16|AA
+MZ|Mozambique|Maputo|33|AA
+AO|Angola|Luanda|36|AA
+NA|Namibie|Windhoek|2.6|AA
+BW|Botswana|Gaborone|2.6|AA
+MW|Malawi|Lilongwe|21|AA
+ZA|Afrique du Sud|Pretoria|60|ZA
+MG|Madagascar|Antananarivo|30|MG
+SA|Arabie saoudite|Riyad|36|ME
+IR|Iran|Téhéran|89|ME
+IQ|Irak|Bagdad|45|ME
+IL|Israël|Jérusalem|9.8|ME
+JO|Jordanie|Amman|11.3|ME
+LB|Liban|Beyrouth|5.4|ME
+SY|Syrie|Damas|23|ME
+YE|Yémen|Sanaa|34|ME
+OM|Oman|Mascate|4.6|ME
+AE|Émirats arabes unis|Abou Dabi|10|ME
+KW|Koweït|Koweït|4.3|ME
+QA|Qatar|Doha|2.9|ME
+KZ|Kazakhstan|Astana|20|KZ
+UZ|Ouzbékistan|Tachkent|36|KZ
+TM|Turkménistan|Achgabat|6.5|KZ
+KG|Kirghizistan|Bichkek|7.1|KZ
+TJ|Tadjikistan|Douchanbé|10.1|KZ
+AF|Afghanistan|Kaboul|42|AF
+PK|Pakistan|Islamabad|240|AF
+IN|Inde|New Delhi|1430|IN
+NP|Népal|Katmandou|30|IN
+BD|Bangladesh|Dacca|173|IN
+BT|Bhoutan|Thimphou|0.8|IN
+LK|Sri Lanka|Sri Jayawardenapura-Kotté|22|LK
+CN|Chine|Pékin|1410|CN
+MN|Mongolie|Oulan-Bator|3.4|MN
+KR|Corée du Sud|Séoul|51.7|KR
+KP|Corée du Nord|Pyongyang|26|KR
+JP|Japon|Tokyo|124|JP
+MM|Birmanie|Naypyidaw|54|MM
+TH|Thaïlande|Bangkok|71|SE
+VN|Viêt Nam|Hanoï|100|SE
+LA|Laos|Vientiane|7.6|SE
+KH|Cambodge|Phnom Penh|17|SE
+MY|Malaisie|Kuala Lumpur|34|SE
+ID|Indonésie|Jakarta|279|ID
+PH|Philippines|Manille|117|ID
+PG|Papouasie-Nouvelle-Guinée|Port Moresby|10.3|ID
+AU|Australie|Canberra|26.5|AU
+NZ|Nouvelle-Zélande|Wellington|5.2|NZ
+
+BS|Bahamas|Nassau|0.4|CU
+BB|Barbade|Bridgetown|0.3|CU
+TT|Trinité-et-Tobago|Port-d’Espagne|1.4|CU
+LC|Sainte-Lucie|Castries|0.2|CU
+VC|Saint-Vincent-et-les-Grenadines|Kingstown|0.1|CU
+GD|Grenade|Saint-Georges|0.1|CU|Grenade (pays)
+AG|Antigua-et-Barbuda|Saint John’s|0.1|CU
+DM|Dominique|Roseau|0.07|CU|Dominique (pays)
+KN|Saint-Christophe-et-Niévès|Basseterre|0.05|CU
+LU|Luxembourg|Luxembourg|0.67|DE
+LI|Liechtenstein|Vaduz|0.04|DE
+MC|Monaco|Monaco|0.04|FR
+AD|Andorre|Andorre-la-Vieille|0.08|ES
+MT|Malte|La Valette|0.54|IT
+SM|Saint-Marin|Saint-Marin|0.03|IT
+VA|Vatican|Vatican|0.001|IT
+CY|Chypre|Nicosie|1.3|TR
+XK|Kosovo|Pristina|1.7|GR
+MR|Mauritanie|Nouakchott|4.9|AO
+BJ|Bénin|Porto-Novo|13.7|AO
+TG|Togo|Lomé|9|AO
+SL|Sierra Leone|Freetown|8.6|AO
+LR|Libéria|Monrovia|5.4|AO
+GM|Gambie|Banjul|2.8|AO
+GW|Guinée-Bissau|Bissau|2.2|AO
+CV|Cap-Vert|Praia|0.6|AO
+GQ|Guinée équatoriale|Malabo|1.7|CD
+ST|Sao Tomé-et-Principe|Sao Tomé|0.2|CD
+SS|Soudan du Sud|Djouba|11.1|AE
+DJ|Djibouti|Djibouti|1.1|AE
+BI|Burundi|Gitega|13.2|AE
+LS|Lesotho|Maseru|2.3|ZA
+SZ|Eswatini|Mbabane|1.2|ZA
+KM|Comores|Moroni|0.85|MG
+MU|Maurice|Port-Louis|1.3|MG
+SC|Seychelles|Victoria|0.1|MG
+BH|Bahreïn|Manama|1.5|ME
+SG|Singapour|Singapour|5.9|SE
+BN|Brunei|Bandar Seri Begawan|0.46|SE
+TL|Timor oriental|Dili|1.4|ID
+MV|Maldives|Malé|0.52|LK
+TW|Taïwan|Taipei|23.4|CN
+FJ|Fidji|Suva|0.93|NZ
+SB|Îles Salomon|Honiara|0.74|NZ
+VU|Vanuatu|Port-Vila|0.33|NZ
+WS|Samoa|Apia|0.22|NZ
+TO|Tonga|Nukuʻalofa|0.1|NZ
+KI|Kiribati|Tarawa-Sud|0.13|NZ
+FM|États fédérés de Micronésie|Palikir|0.11|NZ
+PW|Palaos|Ngerulmud|0.02|NZ
+MH|Îles Marshall|Majuro|0.04|NZ
+NR|Nauru|Yaren|0.01|NZ
+TV|Tuvalu|Funafuti|0.01|NZ
+
+
+===== ANIMAL_RAW =====
+
+Raton laveur|Mammifère|1|🦝|US,CA,MX,AK|F,R,P,Z
+Cerf de Virginie|Mammifère|1|🦌|US,CA,MX,AC|F,P
+Écureuil gris|Mammifère|1|🐿️|US,CA|F
+Coyote|Mammifère|1|🐺|US,CA,MX,AK|P,D,M
+Ours noir|Mammifère|1|🐻|US,CA,AK,MX|F,M
+Castor du Canada|Mammifère|1|🦫|CA,US,AK|R,Z
+Crotale|Reptile|1|🐍|US,MX|D,P
+Colibri à gorge rubis|Oiseau|1|🐦|US,CA,MX,AC|F,P
+Dindon sauvage|Oiseau|1|🦃|US,MX|F
+Pélican brun|Oiseau|1|🐦|US,MX,AC,CU,CO,PE,CL|C
+Bison d’Amérique|Mammifère|2|🦬|US,CA|P|Le plus grand mammifère terrestre d’Amérique du Nord, presque disparu au XIXe siècle.
+Ours grizzly|Mammifère|2|🐻|CA,US,AK|F,M,R|Un ours brun géant qui pêche les saumons dans les rivières.
+Loup gris|Mammifère|2|🐺|CA,US,AK|F,N|Un chasseur de meute dont le retour à Yellowstone a transformé la forêt.
+Caribou|Mammifère|2|🦌|CA,AK|N,F|Il parcourt des milliers de kilomètres lors des plus grandes migrations terrestres.
+Pygargue à tête blanche|Oiseau|2|🦅|US,CA,AK|R,C,F|L’emblème des États-Unis, un puissant pêcheur à la tête blanche.
+Alligator d’Amérique|Reptile|2|🐊|US|Z,R|Un grand reptile des marais de Floride et de Louisiane.
+Papillon monarque|Insecte|2|🦋|US,CA,MX|P,F|Il migre sur 4 000 km jusqu’aux forêts du Mexique.
+Lamantin des Caraïbes|Marin|2||CU,US,AC,MX|C,Z|Une « vache de mer » douce qui broute les herbiers.
+Ours polaire|Mammifère|3|🐻‍❄️|CA,AK|N|Le plus grand carnivore terrestre, qui vit sur la banquise arctique.
+Tortue luth|Reptile|3|🐢|CU,AC,US,MX,CO,VE|C|La plus grande tortue marine du monde, qui pond sur les plages tropicales.
+Quetzal resplendissant|Oiseau|3||AC,MX|F,M|Un oiseau vert et rouge aux longues plumes, sacré chez les Mayas et les Aztèques.|GT,CR,MX
+Axolotl|Amphibien|3||MX|Z,R|Une salamandre qui garde ses branchies toute sa vie et peut régénérer ses membres.|MX
+Ours Kermode|Mammifère|4|🐻‍❄️|CA|F,C,R|Un ours noir au pelage crème, surnommé « ours esprit », rare et sacré pour les peuples autochtones.|CA
+Jaguar|Mammifère|3|🐆|MX,AC,VE,CO,BR,PE,BO,PY,AR|F,Z|Le plus grand félin d’Amérique, excellent nageur.
+Puma|Mammifère|2|🐆|@NA,@SA|M,F,D|Un félin discret qui vit des Rocheuses à la Patagonie.
+Ara rouge|Oiseau|2|🦜|MX,AC,CO,VE,PE,BR,BO|F|Un grand perroquet rouge, jaune et bleu qui vit en couple toute sa vie.
+Capybara|Mammifère|1|🐹|CO,VE,BR,BO,PY,AR|Z,R
+Lama|Mammifère|1|🦙|PE,BO,CL,AR|M,P
+Condor des Andes|Oiseau|2|🦅|PE,BO,CL,AR,CO,VE|M|Un des plus grands oiseaux volants, avec 3 mètres d’envergure.
+Paresseux à trois doigts|Mammifère|1|🦥|AC,CO,VE,PE,BR|F
+Toucan toco|Oiseau|1|🦜|BR,BO,PY,AR,PE|F,Z
+Fourmilier géant|Mammifère|2||AC,CO,VE,BR,BO,PY,AR|P,F,Z|Un animal sans dents qui mange des milliers de fourmis par jour.
+Anaconda vert|Reptile|2|🐍|CO,VE,BR,BO,PE|Z,R|Un des serpents les plus lourds du monde.
+Dauphin rose|Marin|2|🐬|CO,VE,BR,PE,BO|R|Un dauphin d’eau douce qui vit dans l’Amazone.
+Piranha|Poisson|1|🐟|CO,VE,BR,BO,PE,PY|R,Z
+Grenouille dendrobate|Amphibien|2|🐸|AC,CO,VE,PE,BR|F|Une minuscule grenouille aux couleurs vives, souvent toxique.
+Morpho bleu|Insecte|2|🦋|AC,CO,VE,PE,BR|F|Un papillon dont les ailes brillent d’un bleu métallique.
+Iguane marin des Galápagos|Reptile|2|🦎|PE|C,D|Il plonge dans la mer pour brouter les algues.|EC
+Tortue géante des Galápagos|Reptile|3|🐢|PE|D,P|Elle peut vivre plus de 150 ans.|EC
+Manchot de Magellan|Oiseau|2|🐧|CL,AR|C|Un petit manchot qui niche sur les côtes de Patagonie.
+Guanaco|Mammifère|1|🦙|CL,AR,PE,BO|P,M,D
+Huemul|Mammifère|3|🦌|CL,AR|M,F|Un cerf andin rare, emblème du Chili.|CL,AR
+Tatou à neuf bandes|Mammifère|1||AR,PY,BR,BO|P
+Tapir|Mammifère|2||CO,VE,PE,BR,BO,PY,AC|F,Z|Un cousin des chevaux au nez en petite trompe.
+Loup à crinière|Mammifère|3|🐺|BR,BO,PY,AR|P,Z|Un grand canidé aux longues pattes des prairies d’Amérique du Sud.
+Pie bavarde|Oiseau|1|🐦|@EU,KZ,MN|P,F
+Renard roux|Mammifère|1|🦊|@EU,@NA,@AS|F,P,M
+Hérisson d’Europe|Mammifère|1|🦔|FR,UK,ES,IT,DE,EE,SC,GR|F,P
+Sanglier|Mammifère|1|🐗|FR,ES,IT,DE,EE,GR,TR,RU,UK,MA,KZ,ME,IN,CN,JP,KR|F
+Chevreuil|Mammifère|1|🦌|FR,UK,DE,ES,IT,EE,SC,RU,TR,GR|F,P
+Écureuil roux|Mammifère|1|🐿️|FR,UK,DE,ES,IT,EE,SC,RU,TR,KZ,MN,JP,CN|F
+Cigogne blanche|Oiseau|1|🦢|FR,ES,DE,EE,GR,TR,IT,MA,AO,AE,AA|P,Z
+Grand-duc d’Europe|Oiseau|1|🦉|FR,ES,IT,DE,EE,SC,RU,TR,GR,KZ,MN|M,F,G
+Salamandre tachetée|Amphibien|1|🐸|FR,ES,IT,DE,EE,GR,TR,UK|F,R
+Vipère aspic|Reptile|1|🐍|FR,ES,IT,DE,GR|M,F
+Truite fario|Poisson|1|🐟|FR,UK,ES,IT,DE,EE,SC,IS,RU|R
+Cerf élaphe|Mammifère|2|🦌|FR,UK,DE,ES,IT,EE,SC,RU,TR,KZ|F,M|Le roi de la forêt : son brame résonne en automne.
+Lynx boréal|Mammifère|2|🐈|SC,EE,RU,DE,FR,TR,KZ,MN|F,M|Un félin discret aux pinceaux sur les oreilles.
+Loup d’Europe|Mammifère|2|🐺|IT,ES,FR,DE,EE,GR,RU,TR,SC|F,M|Il est revenu dans les Alpes et en France après plus de 50 ans d’absence.
+Bouquetin des Alpes|Mammifère|2|🐐|FR,IT,DE|M|Un acrobate qui grimpe sur les parois les plus raides.
+Aigle royal|Oiseau|2|🦅|FR,ES,IT,DE,SC,RU,TR,GR,UK,KZ,MN,CN,JP,CA,US,AK,MA|M|Un grand rapace aux ailes de plus de 2 mètres.
+Macareux moine|Oiseau|2|🐧|IS,UK,SC,CA|C|Un oiseau marin au bec coloré, qui niche dans des terriers.
+Renne|Mammifère|2|🦌|SC,RU,IS,MN|N,F|Le cerf de Laponie, domestiqué depuis des siècles.
+Phoque gris|Marin|1|🦭|UK,IS,SC,CA,US,FR|C
+Orque|Marin|2|🐋|@ALL|C|Le plus grand dauphin du monde, un chasseur en groupe très intelligent.
+Baleine à bosse|Marin|2|🐋|@ALL|C|Elle chante des chansons qui se transmettent d’une baleine à l’autre.
+Lynx pardelle|Mammifère|3|🐈|ES|F,M|Le félin le plus menacé du monde, dans le sud de l’Espagne.|ES
+Ours brun d’Europe|Mammifère|2|🐻|ES,FR,IT,SC,RU,EE,GR,TR|F,M|Un grand omnivore qui hiberne dans les montagnes.
+Desman des Pyrénées|Mammifère|3||FR,ES|R,M|Un petit mammifère aquatique à la trompe mobile, que l’on ne trouve que dans les Pyrénées.|FR,ES
+Phoque moine de Méditerranée|Marin|3|🦭|GR,TR,IT,ES,MA|C,G|L’un des phoques les plus rares du monde.
+Foulque macroule|Oiseau|1|🐦|FR,UK,DE,ES,IT,EE,GR,TR,RU|Z,R
+Flamant rose|Oiseau|2|🦩|FR,ES,IT,GR,TR,MA,AO,AE,AA,ME,IN,CU,AC,VE,CO,PE,BO,CL,AR|Z,C|Un échassier rose dont la couleur vient de ce qu’il mange.
+Bison d’Europe|Mammifère|3|🦬|EE|F|Le plus g
+
+===== PLANT_RAW =====
+
+Pissenlit|Fleur|1|🌼|@EU,@NA,@AS,@SA,NZ,AU|P,F
+Trèfle blanc|Herbe|1|☘️|@EU,@NA,@AS,NZ,AU,CL,AR|P
+Pâquerette|Fleur|1|🌼|@EU,@NA,NZ,AU,AR|P
+Coquelicot|Fleur|1|🌺|@EU,TR,ME,MA,KZ|P
+Ortie|Plante utile|1|🌿|@EU,@NA,@AS,AR,CL,NZ,AU|P,F,Z
+Fougère aigle|Fougère et mousse|1|🌿|@EU,@NA,@AS,@SA,@AF,AU,NZ|F,M
+Mousse sphaigne|Fougère et mousse|1|🌿|@EU,CA,US,AK,RU,JP,NZ,CL|Z,N
+Chêne pédonculé|Arbre|1|🌳|FR,UK,DE,ES,IT,EE,GR,TR,RU,SC|F
+Hêtre|Arbre|1|🌳|FR,UK,DE,ES,IT,EE,SC,GR,TR|F,M
+Pin sylvestre|Arbre|1|🌲|@EU,KZ,MN,CN|F,M,P
+Épicéa|Arbre|1|🌲|FR,DE,EE,SC,RU,IT,KZ,CN|F,M
+Bouleau|Arbre|1|🌳|SC,RU,EE,UK,DE,FR,IS,MN,KZ,CA,US,AK,JP|F,N
+Érable à sucre|Arbre|1|🍁|CA,US|F|
+Cèdre rouge|Arbre|1|🌲|CA,US,AK|F
+Saguaro|Plante grasse|2|🌵|US,MX|D|Un cactus géant d’Arizona qui peut vivre 200 ans et dépasser 12 mètres.
+Opuntia (figuier de Barbarie)|Plante grasse|1|🌵|MX,US,AC,CU,ES,IT,MA,GR,AU|D,P
+Agave|Plante grasse|1|🌵|MX,US,AC|D,M
+Séquoia géant|Arbre|3|🌲|US|F,M|Un des plus grands êtres vivants de la planète, vieux de plus de 3 000 ans.
+Séquoia à feuilles d’if|Arbre|2|🌲|US|F,C|L’arbre le plus haut du monde : plus de 110 mètres.
+Sapin Douglas|Arbre|1|🌲|US,CA|F,M
+Sarracénie pourpre|Fleur|2|🌿|US,CA|Z|Une plante carnivore qui piège les insectes dans un tube.
+Dionée attrape-mouche|Fleur|3|🌿|US|Z|Une plante carnivore dont les pièges se referment en un dixième de seconde.|US
+Cacaoyer|Plante utile|2|🍫|AC,CO,VE,PE,BR,BO|F|L’arbre dont les graines servent à fabriquer le chocolat.
+Vanillier|Plante utile|2|🌿|MX,AC,CU,MG|F|Une orchidée dont la gousse donne la vanille.
+Orchidée|Fleur|1|🌸|@SA,AC,CU,@AS,MG,AU|F
+Bromélia|Fleur|1|🌺|AC,CU,CO,VE,PE,BR,BO,MX|F
+Palmier à cire|Arbre|3|🌴|CO|M,F|Le plus grand palmier du monde, emblème de la Colombie, qui atteint 60 mètres.|CO
+Araucaria du Chili|Arbre|3|🌲|CL,AR|M,F|Le « désespoir des singes » : un arbre qui ressemble à ceux des dinosaures.|CL,AR
+Victoria amazonica|Plante aquatique|3|🪷|BR,VE,CO,BO,PE|Z,R|Un nénuphar géant dont les feuilles portent un enfant.
+Hévéa|Plante utile|2|🌳|BR,PE,BO,VE,CO,SE,ID|F|L’arbre dont la sève donne le caoutchouc.
+Quinoa|Plante utile|1|🌾|PE,BO,CL,AR,CO|M,P
+Pomme de terre sauvage|Plante utile|1|🥔|PE,BO,CL,AR|M,P
+Yerba maté|Plante utile|1|🌿|AR,PY,BR|F
+Cactus des Andes|Plante grasse|1|🌵|PE,BO,CL,AR|D,M
+Quinquina|Arbre|2|🌳|PE,BO,CO,VE|F,M|L’écorce de cet arbre fournit la quinine, un médicament contre le paludisme.
+Palétuvier (mangrove)|Arbre|1|🌳|AC,CU,CO,VE,BR,PE,ID,SE,IN,AE,AO,AU|C,Z
+Edelweiss|Fleur|2|🌼|FR,IT,DE,ES,EE|M|La « fleur des neiges » des Alpes, protégée dans de nombreux pays.
+Gentiane|Fleur|1|🌸|FR,IT,DE,ES,GR,TR|M
+Lavande|Fleur|1|💜|FR,ES,IT,GR,TR,MA|P,M
+Olivier|Arbre|1|🫒|ES,IT,GR,TR,MA,FR,EG,ME|P,M
+Chêne-liège|Arbre|2|🌳|ES,IT,FR,MA|F|Son écorce, récoltée tous les 9 ans, donne les bouchons.
+Cyprès|Arbre|1|🌲|IT,GR,TR,ES,FR,MA,ME|P,M
+Vigne|Plante utile|1|🍇|FR,ES,IT,DE,GR,TR,MA,ME|P
+Tournesol|Fleur|1|🌻|FR,ES,IT,EE,RU,TR,US,AR|P
+Gui|Arbuste|1|🌿|FR,UK,DE,ES,IT,EE,GR|F
+Sabot-de-Vénus|Fleur|3|🌸|FR,DE,IT,UK,EE,SC,RU|F,M|La plus grande orchidée sauvage d’Europe, protégée.
+Rose de Damas|Fleur|2|🌹|TR,ME,MA,IT,FR,EG|P|Une rose parfumée cultivée pour l’eau de rose et l’huile essentielle.
+Bruyère|Arbuste|1|🌿|UK,FR,ES,SC,IS,DE,EE,RU|P,M
+Pin parasol|Arbre|1|🌲|IT,ES,FR,GR,TR,MA|P,C
+Genévrier|Arbuste|1|🌿|@EU,KZ,CN,US,CA|M,P
+Lichen d’Islande|Fougère et mousse|1|🌿|IS,SC,RU,CA,UK|N,M
+Cèdre du Liban|Arbre|2|🌲|ME,TR,MA|M|L’emblème du Liban, utilisé depuis l’Antiquité pour construire des navires.|LB,TR
+Papyrus|Plante aquatique|2|🌿|EG,AE,AA,CD|Z,R|La plante des Égyptiens, dont les tiges servaient à fabriquer du papier.
+Palmier dattier|Arbre|1|🌴|EG,MA,ME,AO,AE,IN|D,Z
+Baobab|Arbre|2|🌳|AA,ZA,MG,AO,AE|P|Un arbre géant au tronc énorme qui stocke de l’eau, vieux de plus de 1 000 ans.
+Acacia parasol|Arbre|1|🌳|AE,AA,ZA,AO,EG|P
+Caféier|Plante utile|1|☕|AE,AO,CD,BR,CO,VE,IN,SE,ID|F,M
+Aloe vera|Plante grasse|1|🌿|EG,MA,AE,AA,ME,AO|D,P
+Strelitzia|Fleur|1|🌺|ZA,AA|P,C
+Protéa royal|Fleur|2|🌸|ZA|M,P|La fleur nationale d’Afrique du Sud, aux pétales raides comme un artichaut.|ZA
+Euphorbe cactiforme|Plante grasse|1|🌵|AE,AA,ZA,AO,MA|D,P
+Ravenala (arbre du voyageur)|Arbre|2|🌴|MG|F|Un palmier en éventail dont le pied conserve de l’eau de pluie.|MG
+Baobab de Grandidier|Arbre|3|🌳|MG|P|Un baobab élancé, orné d’une allée célèbre à Madagascar.|MG
+Welwitschia|Plante grasse|4|🌿|AA|D|Une plante du désert de Namibie vivant plus de 1 000 ans, avec seulement deux feuilles qui poussent sans cesse.|NA
+Bambou|Herbe|1|🎋|CN,JP,KR,IN,SE,ID,MM,LK|F
+Thé (théier)|Plante utile|1|🍵|CN,IN,LK,JP,KR,SE,MM,AE|M,F
+Riz|Herbe|1|🌾|CN,IN,SE,ID,JP,KR,MM,LK|Z,P
+Lotus sacré|Plante aquatique|2|🪷|IN,CN,JP,SE,KR,AU|Z|Une fleur sacrée de l’Inde et de la Chine : ses feuilles repoussent l’eau.
+Cerisier du Japon|Arbre|2|🌸|JP,KR,CN|F,M|Le sakura : sa floraison éphémère est fêtée chaque printemps.|JP
+Ginkgo|Arbre|3|🍃|CN,JP,KR|F|Un « fossile vivant » : son espèce existe depuis plus de 200 millions d’années.|CN
+Pivoine arbustive|Fleur|2|🌸|CN,JP,KR|M|La fleur impériale chinoise.|CN
+Rhododendron|Arbuste|1|🌺|IN,CN,MM,JP,KR,MN,TR,ME|M,F
+Ginseng|Plante utile|2|🌿|CN,KR,JP,RU|F,M|Une racine utilisée depuis des siècles en médecine traditionnelle.
+Épicéa de Sibérie|Arbre|1|🌲|RU,MN,KZ,CN|F,N
+Mélèze de Sibérie|Arbre|1|🌲|RU,MN,KZ,CN|F,N
+Edelweiss de l’Himalaya|Fleur|2|🌼|IN,CN,AF,MN|M|Une fleur cotonneuse qui survit au-dessus de 3 000 mètres.
+Pavot bleu de l’Himalaya|Fleur|3|🌸|IN,CN,MM|M|Une fleur bleu ciel rare qui pousse en haute montagne.|BT,NP,CN
+Safran|Plante utile|2|🌸|ME,ES,IN,GR,MA|P,M|L’épice la plus chère du monde, tirée des stigmates d’un crocus.
+Dragonnier de Socotra|Arbre|4|🌳|ME|M,D|Un arbre en forme de parapluie dont la sève rouge servait de « sang du dragon » : on ne le trouve que sur une île du Yémen.|YE
+Poivrier|Plante utile|1|🌿|IN,LK,SE,ID|F
+Cannelier|Arbre|1|🌿|LK,IN,SE,ID,MG|F
+Palmier à huile|Plante utile|1|🌴|ID,SE,AO,CD|F,P
+Teck|Arbre|2|🌳|IN,MM,SE,ID|F|Un bois dur et précieux, résistant à l’eau.
+Rafflesia|Fleur|4|🌺|ID,SE|F|La plus grande fleur du monde,
+
+===== MARINE_RAW =====
+
+Morue|1|🐟|AN|C|Le poisson qui a nourri l’Europe pendant des siècles.
+Hareng|1|🐟|AN|C|Il voyage en bancs de millions de poissons argentés.
+Sardine|1|🐟|AM|C|Un petit poisson argenté qui se déplace en gigantesques bancs.
+Anchois|1|🐟|AMP|C|Un minuscule poisson qui se mange frais ou salé.
+Maquereau|1|🐟|AMN|C|Un poisson rayé, rapide, qui chasse en bancs près de la surface.
+Thon rouge|2|🐟|AM|C|Un géant des mers capable de traverser tout l’océan.
+Dorade royale|1|🐟|AM|C|Un poisson des côtes avec une tache dorée entre les yeux.
+Mérou brun|2|🐟|AMI|C|Un gros poisson curieux qui vit près des rochers.
+Hippocampe|2|🐠|AMIP|Z,C|Le papa hippocampe porte les œufs dans sa poche jusqu’à la naissance.
+Étoile de mer|1|⭐|AMNIP|C|Elle peut régénérer un bras perdu.
+Crabe vert|1|🦀|AMP|C|Un crabe des rochers qui marche de côté.
+Homard européen|2|🦞|AM|C|Il est bleu foncé vivant et devient rouge à la cuisson.
+Poulpe commun|1|🐙|AMI|C|Un mollusque très malin qui change de couleur en un instant.
+Seiche|1|🦑|AMI|C|Elle se camoufle et lâche un nuage d’encre.
+Méduse commune|1|🪼|AMIP|C|Elle flotte au gré des courants et pique avec ses tentacules.
+Poisson-lune|2|🐟|AMIP|C|Le plus lourd des poissons osseux, qui ressemble à une grande assiette.
+Raie pastenague|1|🐟|AMP|C|Elle se cache dans le sable et porte un dard à la queue.
+Requin pèlerin|2|🦈|ANP|C|Le deuxième plus grand poisson du monde, qui se nourrit de plancton.
+Requin-marteau|3|🦈|AIP|C|Sa tête en forme de marteau l’aide à repérer ses proies.
+Requin bleu|2|🦈|AMIP|C|Un requin élancé qui voyage d’un océan à l’autre.
+Requin tigre|3|🦈|AIP|C|Un grand requin rayé qui mange presque tout.
+Requin du Groenland|3|🦈|N|C|Un requin des eaux glacées qui peut vivre plus de 250 ans.
+Tortue verte|2|🐢|AIP|C|Une grande tortue marine qui broute les herbiers.
+Tortue caouanne|2|🐢|AMI|C|Elle revient pondre sur la plage où elle est née.
+Tortue imbriquée|3|🐢|AIP|C|Une tortue au bec pointu et à la carapace aux belles écailles.
+Grand dauphin|1|🐬|AMIP|C|Un dauphin joueur et très intelligent.
+Dauphin bleu et blanc|1|🐬|M|C|Le dauphin de la Méditerranée, très acrobate.
+Marsouin commun|2|🐬|AN|C|Un petit cétacé timide, cousin du dauphin.
+Rorqual commun|2|🐋|AM|C|Le deuxième plus grand animal du monde, très rapide pour sa taille.
+Baleine bleue|3|🐋|AIPN|C|Le plus grand animal ayant jamais vécu sur Terre.
+Cachalot|3|🐋|AMIP|C|Il plonge à plus de 1 000 mètres pour chasser des calmars.
+Béluga|3|🐋|N|C|La « baleine blanche » de l’Arctique, qui siffle et gazouille.
+Baleine boréale|4|🐋|N|C|Une baleine de l’Arctique qui peut vivre plus de 200 ans.
+Phoque annelé|2|🦭|N|C|Le plus petit phoque de l’Arctique, qui creuse des trous dans la glace pour respirer.
+Otarie de Californie|1|🦭|P|C|Une otarie bruyante qui se prélasse sur les pontons.
+Lion de mer d’Amérique du Sud|2|🦭|AP|C|Le mâle porte une crinière épaisse autour du cou.|AR,CL,PE,UY
+Loutre de mer|3|🦦|P|C|Elle flotte sur le dos et casse les coquillages avec un caillou.|US,CA,RU,JP
+Éléphant de mer|3|🦭|AP|C|Le mâle a un gros nez en forme de trompe et pèse plusieurs tonnes.|AR,CL,AU,NZ,ZA,US
+Saumon du Pacifique|1|🐟|PN|C|Il remonte les rivières pour pondre là où il est né.
+Poisson-chirurgien|1|🐠|IP|C|Il porte de petits « scalpels » à la base de la queue.
+Poisson-perroquet|1|🐠|AIP|C|Il croque le corail avec son bec et fabrique du sable fin.
+Poisson-ange|1|🐠|AIP|C|Un poisson de récif aux couleurs vives.
+Poisson-lion|2|🐠|IP|C|Beau mais dangereux : ses épines sont venimeuses.
+Poisson-pierre|3|🐟|IP|C|Le poisson le plus venimeux du monde, parfait camouflage de caillou.
+Poisson-globe|1|🐡|AIP|C|Il se gonfle comme un ballon quand il est menacé.
+Murène|2|🐟|AMIP|C|Un poisson allongé qui se cache dans les trous de rocher.
+Napoléon|3|🐟|IP|C|Un grand poisson de récif avec une bosse sur le front.
+Raie aigle|2|🐟|AIP|C|Elle « vole » sous l’eau avec ses grandes ailes tachetées.
+Dugong|3|🦭|IP|C|Une « sirène » qui broute les herbiers marins.
+Pieuvre à anneaux bleus|3|🐙|IP|C|Toute petite, mais son venin est mortel.
+Nautile|3|🐚|IP|C|Un « fossile vivant » à la coquille spiralée, inchangé depuis des millions d’années.
+Crevette-mante|2|🦐|IP|C|Elle frappe plus vite qu’une balle de revolver.
+Crevette rose|1|🦐|AMI|C|Elle vit près du fond et devient rose à la cuisson.
+Poisson volant|1|🐟|AIP|C|Il plane au-dessus des vagues pour échapper aux prédateurs.
+Espadon|2|🐟|AMIP|C|Son « épée » lui sert à assommer ses proies.
+Marlin|3|🐟|AIP|C|Un grand poisson à voile, l’un des plus rapides de l’océan.
+Barracuda|2|🐟|AIP|C|Un chasseur allongé aux dents pointues.
+Bernard-l’ermite|1|🐚|AIP|C|Il change de coquille en grandissant.
+Pieuvre géante du Pacifique|3|🐙|PN|C|La plus grande pieuvre du monde.
+Grande nacre|2|🐚|M|C|Le plus grand coquillage de Méditerranée, aujourd’hui protégé.
+Poulpe de roche|1|🐙|M|C|Un petit poulpe qui se cache dans les trous des rochers.
+
+
+===== OCEANS_RAW =====
+CA:APN US:APN MX:AP GT:AP HN:AP NI:AP CR:AP PA:AP SV:P BZ:A CU:A HT:A DO:A JM:A CO:AP VE:A GY:A SR:A PE:P EC:P BR:A UY:A AR:A CL:P IS:AN GB:AN IE:A FR:AM ES:AM PT:A IT:M DE:A PL:A UA:M RO:M BG:M LT:A LV:A EE:A BE:A NL:A GR:M HR:M AL:M SI:M ME:M BA:M NO:AN SE:A FI:A DK:A TR:M GE:M RU:PN MA:AM DZ:M TN:M LY:M EG:MI SN:A CI:A GH:A NG:A GN:A GM:A GW:A SL:A LR:A MR:A BJ:A TG:A CM:A GA:A CG:A CD:A AO:A GQ:A ST:A CV:A ER:I DJ:I SO:I KE:I TZ:I MZ:I ZA:AI MG:I KM:I MU:I SC:I NA:A SD:I SA:I AE:I OM:I YE:I IR:I KW:I QA:I BH:I IQ:I IL:M JO:I LB:M SY:M CY:M MT:M MC:M PK:I IN:I BD:I LK:I MV:I MM:I TH:IP VN:P KH:P MY:IP SG:IP BN:P ID:IP PH:P TL:IP PG:P CN:P KR:P KP:P JP:P TW:P AU:IP NZ:P FJ:P SB:P VU:P WS:P TO:P KI:P FM:P PW:P MH:P NR:P TV:P BS:A BB:A TT:A LC:A VC:A GD:A AG:A DM:A KN:A
+
+===== MONU_RAW =====
+
+Chutes du Niagara|N|1|🌊|CA,US|R|ap,bo|Trois chutes spectaculaires à la frontière du Canada et des États-Unis.
+Chutes Victoria|N|2|🌊|ZM,ZW|R|ap,ba|La « fumée qui tonne » : un rideau d’eau de plus d’un kilomètre de large.
+Chutes d’Iguazú|N|2|🌊|AR,BR|R,F|ap,ba|Près de 275 chutes au cœur de la forêt tropicale.
+Salto Ángel|N|3|🌊|VE|F,R|ba,dr|La plus haute chute du monde : près de 1 000 mètres.
+Geysir|N|2|♨️|IS|V|ap,bo|Le geyser islandais qui a donné son nom à tous les autres.
+Gullfoss|N|1|🌊|IS|R|ap,bo|La « chute d’or » d’Islande.
+Grand Canyon|N|1|🏜️|US|D,M|ap,dr|Une gorge de 450 km creusée par le fleuve Colorado.
+Monument Valley|N|2|🏜️|US|D|ap,bo|Des buttes de grès rouge dressées dans le désert.
+Old Faithful|N|1|♨️|US|V|ap,bo|Le geyser de Yellowstone qui jaillit à intervalles réguliers.
+Mont Fuji|N|1|🗻|JP|V,M|ap,ba|Un volcan parfait, symbole du Japon.
+Mont Everest|N|3|🏔️|CN,NP|M|ba,ca|Le plus haut sommet du monde, près de 8 850 mètres.
+Mont Blanc|N|1|🏔️|FR,IT|M|ba,ca|Le toit des Alpes, à 4 800 mètres.
+Cervin|N|2|🏔️|CH,IT|M|ba,ca|Une pyramide de roche à la silhouette inoubliable.
+Kilimandjaro|N|2|🏔️|TZ|M,V|ba|Le plus haut sommet d’Afrique, un volcan couvert de neige.
+Uluru|N|2|🪨|AU|D|ap,bo|Un énorme rocher rouge sacré au milieu de l’Australie.
+Grande Barrière de corail|N|3|🪸|AU|C|ap,dr|Le plus grand ensemble de coraux du monde, visible depuis l’espace.
+Baie d’Hạ Long|N|2|🛶|VN|C|ap,dr|Des milliers de pitons calcaires dressés dans la mer.
+Pamukkale|N|2|♨️|TR|V,R|ap,bo|Des terrasses blanches de calcaire remplies d’eau chaude.
+Chaussée des Géants|N|2|🪨|GB|C|ap,bo|Des milliers de colonnes de basalte hexagonales au bord de la mer.
+Falaises de Moher|N|2|🌊|IE|C|ap,ba|Des falaises de 200 mètres au-dessus de l’Atlantique.
+Falaises d’Étretat|N|1|🪨|FR|C|ap,bo|Des falaises de craie et une arche creusée par la mer.
+Gouffre de Padirac|N|2|🕳️|FR|G|ca,ap|Un gouffre où l’on glisse en barque sur une rivière souterraine.
+Grottes de Waitomo|N|3|🕳️|NZ|G|ca,ap|Un plafond illuminé par des vers luisants.
+Grotte de Sơn Đoòng|N|4|🕳️|VN|G|ca|La plus grande grotte du monde, avec sa propre jungle.
+Grotte de Postojna|N|2|🕳️|SI|G|ca,ap|Un réseau de galeries que l’on visite en petit train.
+Antelope Canyon|N|2|🏜️|US|D,G|ap,bo|Un canyon étroit aux murs de grès sculptés par l’eau.
+Lac Baïkal|N|2|🏞️|RU|R,N|ap,ba|Le lac le plus profond et le plus ancien du monde.
+Dunes de Sossusvlei|N|3|🏜️|NA|D|ap,ba|Les plus hautes dunes du monde, orange et rouges.
+Salar d’Uyuni|N|3|🧂|BO|D|ap,bo|Le plus grand désert de sel du monde, un miroir géant après la pluie.
+Vésuve|N|2|🌋|IT|V|ap,ba|Le volcan qui a enseveli Pompéi.
+Grotte Chauvet|H|4|🎨|FR|G|ca,ap|Des peintures de plus de 30 000 ans, parmi les plus anciennes du monde.
+Grotte de Lascaux|H|3|🎨|FR|G|ca,ap|La « chapelle Sixtine de la préhistoire » aux taureaux et chevaux peints.
+Grotte d’Altamira|H|3|🎨|ES|G|ca,ap|Des bisons peints au plafond il y a 15 000 ans.
+Alignements de Carnac|H|2|🗿|FR|P,C|bo,ap|Des milliers de menhirs alignés en Bretagne.
+Stonehenge|H|2|🗿|GB|P|bo,ap|Un cercle de grandes pierres dressées il y a plus de 4 500 ans.
+Göbekli Tepe|H|4|🗿|TR|M,P|bo,ap|Le plus ancien temple connu du monde, vieux de 11 000 ans.
+Skara Brae|H|3|🏘️|GB|C|bo|Un village de pierre de 5 000 ans, avec des meubles en pierre.
+Newgrange|H|3|🪨|IE|P|bo,ap|Une tombe plus vieille que les pyramides, éclairée par le soleil au solstice d’hiver.
+Dolmen de Menga|H|2|🗿|ES|P|bo|L’un des plus grands dolmens d’Europe.
+Ġgantija|H|3|🏛️|MT|P,C|bo|Des temples de pierre plus anciens que les pyramides.|Ġgantija
+Moaï de l’île de Pâques|H|3|🗿|CL|C|ap,bo|Des centaines de statues géantes à longue tête.|Moaï
+Tassili n’Ajjer|H|3|🎨|DZ|D,M|ba,ap|Des milliers de peintures rupestres au cœur du Sahara.
+Cueva de las Manos|H|3|🖐️|AR|M,G|ba,ap|Des centaines de mains peintes il y a 9 000 ans.
+Gravures rupestres d’Alta|H|3|🎨|NO|N,C|ap,ba|Des gravures de rennes et de bateaux dans l’Arctique.
+Abri de Cro-Magnon|H|2|🦴|FR|G|ca,bo|Le site où l’on a trouvé des hommes préhistoriques vieux de 28 000 ans.
+Gorge d’Olduvai|H|3|🦴|TZ|D,R|ba,bo|Le « berceau de l’humanité », où l’on a retrouvé de très anciens outils.
+Çatalhöyük|H|2|🏘️|TR|P|bo|L’une des plus anciennes villes du monde (9 000 ans).
+Hypogée de Ħal Saflieni|H|3|🕳️|MT|G|ca|Un temple souterrain creusé à la main il y a 5 000 ans.|Hypogée de Ħal Saflieni
+Cercle de Brodgar|H|2|🗿|GB|P,C|bo|Un cercle de pierres dressées sur une île d’Écosse.
+Abris de Bhimbetka|H|3|🎨|IN|G,F|ca,ap|Des abris sous roche peints depuis 10 000 ans.
+Nuraghe de Barumini|H|2|🏰|IT|P,M|bo|Une tour de pierre sarde vieille de 3 500 ans.|Su Nuraxi
+Pyramide de Khéops|A|4|🔺|EG|D|ap,bo|La seule des sept merveilles du monde antique encore debout.|Pyramide de Khéops
+Sphinx de Gizeh|A|3|🦁|EG|D|ap,bo|Un lion à tête humaine sculpté dans le roc.|Grand Sphinx de Gizeh
+Temple d’Abou Simbel|A|3|🏛️|EG|D|ap,bo|Un temple géant déplacé pierre par pierre pour échapper aux eaux du barrage.|Abou Simbel
+Vallée des Rois|A|3|⚰️|EG|D,M|ba,ap|Les tombes des pharaons, dont celle de Toutânkhamon.
+Temples de Karnak|A|2|🏛️|EG|D|ap,bo|Une forêt de colonnes géantes.|Temple de Karnak
+Pyramide de Djéser|A|3|🔺|EG|D|bo|La toute première pyramide, à degrés.
+Parthénon|A|2|🏛️|GR|M|ap,bo|Le temple d’Athéna, sur l’Acropole d’Athènes.
+Delphes|A|2|🏛️|GR|M|ba,ap|Le sanctuaire où l’on venait consulter l’oracle.|Delphes
+Olympie|A|2|🏟️|GR|P|bo,ap|Le berceau des Jeux olympiques antiques.|Olympie (Grèce)
+Colisée|A|3|🏟️|IT|P|ap,bo|Un amphithéâtre de 50 000 places où se tenaient les combats de gladiateurs.
+Panthéon de Rome|A|2|🏛️|IT|P|ap,bo|Un temple romain à coupole, resté intact depuis 1 900 ans.
+Pompéi|A|3|🌋|IT|V,P|ba,ap|Une ville romaine figée sous les cendres du Vésuve.|Pompéi
+Forum romain|A|1|🏛️|IT|P|ap,bo|Le centre de la vie publique de la Rome antique.
+Pont du Gard|A|2|🌉|FR|R|ap,bo|Un aqueduc romain à trois étages, haut de 49 mètres.
+Arènes de Nîmes|A|1|🏟️|FR|P|ap,bo|Un amphithéâtre romain encore utilisé aujourd’hui.
+Théâtre antique d’Orange|A|2|🎭|FR|P|ap,bo|Un mur de scène ro
+
+===== LIB_RAW =====
+
+Napoléon Bonaparte|P|1|👑|FR|B,K|cl,ar|Empereur des Français, un chef de guerre qui a changé l’Europe au début du XIXᵉ siècle.|Napoléon Ier
+Jeanne d’Arc|P|1|⚔️|FR|A,B|cl,ar|Jeune paysanne devenue chef de guerre, elle a aidé à libérer Orléans en 1429.|Jeanne d'Arc
+Louis XIV|P|1|☀️|FR|B,K|cl,ar|Le Roi-Soleil, qui a régné 72 ans et fait construire le château de Versailles.|Louis XIV
+Charlemagne|P|1|👑|FR,DE|A,B|cl,ar|Roi des Francs devenu empereur en l’an 800, il a favorisé les écoles et les livres.|Charlemagne
+Victor Hugo|P|1|✒️|FR|B,Q|cl,ar|Écrivain et poète, auteur des « Misérables » et de « Notre-Dame de Paris ».|Victor Hugo
+Marie Curie|P|2|🔬|FR,PL|Q,B|ar,lm|Physicienne d’origine polonaise, première personne à recevoir deux prix Nobel.|Marie Curie
+Louis Pasteur|P|1|🧪|FR|Q,B|cl,ar|Chimiste qui a inventé le vaccin contre la rage et expliqué les microbes.|Louis Pasteur
+Vercingétorix|P|1|🛡️|FR|A,K|cl,ar|Chef gaulois qui a tenté d’arrêter Jules César à Alésia.|Vercingétorix
+Clovis Ier|P|2|⚜️|FR,BE|A,K|ar,lm|Roi des Francs, baptisé vers l’an 500, fondateur du royaume de France.|Clovis Ier
+Guillaume le Conquérant|P|1|🏰|GB,FR|A,K|cl,ar|Duc de Normandie devenu roi d’Angleterre en 1066.|Guillaume le Conquérant
+Elizabeth Ire|P|1|👸|GB|B,K|cl,ar|Reine d’Angleterre à l’époque de Shakespeare et de grands navigateurs.|Élisabeth Ire
+Winston Churchill|P|1|🎩|GB|K,B|cl,ar|Premier ministre qui a guidé le Royaume-Uni pendant la Seconde Guerre mondiale.|Winston Churchill
+William Shakespeare|P|1|🎭|GB|B,Q|cl,ar|Le plus célèbre auteur de théâtre anglais : Roméo et Juliette, Hamlet…|William Shakespeare
+Isaac Newton|P|2|🍎|GB|Q,B|ar,lm|Savant anglais qui a expliqué la gravité et la lumière.|Isaac Newton
+Charles Darwin|P|1|🐢|GB|Q,B|cl,ar|Naturaliste qui a proposé la théorie de l’évolution des espèces.|Charles Darwin
+Alfred le Grand|P|3|🛡️|GB|A,K|lm,ar|Roi du Wessex qui a résisté aux Vikings et encouragé la lecture.|Alfred le Grand
+Léonard de Vinci|P|2|🎨|IT|B,Q|ar,lm|Peintre, inventeur et savant de la Renaissance : la Joconde, c’est lui.|Léonard de Vinci
+Jules César|P|1|🏛️|IT|B,K|cl,ar|Général et homme d’État romain qui a conquis la Gaule.|Jules César
+Auguste|P|1|🏛️|IT|B,K|cl,ar|Premier empereur romain, il a inauguré deux siècles de paix.|Auguste
+Galilée|P|2|🔭|IT|Q,B|ar,lm|Il a observé les lunes de Jupiter avec une lunette astronomique.|Galilée (savant)
+Christophe Colomb|P|1|⛵|IT,ES|K,B|cl,ar|Navigateur génois qui atteint l’Amérique en 1492 en cherchant les Indes.|Christophe Colomb
+Michel-Ange|P|1|🗿|IT|B,A|cl,ar|Sculpteur du « David » et peintre du plafond de la chapelle Sixtine.|Michel-Ange
+Garibaldi|P|3|🇮🇹|IT|K,B|lm,ar|Héros de l’unification de l’Italie, avec ses « Chemises rouges ».|Giuseppe Garibaldi
+Isabelle la Catholique|P|2|👑|ES|A,K|ar,lm|Reine de Castille qui a financé le voyage de Christophe Colomb.|Isabelle Ire de Castille
+Miguel de Cervantes|P|1|📖|ES|B,Q|cl,ar|Auteur de « Don Quichotte », le premier grand roman moderne.|Miguel de Cervantes
+Pablo Picasso|P|1|🎨|ES|B,K|cl,ar|Peintre qui a inventé le cubisme, avec ses visages vus de plusieurs côtés.|Pablo Picasso
+Vasco de Gama|P|2|⛵|PT|K,B|ar,lm|Premier Européen à gagner l’Inde par la mer, en 1498.|Vasco de Gama
+Magellan|P|1|🌐|PT,ES|K,B|cl,ar|Son expédition a réalisé le premier tour du monde (1519–1522).|Fernand de Magellan
+Alexandre le Grand|P|1|🛡️|GR|B,K|cl,ar|Roi de Macédoine qui a construit un empire jusqu’en Inde avant 33 ans.|Alexandre le Grand
+Périclès|P|2|🏛️|GR|B,Q|ar,lm|Grand dirigeant d’Athènes, qui a fait bâtir le Parthénon.|Périclès
+Socrate|P|1|💬|GR|Q,B|cl,ar|Philosophe athénien qui enseignait en posant des questions.|Socrate
+Archimède|P|2|⚙️|IT,GR|Q,B|ar,lm|Savant de Syracuse, connu pour sa poussée et ses machines de guerre.|Archimède
+Léonidas Ier|P|2|⚔️|GR|K,A|ar,lm|Roi de Sparte qui a tenu le passage des Thermopyles avec 300 soldats.|Léonidas Ier
+Cléopâtre VII|P|1|👑|EG|B,A|cl,ar|Dernière reine d’Égypte ancienne, alliée de Jules César puis de Marc Antoine.|Cléopâtre VII
+Ramsès II|P|1|🏺|EG|A,K|cl,ar|Pharaon qui a régné plus de 60 ans et fait bâtir Abou Simbel.|Ramsès II
+Toutânkhamon|P|2|🏺|EG|A,K|ar,lm|Pharaon-enfant, célèbre pour sa tombe découverte intacte en 1922.|Toutânkhamon
+Hatchepsout|P|3|🏺|EG|A,K|lm,ar|Une femme devenue pharaon, qui a envoyé des navires vers le pays de Pount.|Hatchepsout
+Saladin|P|1|⚔️|SY,EG,IQ|A,K|cl,ar|Sultan qui a repris Jérusalem aux croisés en 1187.|Saladin
+Soliman le Magnifique|P|2|👑|TR|K,B|ar,lm|Sultan de l’Empire ottoman, au sommet de sa puissance au XVIᵉ siècle.|Soliman Ier (sultan ottoman)
+Mustafa Kemal Atatürk|P|1|🇹🇷|TR|K,B|cl,ar|Fondateur de la Turquie moderne en 1923.|Mustafa Kemal Atatürk
+Avicenne|P|3|📜|IR|Q,B|lm,ar|Médecin et philosophe persan dont le « Canon » est resté un manuel pendant 600 ans.|Avicenne
+Cyrus le Grand|P|2|👑|IR|A,K|ar,lm|Fondateur de l’empire perse achéménide, au VIᵉ siècle av. J.-C.|Cyrus II
+Hammurabi|P|3|⚖️|IQ|A,K|lm,ar|Roi de Babylone connu pour ses lois gravées dans la pierre.|Hammurabi
+Gandhi|P|1|🕊️|IN|K,B|cl,ar|Il a mené l’Inde vers l’indépendance par la non-violence.|Gandhi
+Ashoka|P|3|☸️|IN|A,K|lm,ar|Empereur indien qui a renoncé à la guerre après une terrible bataille.|Ashoka
+Akbar|P|2|👑|IN|K,B|ar,lm|Empereur moghol, grand protecteur des arts et de la tolérance.|Akbar
+Rabindranath Tagore|P|2|✒️|IN|B,Q|ar,lm|Poète indien, premier prix Nobel de littérature d’Asie en 1913.|Rabindranath Tagore
+Confucius|P|1|📜|CN|B,Q|cl,ar|Penseur chinois dont les idées ont guidé la Chine pendant des siècles.|Confucius
+Qin Shi Huang|P|1|🐉|CN|K,B|cl,ar|Premier empereur de Chine, enterré avec une armée de terre cuite.|Qin Shi Huang
+Zheng He|P|3|🚢|CN|K,B|lm,ar|Amiral chinois qui a conduit d’immenses flottes jusqu’en Afrique.|Zheng He
+Sun Tzu|P|2|📜|CN|B,Q|ar,lm|Auteur supposé de « L’Art de la guerre », un très vieux traité de stratégie.|Sun Tzu
+Gengis Khan|P|1|🐎|MN|K,A|cl,ar|Fondateur de l’Empire mongol, le plus grand empire d’un seul tenant.|Gengis Khan
+Oda Nobunaga|P|3|⚔️|JP|K,A|lm,ar|Seigneur de guerre qui
+
+===== INS_RAW =====
+
+Cuillères québécoises|P|1|🥄|CA|J,T|Deux cuillères que l’on frappe sur la cuisse pour marquer le rythme des gigues.|Cuillères (instrument)
+Tambour inuit|P|3|🥁|CA|T,G|Un grand tambour sur cadre, frappé sur le bord avec un bâton, utilisé par les Inuits.|Qilaut
+Banjo|C|1|🪕|US|T,J|Un instrument à cordes avec une caisse ronde recouverte de peau, né chez les Africains-Américains.|Banjo
+Dulcimer des Appalaches|C|2|🎼|US|T,S|Une cithare posée sur les genoux, jouée dans les montagnes des Appalaches.|Dulcimer des Appalaches
+Ukulélé|C|1|🎸|US|J,S|Une petite guitare à quatre cordes devenue le symbole d’Hawaï.|Ukulélé
+Guitarrón mexicain|C|2|🎸|MX|J,S|Une très grosse guitare à gros ventre qui joue les basses des mariachis.|Guitarrón
+Teponaztli|P|3|🥁|MX|T,G|Un tambour de bois creusé en forme de H, joué par les Aztèques.|Teponaztli
+Sifflet de la mort aztèque|V|4|💀|MX|G,A|Un petit sifflet en argile, retrouvé dans une tombe aztèque, qui pousse un cri effrayant.|Sifflet de la mort aztèque
+Marimba du Guatemala|P|2|🎼|GT|T,J|Un grand xylophone en bois, instrument national du Guatemala.|Marimba
+Tambour garifuna|P|2|🥁|HN,BZ|J,T|Un tambour des Garifunas, le peuple de la côte caraïbe d’Amérique centrale.|Garifunas
+Marimba de arco|P|2|🎼|NI|T,J|Un instrument à lamelles de bois et à grosse caisse de résonance, joué dans les villages du Nicaragua.|Marimba
+Quijongo|C|3|🏹|CR|T,G|Un arc musical dont la corde résonne dans une calebasse, joué par les Chorotegas.|Quijongo
+Mejoranera|C|2|🎸|PA|T,J|La petite guitare du folklore du Panama.|Mejorana (instrument)
+Chirimía|V|2|🎶|SV,GT|J,A|Un instrument à vent proche du hautbois, joué dans les fêtes religieuses d’Amérique centrale.|Chirimía
+Tres cubain|C|2|🎸|CU|J,T|Une guitare à trois paires de cordes, au cœur de la musique cubaine.|Tres cubain
+Claves|P|1|🥢|CU|J,U|Deux bâtons de bois que l’on frappe l’un contre l’autre pour donner le rythme.|Claves
+Vaksin|V|3|📯|HT|T,J|Une trompe de bambou jouée dans les rues d’Haïti pendant le carnaval.|Vaksin
+Tambora|P|2|🥁|DO|J,U|Le tambour à deux peaux du merengue, danse de la République dominicaine.|Tambora (instrument)
+Abeng|V|3|📯|JM|T,F|Une corne de vache qui servait aux Marrons de Jamaïque à lancer des messages.|Abeng
+Goombay|P|2|🥁|BS|J,U|Un tambour des Bahamas à peau tendue sur un cadre de bois.|Goombay
+Fifre et tambour des Caraïbes|V|2|🎶|KN,AG,BB|J,T|Un petit fifre et un tambour qui animent les fêtes de village.|Fifre
+Steelpan|P|2|🎼|TT|J,U|Un fût d’huile transformé en instrument de musique à Trinité-et-Tobago.|Steelpan
+Chak-chak|P|1|🎶|LC|J,T|Un hochet de calebasse rempli de graines, joué à Sainte-Lucie.|Maracas
+Maracas|P|1|🎶|VC,GD|J,T|Deux calebasses remplies de graines que l’on secoue.|Maracas
+Tambours de Carriacou|P|3|🥁|GD|T,J|Les grands tambours de la danse traditionnelle de Carriacou.|Carriacou
+Tambour bélé|P|2|🥁|DM|T,J|Un long tambour tendu d’une peau, qui accompagne la danse bélé.|Bélé
+Tiple colombien|C|2|🎸|CO|J,S|Une petite guitare à douze cordes de Colombie.|Tiple
+Gaita colombienne|V|2|🎶|CO|T,J|Une flûte de cactus et de cire d’abeille, jouée sur la côte caraïbe.|Gaita (flûte)
+Cuatro vénézuélien|C|2|🎸|VE|J,T|Une petite guitare à quatre cordes, instrument du Venezuela.|Cuatro
+Harpe llanera|C|2|🎼|VE,CO|T,J|La harpe des plaines, jouée par les cow-boys des llanos.|Harpe llanera
+Tassa|P|2|🥁|GY,TT|J,U|Un tambour en forme de chaudron, joué lors des fêtes indo-caribéennes.|Tassa
+Apinti|P|3|🥁|SR|T,F|Un tambour de messages des Marrons du Suriname.|Apinti
+Charango|C|2|🎸|PE,BO|T,J|Une petite guitare dont la caisse était faite dans une carapace de tatou.|Charango
+Cajón péruvien|P|1|📦|PE|J,U|Une caisse en bois sur laquelle le musicien s’assoit pour jouer.|Cajón péruvien
+Quena|V|2|🎶|PE,BO,EC|M,T|La flûte des Andes, au son doux et voilé.|Quena
+Flûtes de Caral|V|4|🦴|PE|G,A|Des flûtes taillées dans des os d’oiseaux il y a environ 5 000 ans, dans la cité de Caral.|Caral
+Rondador|V|2|🎶|EC|M,T|Une flûte de Pan équatorienne aux tuyaux inégaux.|Rondador
+Siku|V|2|🎶|BO,PE|M,T|La flûte de Pan des Aymaras, jouée à deux musiciens en se partageant les notes.|Siku
+Berimbau|C|2|🏹|BR|J,U|Un arc musical à une corde, qui accompagne la capoeira.|Berimbau
+Pandeiro|P|1|🪘|BR|J,U|Un tambourin brésilien, roi de la samba.|Pandeiro
+Cuíca|P|2|🥁|BR|J,U|Un tambour qui « rigole » quand on frotte un bâtonnet à l’intérieur.|Cuíca
+Harpe paraguayenne|C|2|🎼|PY|T,J|La harpe nationale du Paraguay, avec ses cordes en nylon.|Harpe paraguayenne
+Tambours du candombe|P|2|🥁|UY|U,J|Trois tambours (chico, repique, piano) qui font vibrer les rues de Montevideo.|Candombe
+Bandonéon|V|2|🪗|AR,UY|U,J|Un petit accordéon carré, voix du tango.|Bandonéon
+Bombo légüero|P|2|🥁|AR|T,J|Un gros tambour de peau, accompagnement du folklore argentin.|Bombo légüero
+Trutruca|V|3|📯|CL,AR|T,M|Un long cor de bambou des Mapuches, de plusieurs mètres de long.|Trutruca
+Kultrún|P|3|🥁|CL,AR|T,G|Le tambour sacré des Mapuches, décoré de signes.|Kultrún
+Langspil|C|3|🎻|IS|T,A|Une cithare islandaise qu’on joue avec un archet ou en pinçant.|Langspil
+Cornemuse des Highlands|V|2|🎶|GB|M,J|La grande cornemuse écossaise, au son puissant.|Great Highland Bagpipe
+Crwth|C|3|🎻|GB|A,T|Un vieil instrument gallois à six cordes, joué avec un archet.|Crwth
+Lyre de Sutton Hoo|C|4|🎼|GB|G,A|Une lyre anglo-saxonne trouvée dans une tombe de navire, vers l’an 625.|Sutton Hoo
+Uilleann pipes|V|2|🎶|IE|J,T|La cornemuse irlandaise, jouée avec un soufflet sous le bras.|Uilleann pipes
+Bodhrán|P|1|🥁|IE|J,T|Un tambour irlandais sur cadre, frappé avec un petit bâton.|Bodhrán
+Harpe irlandaise|C|3|🎼|IE|A,T|La harpe ancienne de l’Irlande, emblème du pays.|Harpe celtique
+Vielle à roue|C|2|🎻|FR|T,A|Un instrument à manivelle dont la roue frotte les cordes.|Vielle à roue
+Bombarde bretonne|V|2|🎶|FR|J,T|Un instrument à anche qui joue avec le biniou en Bretagne.|Bombarde
+Galoubet et tambourin|V|2|🎶|FR,MC|J,T|Une petite flûte à trois trous jouée d’une main, avec un tambourin dans l’autre, en Provence.|Galoubet
+Carnyx de Tintignac|V|4|📯|FR|G,A|Une trompe de bronze gaulois
+
+===== MEL_RAW =====
+
+Frère Jacques|2|🔔|FR|J,T|Une comptine que l’on chante en canon : chacun commence à son tour.|Frère Jacques|104|C4:1 D4:1 E4:1 C4:1 C4:1 D4:1 E4:1 C4:1 E4:1 F4:1 G4:2 E4:1 F4:1 G4:2 G4:.5 A4:.5 G4:.5 F4:.5 E4:1 C4:1 G4:.5 A4:.5 G4:.5 F4:.5 E4:1 C4:1 C4:1 G3:1 C4:2 C4:1 G3:1 C4:2
+Au clair de la lune|2|🌙|FR|J,T|La chanson de Pierrot, qui frappe à la porte pour demander une plume.|Au clair de la lune|96|C4:1 C4:1 C4:1 D4:1 E4:2 D4:2 C4:1 E4:1 D4:1 D4:1 C4:4
+Ah ! vous dirai-je, maman|2|⭐|FR|J,U|Un air français de 1761 : Mozart en a fait des variations, et on le chante en anglais sur « Twinkle, twinkle ».|Ah ! vous dirai-je, maman|104|C4:1 C4:1 G4:1 G4:1 A4:1 A4:1 G4:2 F4:1 F4:1 E4:1 E4:1 D4:1 D4:1 C4:2 G4:1 G4:1 F4:1 F4:1 E4:1 E4:1 D4:2 G4:1 G4:1 F4:1 F4:1 E4:1 E4:1 D4:2 C4:1 C4:1 G4:1 G4:1 A4:1 A4:1 G4:2 F4:1 F4:1 E4:1 E4:1 D4:1 D4:1 C4:2
+Greensleeves|4|🎼|GB|J,S|Une très vieille chanson anglaise, connue depuis la fin du XVIe siècle.|Greensleeves|112|A3:.5 C4:1 D4:.5 E4:.75 F4:.25 E4:.5 D4:1 B3:.5 G3:.75 A3:.25 B3:.5 C4:1 A3:.5 A3:.75 G#3:.25 A3:.5 B3:1 G#3:.5 E3:1.5
+Auld Lang Syne|3|🥂|GB|J,T|Le chant écossais que l’on chante pour dire adieu à l’année qui s’achève.|Auld Lang Syne|100|D4:1 G4:1.5 G4:.5 G4:1 B4:1 A4:1.5 G4:.5 A4:1 B4:.5 A4:.5 G4:1.5 G4:.5 B4:1 D5:1 E5:3 D5:1.5 B4:.5 B4:1 G4:1 A4:1.5 G4:.5 A4:1 B4:.5 A4:.5 G4:1.5 E4:.5 E4:1 D4:1 G4:3
+Amazing Grace|3|🕊️|GB|A,J|Un chant religieux écrit par un marin anglais, devenu l’un des airs les plus connus du monde.|Amazing Grace|84|D4:1 G4:2 B4:.5 G4:.5 B4:2 A4:1 G4:2 E4:1 D4:2 D4:1 G4:2 B4:.5 G4:.5 B4:2 A4:1 D5:3
+Ode à la joie|3|🎶|DE|J,U|Le thème final de la 9e symphonie de Beethoven, hymne de l’Europe.|Ode à la joie|112|E4:1 E4:1 F4:1 G4:1 G4:1 F4:1 E4:1 D4:1 C4:1 C4:1 D4:1 E4:1 E4:1.5 D4:.5 D4:2 E4:1 E4:1 F4:1 G4:1 G4:1 F4:1 E4:1 D4:1 C4:1 C4:1 D4:1 E4:1 D4:1.5 C4:.5 C4:2
+Lettre à Élise|3|🎹|DE|S,U|Une petite pièce pour piano composée par Beethoven.|Lettre à Élise|126|E5:.5 D#5:.5 E5:.5 D#5:.5 E5:.5 B4:.5 D5:.5 C5:.5 A4:1.5 C4:.5 E4:.5 A4:.5 B4:1.5 E4:.5 G#4:.5 B4:.5 C5:1.5
+Canon de Pachelbel|3|🎻|DE|S,A|Huit notes de basse qui reviennent sans cesse sous la mélodie, vers 1680.|Canon de Pachelbel|80|D4:2 A3:2 B3:2 F#3:2 G3:2 D3:2 G3:2 A3:2
+Marche turque|3|🥁|AT|S,U|La fin de la sonate pour piano n° 11 de Mozart, jouée à la manière des orchestres turcs.|Sonate pour piano nº 11 de Mozart|132|B4:.5 A4:.5 G#4:.5 A4:.5 C5:2 D5:.5 C5:.5 B4:.5 C5:.5 E5:2 B4:.5 A4:.5 G#4:.5 A4:.5 C5:2 A4:2
+Une petite musique de nuit|3|🌌|AT|S,U|Le début d’une sérénade de Mozart, écrite en 1787.|Une petite musique de nuit|116|G4:1 R:.5 D4:.5 G4:1 R:.5 D4:.5 G4:.5 D4:.5 G4:.5 B4:.5 D5:2 C5:1 R:.5 A4:.5 C5:1 R:.5 A4:.5 C5:.5 A4:.5 F#4:.5 A4:.5 D4:2
+Dans l’antre du roi de la montagne|3|👑|NO|T,J|Un thème de Grieg qui accélère de plus en plus, pour accompagner Peer Gynt chez les trolls.|Dans l'antre du roi de la montagne|120|B3:.5 C#4:.5 D4:.5 E4:.5 F#4:.5 D4:.5 F#4:1 F4:.5 C#4:.5 F4:1 E4:.5 C4:.5 E4:1 B3:.5 C#4:.5 D4:.5 E4:.5 F#4:.5 D4:.5 F#4:.5 B4:.5 A4:.5 F#4:.5 D4:.5 F#4:.5 A4:2
+Sakura|3|🌸|JP|T,A|Une chanson japonaise traditionnelle sur les cerisiers en fleurs.|Sakura (chanson)|80|A4:1 A4:1 B4:2 A4:1 A4:1 B4:2 A4:1 B4:1 C5:1 B4:1 A4:1 B4:1 A4:1 E4:3
+Molihua|3|🌼|CN|T,U|« La fleur de jasmin », une chanson chinoise qui utilise les cinq notes de la gamme pentatonique.|Molihua|88|E4:.5 E4:.5 G4:.5 A4:.5 C5:1 A4:1 G4:2 E4:.5 E4:.5 G4:.5 A4:.5 C5:1 A4:1 G4:2
+La Cucaracha|2|🪳|MX|J,T|Une chanson mexicaine sur un cafard qui ne peut plus marcher.|La Cucaracha|120|C4:.5 C4:.5 C4:.5 F4:1 A4:1 C4:.5 C4:.5 C4:.5 F4:1 A4:1 F4:.5 F4:.5 E4:.5 E4:.5 D4:.5 D4:.5 C4:1.5
+Oh! Susanna|2|🪕|US|J,T|Une chanson américaine de 1848 chantée par les chercheurs d’or.|Oh! Susanna|132|C4:.5 D4:.5 E4:.5 G4:.5 G4:1.5 A4:.5 G4:.5 E4:.5 C4:.5 D4:.5 E4:.5 E4:.5 D4:.5 C4:.5 D4:1.5
+Yankee Doodle|2|🇺🇸|US|J,T|Une chanson de la guerre d’indépendance américaine.|Yankee Doodle|120|C4:1 C4:1 D4:1 E4:1 C4:1 E4:1 D4:1 G3:1 C4:1 C4:1 D4:1 E4:1 C4:2 B3:2
+When the Saints Go Marching In|2|🎺|US|J,U|Un chant des fanfares de La Nouvelle-Orléans, berceau du jazz.|When the Saints Go Marching In|120|C4:1 E4:1 F4:1 G4:3 C4:1 E4:1 F4:1 G4:3 C4:1 E4:1 F4:1 G4:2 E4:1 C4:1 E4:1 D4:3
+
+
+===== REC_RAW =====
+
+Crêpes|D|1|🥞|FR|H,J|4 pers. · 30 min + 1 h de repos|Les fines galettes sucrées de Bretagne, parfaites pour la Chandeleur.|Crêpe|250 g de farine; 3 œufs; 50 cl de lait; 2 c. à soupe de sucre; 1 pincée de sel; 30 g de beurre fondu|Mélange la farine, le sucre et le sel dans un saladier; Creuse un puits, casse les œufs dedans et mélange; Verse le lait peu à peu en fouettant pour éviter les grumeaux; Ajoute le beurre fondu et laisse reposer 1 heure; Fais cuire une petite louche de pâte dans une poêle chaude et beurrée, environ 1 minute par face
+Ratatouille|P|2|🍆|FR|H,E|4 pers. · 1 h|Un ragoût de légumes d’été venu de Nice et de Provence.|Ratatouille|1 aubergine; 2 courgettes; 2 poivrons; 4 tomates mûres; 1 oignon; 3 gousses d’ail; 4 c. à soupe d’huile d’olive; thym; sel et poivre|Coupe tous les légumes en cubes de 2 cm; Fais revenir l’oignon et l’ail dans l’huile d’olive 5 minutes; Ajoute les aubergines et les poivrons et laisse dorer 10 minutes; Ajoute les courgettes, les tomates et le thym; Couvre et laisse mijoter à feu doux 40 minutes; Sale, poivre et sers chaud ou froid
+Quiche lorraine|P|2|🥧|FR|H,O|6 pers. · 1 h|La tarte salée au lard de la région de Lorraine.|Quiche lorraine|1 pâte brisée; 200 g de lardons; 3 œufs; 20 cl de crème; 20 cl de lait; sel, poivre et muscade|Préchauffe le four à 180 °C; Étale la pâte dans un moule et pique le fond avec une fourchette; Fais revenir les lardons à sec dans une poêle puis égoutte-les; Bats les œufs avec la crème, le lait, le sel, le poivre et la muscade; Répartis les lardons sur la pâte et verse l’appareil; Enfourne 35 minutes jusqu’à ce que la quiche soit dorée
+Soupe à l’oignon|S|2|🧅|FR|H,O|4 pers. · 1 h|La soupe des halles de Paris, gratinée au fromage.|Soupe à l'oignon|6 gros oignons; 50 g de beurre; 1 c. à soupe de farine; 1 l de bouillon de bœuf; 10 cl de vin blanc; 4 tranches de pain; 100 g de gruyère râpé|Émince finement les oignons; Fais-les fondre dans le beurre 25 minutes à feu doux jusqu’à ce qu’ils soient bien dorés; Saupoudre de farine, mélange puis verse le vin blanc; Ajoute le bouillon et laisse mijoter 20 minutes; Verse dans des bols, pose le pain et le fromage dessus; Passe sous le gril du four jusqu’à ce que le fromage soit doré
+Tarte Tatin|D|3|🍎|FR|H,O|6 pers. · 1 h 15|La tarte renversée au caramel, née dans un hôtel de Sologne.|Tarte Tatin|6 pommes (reinettes ou golden); 100 g de sucre; 80 g de beurre; 1 pâte feuilletée ou brisée|Préchauffe le four à 180 °C; Fais un caramel avec le sucre dans un moule qui va sur le feu, puis ajoute le beurre; Pèle les pommes, coupe-les en quartiers et serre-les dans le moule; Laisse cuire 10 minutes sur le feu pour qu’elles caramélisent; Pose la pâte par-dessus et rentre les bords à l’intérieur; Enfourne 30 minutes puis retourne la tarte sur un plat quand elle a un peu tiédi
+Spaghetti alla carbonara|P|2|🍝|IT|H,O,U|4 pers. · 25 min|Le plat romain aux œufs, sans crème.|Carbonara|400 g de spaghetti; 150 g de guanciale ou de pancetta; 4 jaunes d’œufs et 1 œuf entier; 60 g de pecorino romano râpé; poivre noir; sel pour l’eau|Porte à ébullition une grande casserole d’eau salée et cuis les pâtes; Coupe le guanciale en dés et fais-le dorer à sec dans une poêle; Mélange dans un bol les œufs, le fromage et beaucoup de poivre; Garde une tasse d’eau de cuisson puis égoutte les pâtes; Mélange les pâtes avec le guanciale hors du feu; Ajoute la crème d’œufs et un peu d’eau de cuisson en remuant vite pour obtenir une sauce onctueuse
+Pizza Margherita|B|2|🍕|IT|H,O,U|4 pers. · 1 h 30|La pizza de Naples aux couleurs du drapeau italien.|Pizza Margherita|500 g de farine; 325 ml d’eau tiède; 10 g de sel; 3 g de levure de boulanger; 400 g de tomates pelées; 250 g de mozzarella; quelques feuilles de basilic; huile d’olive|Mélange la farine, l’eau, le sel et la levure et pétris 10 minutes; Laisse lever 1 heure sous un torchon; Écrase les tomates avec un peu de sel et d’huile d’olive; Préchauffe le four à la température maximale; Étale la pâte en cercles, ajoute la sauce tomate et la mozzarella en morceaux; Enfourne 8 à 10 minutes puis ajoute le basilic frais
+Tiramisu|D|3|🍰|IT|H,O|6 pers. · 30 min + 6 h de repos|Le dessert au café et au mascarpone de Vénétie.|Tiramisu|500 g de mascarpone; 4 œufs; 100 g de sucre; 300 ml de café fort froid; 24 biscuits à la cuillère; cacao en poudre|Sépare les blancs des jaunes d’œufs; Fouette les jaunes avec le sucre puis ajoute le mascarpone; Monte les blancs en neige ferme et incorpore-les délicatement; Trempe rapidement les biscuits dans le café; Dispose une couche de biscuits puis une couche de crème, et recommence; Saupoudre de cacao et laisse reposer au frais au moins 6 heures
+Lasagnes alla bolognese|P|3|🍝|IT|H,O|6 pers. · 2 h|Le grand plat du dimanche d’Émilie-Romagne.|Lasagnes|12 plaques de lasagnes; 500 g de bœuf haché; 1 oignon; 1 carotte; 700 g de coulis de tomates; 50 cl de lait; 50 g de beurre; 50 g de farine; 100 g de parmesan; noix de muscade|Fais revenir l’oignon et la carotte hachés puis la viande; Ajoute la tomate et laisse mijoter 1 heure; Prépare la béchamel : fais fondre le beurre, ajoute la farine puis le lait en fouettant et la muscade; Préchauffe le four à 180 °C; Alterne dans un plat plaques, sauce à la viande, béchamel et parmesan; Cuis 40 minutes et laisse reposer 10 minutes avant de couper
+Tortilla española|P|1|🍳|ES|H,O|4 pers. · 40 min|L’omelette épaisse aux pommes de terre, reine des tapas.|Tortilla espagnole|6 œufs; 4 pommes de terre moyennes; 1 oignon; 15 cl d’huile d’olive; sel|Pèle les pommes de terre et coupe-les en fines lamelles avec l’oignon; Fais-les cuire doucement dans l’huile 20 minutes sans les dorer; Égoutte-les et mélange-les aux œufs battus et salés; Verse dans une poêle huilée et cuis 4 minutes à feu moyen; Retourne la tortilla avec une assiette et cuis 3 minutes de l’autre côté
+Gaspacho|S|1|🍅|ES,PT|H,E|4 pers. · 15 min + 2 h au frais|La soupe froide de tomates d’Andalousie.|Gaspacho|1 kg de tomates mûres; 1 concombre; 1 poivron vert; 1 gous
+
+===== REF_RAW =====
+
+Lingot de fer|🔩|1|Fer|Le métal de l’acier : on le tire de la rouille naturelle en la chauffant avec du charbon.|Hématite:0.5,Magnétite:0.55,Limonite:0.45
+Cuivre raffiné|🔌|1|Cuivre|Un métal rouge qui conduit très bien l’électricité : il est dans tous les fils électriques.|Chalcopyrite:0.3,Malachite:0.5,Cuprite:0.7,Chrysocolle:0.35,Cuivre natif:0.9
+Plomb|⚫|1|Plomb|Un métal lourd et mou, utilisé autrefois pour les tuyaux (le mot « plomberie » vient de lui).|Galène:0.8,Pyromorphite:0.7
+Étain|🥫|1|Étain|Mélangé au cuivre, il donne le bronze ; il sert aussi à protéger les boîtes de conserve.|Cassitérite:0.7
+Zinc|🪣|1|Zinc (métal)|Le métal des toits de Paris et de l’acier galvanisé, qui ne rouille pas.|Sphalérite:0.6,Smithsonite:0.5
+Mercure|🌡️|2|Mercure (chimie)|Le seul métal liquide à température ambiante ; on en mettait dans les thermomètres.|Cinabre:0.8
+Antimoine|🔥|2|Antimoine|Un métal argenté et cassant, ajouté aux plastiques pour qu’ils brûlent moins bien.|Stibine:0.7
+Tungstène|💡|2|Tungstène|Le métal qui résiste le mieux à la chaleur : c’était le filament des ampoules.|Wolframite:0.5
+Lithium|🔋|2|Lithium|Le plus léger des métaux : c’est lui qui fait fonctionner les batteries des téléphones.|Lépidolite:0.12
+Vanadium|🔧|2|Vanadium|Quelques grammes de ce métal rendent l’acier des outils bien plus solide.|Vanadinite:0.25
+Lingot d’argent|🥈|2|Argent|Un métal blanc brillant, le meilleur conducteur de chaleur et d’électricité.|Argent natif:0.95
+Lingot d’or|🥇|3|Or|Un métal jaune qui ne rouille jamais : on en fait des bijoux depuis plus de 6 000 ans.|Or natif:0.9
+Lingot de platine|💍|3|Platine|Un métal gris très rare et très résistant, utilisé en bijouterie et dans les pots catalytiques.|Platine:0.95
+Sel de table|🧂|1|Sel de table|Du sel purifié et séché : celui qu’on met dans les plats.|Halite:0.95
+Plâtre|🩹|1|Plâtre|Du gypse chauffé puis broyé : mélangé à l’eau, il durcit en quelques minutes.|Gypse:0.8
+Chaux vive|⚪|1|Chaux|Du calcaire chauffé à 900 °C ; on l’utilise depuis l’Antiquité pour le mortier.|Calcaire:0.55,Craie:0.55,Dolomite:0.5,Marbre:0.55
+Ciment|🏗️|1|Ciment|Un mélange de calcaire et d’argile cuit puis broyé : la base du béton.|Marne:0.9
+Verre|🪟|1|Verre|Du sable de quartz fondu à plus de 1 500 °C, puis refroidi.|Quartz:0.9,Cristal de roche:0.9,Silex:0.8
+Porcelaine|☕|2|Porcelaine|Une céramique blanche et fine faite d’argile blanche (le kaolin), cuite à haute température.|Kaolinite:0.8
+Briques|🧱|1|Brique|De l’argile moulée et cuite au four : le matériau de millions de maisons.|Argile:0.85
+Coke|⬛|1|Coke (combustible)|Du charbon chauffé sans air : il brûle très chaud et sert à fabriquer l’acier.|Charbon:0.7,Lignite:0.5
+Fleur de soufre|🟡|1|Soufre|Du soufre purifié en fine poudre jaune, utilisé pour fabriquer des allumettes et des engrais.|Soufre:0.95
+Mines de crayon|✏️|1|Crayon à papier|Du graphite broyé et mélangé à de l’argile : c’est lui qui laisse la trace grise sur la feuille.|Graphite:0.8
+Poudre de talc|🧴|1|Talc|Du talc finement broyé : doux comme de la soie, il sert aux poudres de toilette.|Talc:0.95
+Pigment ocre|🟠|1|Ocre|La couleur jaune-orangé des peintures de la préhistoire, tirée de la rouille naturelle.|Limonite:0.8
+Bleu d’azurite|🔵|2|Azurite|Un pigment bleu profond utilisé par les peintres du Moyen Âge.|Azurite:0.7
+Bleu outremer|🎨|3|Outremer|Le bleu des manteaux de la Vierge dans la peinture ancienne : il valait plus cher que l’or.|Lapis-lazuli:0.6
+Aluminium|🛩️|1|Aluminium|Un métal léger et brillant utilisé dans les avions, les canettes et les cadres de vélo.|Bauxite:0.25
+Manganèse|⚙️|1|Manganèse|Un métal qui rend l’acier plus dur : on en met dans les rails de chemin de fer.|Pyrolusite:0.5
+Potasse|🌱|1|Chlorure de potassium|Un engrais minéral pour les champs, fabriqué à partir de sel rose.|Sylvite:0.8
+Nickel|🪙|2|Nickel|Un métal argenté qui résiste à la rouille ; il sert aux pièces de monnaie et aux piles.|Pentlandite:0.2
+Titane|✈️|2|Titane|Un métal gris aussi solide que l’acier mais bien plus léger, utilisé dans les avions et les prothèses.|Rutile:0.5,Ilménite:0.3
+Chrome|🚰|2|Chrome|Le métal brillant des robinets, qui rend l’acier inoxydable.|Chromite:0.4
+
+
+===== PROPS_RAW =====
+
+Quartz|SiO₂ (dioxyde de silicium)|Incolore, blanc, gris, rose, violet|2,65|7|Trigonal
+Calcite|CaCO₃ (carbonate de calcium)|Blanc, incolore, jaune, orange|2,71|3|Trigonal
+Granite|Quartz, feldspath, mica|Gris, rose, blanc moucheté|2,7|6–7|Roche grenue
+Calcaire|CaCO₃ (surtout calcite)|Blanc, beige, gris|2,5–2,7|3|Roche sédimentaire
+Basalte|Pyroxène, plagioclase, olivine|Noir, gris foncé|2,9–3,0|6|Roche volcanique
+Grès|Grains de quartz cimentés|Beige, rouge, jaune|2,2–2,6|6–7|Roche sédimentaire
+Argile|Silicates d’aluminium hydratés|Gris, ocre, rouge|1,8–2,6|1–2|Roche sédimentaire
+Silex|SiO₂ (silice microcristalline)|Gris, brun, noir|2,6|7|Cryptocristallin
+Gypse|CaSO₄·2H₂O (sulfate de calcium)|Blanc, incolore, rosé|2,3|2|Monoclinique
+Mica|Silicates feuilletés de K, Al, Mg, Fe|Argenté, brun, noir|2,8–3,0|2–3|Monoclinique
+Feldspath|Silicates d’aluminium (K, Na, Ca)|Blanc, rose, gris|2,55–2,76|6|Monoclinique / triclinique
+Ardoise|Roche métamorphique à grain fin|Gris, bleu-noir|2,7–2,8|3–4|Roche feuilletée
+Marbre|CaCO₃ recristallisé|Blanc, veiné de gris, rose, vert|2,7|3–4|Roche métamorphique
+Pierre ponce|Verre volcanique plein de bulles|Blanc, gris clair|0,25–0,9 (flotte)|6|Verre volcanique
+Pyrite|FeS₂ (disulfure de fer)|Jaune laiton, éclat métallique|5,0|6–6,5|Cubique
+Hématite|Fe₂O₃ (oxyde de fer)|Gris acier, rouge brun (trait rouge)|5,3|5–6|Trigonal
+Halite|NaCl (sel gemme)|Incolore, blanc, rose, bleu|2,17|2–2,5|Cubique
+Charbon|Carbone et matières organiques|Noir|1,1–1,5|1–2,5|Roche organique
+Fluorite|CaF₂ (fluorure de calcium)|Violet, vert, bleu, jaune|3,18|4|Cubique
+Barytine|BaSO₄ (sulfate de baryum)|Blanc, bleuté, jaune|4,5|3–3,5|Orthorhombique
+Galène|PbS (sulfure de plomb)|Gris plomb, éclat métallique|7,5|2,5|Cubique
+Malachite|Cu₂CO₃(OH)₂ (carbonate de cuivre)|Vert rubané|3,9–4,0|3,5–4|Monoclinique
+Azurite|Cu₃(CO₃)₂(OH)₂|Bleu profond|3,8|3,5–4|Monoclinique
+Améthyste|SiO₂ (quartz coloré par le fer)|Violet|2,65|7|Trigonal
+Agate|SiO₂ (calcédoine rubanée)|Bandes blanches, grises, rouges, bleues|2,6|6,5–7|Cryptocristallin
+Jaspe|SiO₂ (quartz opaque avec impuretés)|Rouge, jaune, vert, brun|2,6–2,9|6,5–7|Cryptocristallin
+Obsidienne|Verre volcanique riche en silice|Noir, brun, parfois irisé|2,35–2,6|5–5,5|Amorphe (verre)
+Grenat|Silicates de Fe, Mg, Ca, Al|Rouge, orange, vert, brun|3,5–4,3|6,5–7,5|Cubique
+Tourmaline|Borosilicate complexe d’Al, Fe, Mg, Li|Noir, vert, rose, bleu, bicolore|3,0–3,2|7–7,5|Trigonal
+Topaze|Al₂SiO₄(F,OH)₂|Jaune, bleu, incolore, rose|3,5–3,6|8|Orthorhombique
+Citrine|SiO₂ (quartz jaune, fer)|Jaune à orangé|2,65|7|Trigonal
+Quartz rose|SiO₂ (avec titane, fer ou manganèse)|Rose pâle laiteux|2,65|7|Trigonal
+Cristal de roche|SiO₂ (quartz pur)|Incolore transparent|2,65|7|Trigonal
+Œil-de-tigre|SiO₂ (quartz fibreux avec oxydes de fer)|Brun doré chatoyant|2,65–2,7|6,5–7|Trigonal
+Lapis-lazuli|Lazurite, calcite, pyrite|Bleu profond avec points dorés|2,7–2,9|5–5,5|Roche (cubique)
+Turquoise|CuAl₆(PO₄)₄(OH)₈·4H₂O|Bleu ciel à vert|2,6–2,9|5–6|Triclinique
+Opale|SiO₂·nH₂O (silice hydratée)|Blanc, jeux de couleurs irisés|2,1|5,5–6,5|Amorphe
+Jade|Jadéite ou néphrite (silicates)|Vert, blanc, lavande|2,9–3,4|6–7|Monoclinique
+Cuivre natif|Cu (cuivre pur)|Rouge cuivre, vire au vert|8,9|2,5–3|Cubique
+Argent natif|Ag (argent pur)|Blanc argenté, noircit à l’air|10,5|2,5–3|Cubique
+Cassitérite|SnO₂ (oxyde d’étain)|Brun noir, jaunâtre|6,9|6–7|Tétragonal
+Rhodochrosite|MnCO₃ (carbonate de manganèse)|Rose à rouge framboise|3,5–3,7|3,5–4|Trigonal
+Sodalite|Na₈Al₆Si₆O₂₄Cl₂|Bleu avec veines blanches|2,3|5,5–6|Cubique
+Labradorite|Feldspath plagioclase (Na, Ca)|Gris avec reflets bleus et verts|2,7|6–6,5|Triclinique
+Aigue-marine|Be₃Al₂Si₆O₁₈ (béryl)|Bleu clair, bleu-vert|2,7|7,5–8|Hexagonal
+Péridot|(Mg,Fe)₂SiO₄ (olivine)|Vert olive, vert jaune|3,3|6,5–7|Orthorhombique
+Rose des sables|Gypse ou baryte avec grains de sable|Beige, brun clair|2,3–4,5|2–3,5|Roche cristallisée
+Or natif|Au (or pur)|Jaune doré|19,3|2,5–3|Cubique
+Diamant|C (carbone pur)|Incolore, jaune, bleu, rose|3,52|10|Cubique
+Rubis|Al₂O₃ (corindon avec chrome)|Rouge|4,0|9|Trigonal
+Saphir|Al₂O₃ (corindon avec fer, titane)|Bleu (toutes couleurs sauf rouge)|4,0|9|Trigonal
+Émeraude|Be₃Al₂Si₆O₁₈ (béryl avec chrome)|Vert intense|2,7|7,5–8|Hexagonal
+Platine|Pt (platine pur)|Gris argenté|21,4|4–4,5|Cubique
+Tanzanite|Ca₂Al₃(SiO₄)(Si₂O₇)O(OH) (zoïsite)|Bleu violet|3,35|6,5–7|Orthorhombique
+Météorite|Fer-nickel ou silicates|Noir, brun rouille, croûte de fusion|3,5–8|4–6|Variable
+Dolomite|CaMg(CO₃)₂|Blanc, rose, gris|2,85|3,5–4|Trigonal
+Schiste|Roche métamorphique feuilletée|Gris, vert, brun|2,7–2,9|3–5|Roche feuilletée
+Gneiss|Quartz, feldspath, mica (en bandes)|Gris rubané|2,7|6–7|Roche métamorphique
+Craie|CaCO₃ (calcaire tendre, coccolithes)|Blanc|1,8–2,3|1,5–2|Roche sédimentaire
+Rhyolite|Roche volcanique riche en silice|Rose, gris, jaune pâle|2,4–2,6|6|Roche volcanique
+Magnétite|Fe₃O₄ (oxyde de fer)|Noir|5,2|5,5–6,5|Cubique (magnétique)
+Sphalérite|ZnS (sulfure de zinc)|Brun, jaune, noir|4,0|3,5–4|Cubique
+Chalcopyrite|CuFeS₂|Jaune laiton, irisé|4,2|3,5–4|Tétragonal
+Aragonite|CaCO₃ (forme instable de la calcite)|Blanc, jaune, bleu|2,95|3,5–4|Orthorhombique
+Célestine|SrSO₄ (sulfate de strontium)|Bleu pâle, blanc|3,95|3–3,5|Orthorhombique
+Vanadinite|Pb₅(VO₄)₃Cl|Rouge, orange, brun|6,9|3|Hexagonal
+Stibine|Sb₂S₃ (sulfure d’antimoine)|Gris plomb brillant|4,6|2|Orthorhombique
+Cinabre|HgS (sulfure de mercure) — toxique|Rouge vermillon|8,1|2–2,5|Trigonal
+Staurotide|Silicate de Fe et d’Al|Brun rougeâtre (macles en croix)|3,7|7–7,5|Monoclinique
+Épidote|Silicate de Ca, Al, Fe|Vert pistache|3,4|6–7|Monoclinique
+Rhodonite|MnSiO₃ (silicate de manganèse)|Rose avec veines noires|3,5–3,7|5,5–6,5|Triclinique
+Amazonite|KAlSi₃O₈ (microcline)|Vert bleuté|2,56|6–6,5|Triclinique
+Aventurine|SiO₂ (quartz avec paillettes de mica)|Vert, orangé scintillant|2,65|6,5–7|Trigonal
+Calcédoine|SiO₂ (quartz microscopique)|Bleu pâle, blanc, gris|2,6|6,5–7|Cryptocristallin
+Cornaline|SiO₂ (calcédoine a
+
+===== TAXO_RAW =====
+
+M>Carnivores>Ursidés: Ours noir; Ours grizzly; Ours polaire; Ours Kermode; Ours brun d’Europe; Ours à collier; Ours malais; Ours brun des Carpates; Panda géant
+M>Carnivores>Canidés: Coyote; Loup gris; Loup d’Europe; Loup à crinière; Renard roux; Renard polaire; Lycaon; Chien sauvage d’Afrique; Lycaon du Delta; Fennec; Dingo; Tanuki; Chat viverrin; Loup d’Éthiopie; Chacal doré
+M>Carnivores>Félidés: Jaguar; Puma; Lynx boréal; Lynx pardelle; Tigre de Sibérie; Lion d’Afrique; Guépard; Léopard; Tigre du Bengale; Chat de Pallas; Léopard des neiges; Ocelot; Panthère nébuleuse; Lynx des Balkans; Jaguar du Chaco; Chat sauvage d’Europe; Léopard de Luangwa; Caracal; Serval; Chat des sables; Lion d’Asie
+M>Carnivores>Procyonidés et Ailuridés: Raton laveur; Panda roux
+M>Carnivores>Mustélidés: Blaireau; Loutre d’Europe; Belette; Loutre de mer; Glouton; Fouine; Hermine; Loutre géante
+M>Carnivores>Mouffettes: Mouffette rayée
+M>Carnivores>Hyénidés: Hyène tachetée; Hyène rayée
+M>Carnivores>Mangoustes et civettes: Suricate; Fossa; Binturong; Mangouste rayée; Civette africaine
+M>Carnivores>Phoques, otaries et morses: Phoque gris; Phoque moine de Méditerranée; Morse; Phoque de Weddell; Phoque annelé; Otarie de Californie; Lion de mer d’Amérique du Sud; Éléphant de mer
+M>Cétacés>Dauphins: Orque; Dauphin commun; Grand dauphin; Dauphin bleu et blanc
+M>Cétacés>Dauphins de rivière: Dauphin rose; Dauphin du Gange
+M>Cétacés>Narval et béluga: Narval; Béluga
+M>Cétacés>Marsouins: Marsouin commun
+M>Cétacés>Baleines à fanons: Baleine à bosse; Rorqual commun; Baleine bleue; Baleine boréale
+M>Cétacés>Cachalots: Cachalot
+M>Siréniens>Lamantins et dugongs: Lamantin des Caraïbes; Dugong
+M>Artiodactyles>Cervidés: Cerf de Virginie; Caribou; Renne; Huemul; Cerf élaphe; Chevreuil; Orignal; Cerf sika; Élan; Daim; Cerf axis; Wapiti; Muntjac
+M>Artiodactyles>Bovidés: Bison d’Amérique; Bison d’Europe; Bouquetin des Alpes; Yack; Saïga; Mouflon; Chamois; Bœuf musqué; Isard; Buffle d’Afrique; Impala; Gazelle de Thomson; Oryx; Addax; Oryx algazelle; Cobe de Mrs Gray; Mouflon de Marco Polo; Takin du Bhoutan; Gaur; Saola; Gnou bleu; Bouquetin walia; Springbok; Grand koudou; Éland du Cap; Bouquetin de Sibérie; Chèvre des Rocheuses; Antilope cervicapre; Nilgaut; Buffle d’eau
+M>Artiodactyles>Camélidés: Lama; Guanaco; Vigogne; Alpaga; Dromadaire; Chameau de Bactriane
+M>Artiodactyles>Suidés: Sanglier; Phacochère
+M>Artiodactyles>Hippopotames: Hippopotame; Hippopotame du Zambèze; Hippopotame du Niger
+M>Artiodactyles>Girafidés: Girafe; Okapi
+M>Périssodactyles>Équidés: Zèbre de Burchell; Cheval de Przewalski; Âne sauvage d’Afrique; Zèbre de Grévy; Kiang
+M>Périssodactyles>Rhinocéros: Rhinocéros blanc; Rhinocéros indien; Rhinocéros de Java; Rhinocéros noir; Rhinocéros blanc du Botswana
+M>Périssodactyles>Tapirs: Tapir
+M>Proboscidiens>Éléphants: Éléphant de savane; Éléphant d’Asie; Éléphant de forêt; Éléphant du désert du Gourma
+M>Rongeurs>Castors: Castor du Canada
+M>Rongeurs>Cobayes et capybaras: Capybara
+M>Rongeurs>Écureuils et marmottes: Écureuil gris; Écureuil roux; Marmotte; Chien de prairie; Écureuil volant
+M>Rongeurs>Chinchillas: Chinchilla
+M>Rongeurs>Gerboises: Gerboise
+M>Lagomorphes>Lièvres et lapins: Lièvre variable; Lièvre d’Europe; Lapin de garenne
+M>Primates>Grands singes: Chimpanzé; Bonobo; Gorille de montagne; Gorille des plaines de l’Ouest; Orang-outan; Chimpanzé de l’Est
+M>Primates>Gibbons: Gibbon; Gibbon à mains blanches
+M>Primates>Singes de l’Ancien Monde: Macaque rhésus; Macaque japonais; Mandrill; Babouin; Gelada; Colobe guéréza; Nasique
+M>Primates>Singes d’Amérique: Singe hurleur; Ouistiti; Capucin; Saïmiri; Singe-araignée; Tamarin lion doré
+M>Primates>Lémuriens: Lémurien catta; Aye-aye; Sifaka; Indri
+M>Primates>Tarsiers et loris: Tarsier; Tarsier des Philippines; Loris lent
+M>Xénarthres>Paresseux: Paresseux à trois doigts
+M>Xénarthres>Fourmiliers: Fourmilier géant; Tamandua
+M>Xénarthres>Tatous: Tatou à neuf bandes; Tatou géant
+M>Pholidotes>Pangolins: Pangolin
+M>Insectivores>Hérissons: Hérisson d’Europe
+M>Insectivores>Taupes et desmans: Desman des Pyrénées; Taupe d’Europe
+M>Marsupiaux>Kangourous et wallabies: Kangourou rouge; Wallaby; Kangourou arboricole
+M>Marsupiaux>Koalas et wombats: Koala; Wombat
+M>Marsupiaux>Dasyures: Diable de Tasmanie
+M>Marsupiaux>Opossums: Opossum de Virginie
+M>Monotrèmes>Ornithorynque et échidnés: Ornithorynque; Échidné
+M>Artiodactyles>Suidés et pécaris: Babiroussa; Pécari à collier
+M>Rongeurs>Porcs-épics: Porc-épic
+M>Rongeurs>Rats-taupes: Rat-taupe nu
+M>Rongeurs>Agoutis et maras: Agouti; Mara
+M>Rongeurs>Rats musqués: Rat musqué
+M>Lagomorphes>Pikas: Pika
+M>Chauves-souris>Chauves-souris insectivores: Pipistrelle commune; Grand rhinolophe
+M>Chauves-souris>Roussettes et renards volants: Renard volant
+M>Chauves-souris>Vampires et feuilles: Vampire commun
+M>Insectivores>Tenrecs: Tenrec
+M>Damans et oryctéropes>Damans: Daman des rochers
+M>Damans et oryctéropes>Oryctéropes: Oryctérope
+M>Marsupiaux>Possums et bandicoots: Possum à queue en brosse; Quokka; Bilby
+O>Passereaux>Corvidés: Pie bavarde; Grand corbeau; Geai des chênes
+O>Passereaux>Moineaux: Moineau domestique
+O>Passereaux>Cardinaux: Cardinal rouge
+O>Passereaux>Gobemouches et rouges-gorges: Rouge-gorge; Rossignol philomèle
+O>Passereaux>Hirondelles: Hirondelle rustique
+O>Passereaux>Oiseaux de paradis: Oiseau de paradis
+O>Rapaces diurnes>Aigles et vautours: Pygargue à tête blanche; Aigle royal; Gypaète barbu; Vautour fauve; Aigle pêcheur d’Afrique; Harpie féroce; Aigle des steppes; Buse variable; Milan royal
+O>Rapaces diurnes>Faucons: Faucon pèlerin; Faucon crécerelle
+O>Rapaces diurnes>Vautours d’Amérique: Condor des Andes
+O>Rapaces diurnes>Serpentaire: Serpentaire
+O>Rapaces nocturnes>Chouettes et hiboux: Grand-duc d’Europe; Chouette hulotte
+O>Rapaces nocturnes>Effraies: Chouette effraie
+O>Perroquets>Perroquets: Ara rouge; Perroquet gris du Gabon; Perruche ondulée; Kéa; Kakapo; Lori arc-en-ciel
+O>Perroquets>Cacatoès: Cacatoès
+O>Manchots>Manchots: Manchot de Ma
