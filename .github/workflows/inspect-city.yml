@@ -1,0 +1,45 @@
+name: Inspecter les ressources pour la ville
+on:
+  push:
+    paths:
+      - ".github/workflows/inspect-city.yml"
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  inspect:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Extraire les ressources et le module actuel
+        run: |
+          python3 - <<'PY'
+          from pathlib import Path
+          import re, hashlib, json
+          text = Path('index.html').read_text(encoding='utf-8')
+          raw = re.search(r'const MINE_RAW = `([\s\S]*?)`;', text)
+          if not raw:
+              raise SystemExit('MINE_RAW introuvable')
+          rows = []
+          for line in raw.group(1).strip().splitlines():
+              parts = line.split('|')
+              rows.append('|'.join([parts[0], parts[1], parts[2], parts[3]]))
+          Path('city-resources.txt').write_text('\n'.join(rows), encoding='utf-8')
+          module = re.search(r'// INDUSTRY_MODULE_START\n([\s\S]*?)\n// INDUSTRY_MODULE_END', text)
+          module_text = module.group(1) if module else ''
+          Path('city-module-current.js').write_text(module_text, encoding='utf-8')
+          report = {
+              'resources': len(rows),
+              'moduleSha256': hashlib.sha256(module_text.encode()).hexdigest(),
+              'moduleCharacters': len(module_text),
+              'cacheV56': 'collections-v56' in Path('sw.js').read_text(encoding='utf-8')
+          }
+          Path('city-inspect.txt').write_text(json.dumps(report, ensure_ascii=False, indent=2), encoding='utf-8')
+          PY
+      - name: Publier le rapport temporaire
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add city-resources.txt city-module-current.js city-inspect.txt
+          git commit -m "Inspecter les ressources pour les recettes ville" || echo "Aucun changement"
+          git push
