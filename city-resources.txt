@@ -1,0 +1,225 @@
+Quartz|Minéral|1|0.01
+Calcite|Minéral|1|0.01
+Granite|Roche|1|0.0005
+Calcaire|Roche|1|0.0003
+Basalte|Roche|1|0.0005
+Grès|Roche|1|0.0004
+Argile|Roche|1|0.0002
+Silex|Roche|1|0.002
+Gypse|Minéral|1|0.002
+Mica|Minéral|1|0.01
+Feldspath|Minéral|1|0.002
+Ardoise|Roche|1|0.001
+Marbre|Roche|1|0.001
+Pierre ponce|Roche|1|0.001
+Pyrite|Minéral|1|0.05
+Hématite|Minéral|1|0.01
+Halite|Minéral|1|0.001
+Charbon|Roche|1|0.0002
+Fluorite|Minéral|2|0.15
+Barytine|Minéral|2|0.03
+Galène|Minéral|2|0.1
+Malachite|Minéral|2|0.3
+Azurite|Minéral|2|1.5
+Améthyste|Gemme|2|0.2
+Agate|Gemme|2|0.05
+Jaspe|Gemme|2|0.03
+Obsidienne|Roche|2|0.02
+Grenat|Gemme|2|0.4
+Tourmaline|Gemme|2|2
+Topaze|Gemme|2|3
+Citrine|Gemme|2|0.1
+Quartz rose|Minéral|2|0.05
+Cristal de roche|Minéral|2|0.08
+Œil-de-tigre|Gemme|2|0.1
+Lapis-lazuli|Gemme|2|1.5
+Turquoise|Gemme|2|3
+Opale|Gemme|2|2
+Jade|Gemme|2|1
+Cuivre natif|Minéral|2|0.05
+Argent natif|Minéral|2|1
+Cassitérite|Minéral|2|0.02
+Rhodochrosite|Minéral|2|1
+Sodalite|Minéral|2|0.1
+Labradorite|Minéral|2|0.2
+Aigue-marine|Gemme|2|15
+Péridot|Gemme|2|8
+Rose des sables|Autre|2|0.05
+Or natif|Minéral|3|100
+Diamant|Gemme|3|150
+Rubis|Gemme|3|80
+Saphir|Gemme|3|60
+Émeraude|Gemme|3|90
+Platine|Minéral|3|30
+Tanzanite|Gemme|3|150
+Météorite|Autre|3|3
+Dolomite|Minéral|1|0.005
+Schiste|Roche|1|0.0004
+Gneiss|Roche|1|0.0005
+Craie|Roche|1|0.0002
+Rhyolite|Roche|1|0.0005
+Magnétite|Minéral|1|0.01
+Sphalérite|Minéral|1|0.02
+Chalcopyrite|Minéral|1|0.03
+Aragonite|Minéral|2|0.05
+Célestine|Minéral|2|0.1
+Vanadinite|Minéral|2|1
+Stibine|Minéral|2|0.2
+Cinabre|Minéral|2|0.5
+Staurotide|Minéral|2|0.3
+Épidote|Minéral|2|0.2
+Rhodonite|Gemme|2|0.1
+Amazonite|Gemme|2|0.2
+Aventurine|Gemme|2|0.05
+Calcédoine|Gemme|2|0.05
+Cornaline|Gemme|2|0.05
+Onyx|Gemme|2|0.05
+Chrysocolle|Minéral|2|0.3
+Natrolite|Minéral|2|0.2
+Wolframite|Minéral|2|0.1
+Spinelle|Gemme|2|20
+Zircon|Gemme|2|0.5
+Graphite|Minéral|2|0.02
+Soufre|Minéral|2|0.01
+Alexandrite|Gemme|3|1500
+Tsavorite|Gemme|3|300
+Opale noire|Gemme|3|250
+Oursin fossile|Fossile|1|0
+Bélemnite|Fossile|1|0
+Brachiopode|Fossile|1|0
+Crinoïde|Fossile|1|0
+Corail fossile|Fossile|1|0
+Ammonite|Fossile|2|0
+Trilobite|Fossile|2|0
+Ambre|Fossile|2|0
+Bois pétrifié|Fossile|2|0
+Dent de requin|Fossile|2|0
+Graptolite|Fossile|2|0
+Stromatolithe|Fossile|2|0
+Coprolithe|Fossile|2|0
+Poisson fossile|Fossile|2|0
+Fougère fossile|Fossile|2|0
+Os de dinosaure|Fossile|3|0
+Œuf de dinosaure|Fossile|3|0
+Dent de mégalodon|Fossile|3|0
+Défense de mammouth|Fossile|3|0
+Insecte dans l’ambre|Fossile|3|0
+Quartzite|Roche|1|0.0008
+Andésite|Roche|1|0.0006
+Diorite|Roche|1|0.0007
+Gabbro|Roche|1|0.0007
+Tuf volcanique|Roche|1|0.0004
+Marne|Roche|1|0.0004
+Travertin|Roche|1|0.0008
+Conglomérat|Roche|1|0.0006
+Lignite|Roche|1|0.001
+Kaolinite|Minéral|1|0.002
+Talc|Minéral|1|0.004
+Limonite|Minéral|1|0.002
+Muscovite|Minéral|1|0.01
+Quartz fumé|Minéral|2|0.1
+Béryl|Minéral|2|0.15
+Olivine|Minéral|2|0.05
+Cuprite|Minéral|2|0.12
+Smithsonite|Minéral|2|0.25
+Pyromorphite|Minéral|2|0.4
+Lépidolite|Minéral|2|0.12
+Disthène|Minéral|2|0.08
+Andalousite|Minéral|2|0.1
+Serpentinite|Roche|2|0.01
+Jais|Roche|2|0.05
+Pierre de lune|Gemme|2|1.5
+Morganite|Gemme|2|40
+Larimar|Gemme|2|20
+Spodumène|Gemme|2|25
+Tourmaline Paraíba|Gemme|3|3000
+Painite|Gemme|3|5000
+Benitoïte|Gemme|3|1800
+Diamant rouge|Gemme|4|40000
+Pallasite|Autre|4|500
+Émeraude Trapiche|Gemme|4|3000
+Sélénite géante|Minéral|4|5
+Squelette de tyrannosaure|Fossile|4|0
+Bivalve fossile|Fossile|1|0
+Gastéropode fossile|Fossile|1|0
+Orthocère|Fossile|1|0
+Éponge fossile|Fossile|1|0
+Empreinte de feuille|Fossile|1|0
+Nautile fossile|Fossile|1|0
+Piquant d’oursin|Fossile|1|0
+Terrier fossile|Fossile|1|0
+Pecten fossile|Fossile|1|0
+Dent de poisson fossile|Fossile|1|0
+Euryptéride|Fossile|2|0
+Écorce de lépidodendron|Fossile|2|0
+Calamite|Fossile|2|0
+Empreinte de dinosaure|Fossile|2|0
+Vertèbre de dinosaure|Fossile|2|0
+Dent d’ichtyosaure|Fossile|2|0
+Vertèbre de plésiosaure|Fossile|2|0
+Dent de mosasaure|Fossile|2|0
+Carapace de tortue fossile|Fossile|2|0
+Crabe fossile|Fossile|2|0
+Étoile de mer fossile|Fossile|2|0
+Rudiste|Fossile|2|0
+Ammonite pyriteuse|Fossile|2|0
+Molaire de mammouth|Fossile|2|0
+Griffe de dinosaure|Fossile|3|0
+Corne de tricératops|Fossile|3|0
+Crâne de smilodon|Fossile|3|0
+Griffe de mégathérium|Fossile|3|0
+Paracératherium|Fossile|3|0
+Dunkleosteus|Fossile|3|0
+Anomalocaris|Fossile|3|0
+Ichtyosaure|Fossile|3|0
+Aile de ptérosaure|Fossile|3|0
+Libellule géante|Fossile|3|0
+Vertèbre de diplodocus|Fossile|3|0
+Méduse fossile|Fossile|3|0
+Tiktaalik|Fossile|3|0
+Archéoptéryx|Fossile|4|0
+Mammouth congelé|Fossile|4|0
+Squelette de diplodocus|Fossile|4|0
+Lucy (australopithèque)|Fossile|4|0
+Spinosaure|Fossile|4|0
+Bauxite|Roche|1|0.0006
+Pyrolusite|Minéral|1|0.01
+Ilménite|Minéral|1|0.01
+Rutile|Minéral|2|0.3
+Chromite|Minéral|2|0.05
+Pentlandite|Minéral|2|0.2
+Sylvite|Minéral|1|0.002
+Borax|Minéral|1|0.004
+Anhydrite|Minéral|1|0.003
+Bornite|Minéral|1|0.03
+Apatite|Minéral|1|0.01
+Molybdénite|Minéral|2|0.2
+Orpiment|Minéral|2|0.8
+Réalgar|Minéral|2|0.6
+Hémimorphite|Minéral|2|0.2
+Wulfénite|Minéral|2|1.5
+Bismuth natif|Minéral|2|0.6
+Corindon|Minéral|2|0.1
+Vivianite|Minéral|2|2
+Ulexite|Minéral|2|0.4
+Stéatite|Roche|1|0.0008
+Diatomite|Roche|1|0.0005
+Tourbe|Roche|1|0.0002
+Anthracite|Roche|1|0.0008
+Pierre de soleil|Gemme|2|3
+Iolite|Gemme|2|15
+Amétrine|Gemme|2|6
+Chrysoprase|Gemme|2|8
+Héliodore|Gemme|2|10
+Opale de feu|Gemme|2|12
+Kunzite|Gemme|3|90
+Rubellite|Gemme|3|80
+Sugilite|Gemme|3|60
+Charoïte|Gemme|3|70
+Rubis étoilé|Gemme|3|120
+Jadéite impériale|Gemme|4|1200
+Padparadscha|Gemme|4|1500
+Moldavite|Autre|3|40
+Verre du désert libyen|Autre|3|30
+Fulgurite|Autre|3|10
+Géode d’améthyste|Autre|2|1

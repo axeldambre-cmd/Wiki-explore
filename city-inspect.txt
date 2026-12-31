@@ -1,0 +1,6 @@
+{
+  "resources": 225,
+  "moduleSha256": "6acd77c2d6aea79d4dd28753308e6933cde33508facfb89057a4be52ef0a6286",
+  "moduleCharacters": 20455,
+  "cacheV56": true
+}
