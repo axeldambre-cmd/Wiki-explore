@@ -1,0 +1,122 @@
+name: Appliquer les recettes de la ville
+on:
+  push:
+    paths:
+      - ".github/workflows/apply-city.yml"
+      - "city-module-new.js"
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  apply:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Remplacer le module et préparer les contrôles
+        run: |
+          python3 - <<'PY'
+          from pathlib import Path
+          import re, hashlib, json
+          index_path = Path('index.html')
+          text = index_path.read_text(encoding='utf-8')
+          module = Path('city-module-new.js').read_text(encoding='utf-8')
+          match = re.search(r'// INDUSTRY_MODULE_START\n([\s\S]*?)\n// INDUSTRY_MODULE_END', text)
+          if not match:
+              raise SystemExit('Marqueurs du module industriel introuvables')
+          old = match.group(1)
+          old_hash = hashlib.sha256(old.encode()).hexdigest()
+          new_hash = hashlib.sha256(module.encode()).hexdigest()
+          if old_hash != '6acd77c2d6aea79d4dd28753308e6933cde33508facfb89057a4be52ef0a6286':
+              raise SystemExit(f'Module distant inattendu: {old_hash}')
+          if new_hash != '15c421b0cbd34fd21990359be259b5e54ab998bf1056ee857917166404040ae8':
+              raise SystemExit(f'Module à appliquer inattendu: {new_hash}')
+          text = text[:match.start(1)] + module + text[match.end(1):]
+          index_path.write_text(text, encoding='utf-8')
+          sw_path = Path('sw.js')
+          sw = sw_path.read_text(encoding='utf-8')
+          if 'collections-v56' not in sw:
+              raise SystemExit('Cache collections-v56 introuvable')
+          sw = sw.replace('collections-v56', 'collections-v57')
+          sw_path.write_text(sw, encoding='utf-8')
+          scripts = []
+          for attrs, body in re.findall(r'<script([^>]*)>([\s\S]*?)</script>', text):
+              if 'src=' in attrs or 'application/json' in attrs or 'text/template' in attrs:
+                  continue
+              if body.strip():
+                  scripts.append(body)
+          if not scripts:
+              raise SystemExit('Aucun script inline trouvé')
+          scripts.sort(key=len, reverse=True)
+          Path('/tmp/wiki-main.js').write_text(scripts[0], encoding='utf-8')
+          start = module.index('const INDUSTRY_TIER_INFO')
+          end = module.index('function industryAddEnergy')
+          Path('city-recipes-runtime.js').write_text(module[start:end], encoding='utf-8')
+          def names(declaration, cat):
+              found = re.search(r'const\s+' + re.escape(declaration) + r'\s*=\s*`([\s\S]*?)`;', text)
+              if not found:
+                  raise SystemExit(f'{declaration} introuvable')
+              return [{'n': line.split('|')[0], 'cat': cat} for line in found.group(1).strip().splitlines() if line.strip()]
+          mine = names('MINE_RAW', 'Minéral') + names('PLANT_RAW', 'Plante')
+          Path('city-mine-names.json').write_text(json.dumps(mine, ensure_ascii=False), encoding='utf-8')
+          Path('city-apply-context.json').write_text(json.dumps({
+              'oldHash': old_hash,
+              'newHash': new_hash,
+              'mainScriptCharacters': len(scripts[0]),
+              'inlineScripts': len(scripts),
+              'mineResources': len(mine),
+              'cacheV57': 'collections-v57' in sw,
+              'cacheV56Remaining': 'collections-v56' in sw or 'collections-v56' in text
+          }, ensure_ascii=False, indent=2), encoding='utf-8')
+          PY
+      - name: Vérifier la syntaxe JavaScript
+        run: |
+          node --check city-module-new.js
+          node --check /tmp/wiki-main.js
+      - name: Valider les recettes avec les ressources réelles
+        run: |
+          node - <<'JS'
+          const fs = require('fs');
+          const vm = require('vm');
+          const MINE = JSON.parse(fs.readFileSync('city-mine-names.json', 'utf8'));
+          const context = { MINE, console };
+          vm.createContext(context);
+          const code = fs.readFileSync('city-recipes-runtime.js', 'utf8') +
+            '\n;globalThis.result = { validation: INDUSTRY_VALIDATION, recipes: INDUSTRY_RECIPES };';
+          vm.runInContext(code, context, { filename: 'city-recipes-runtime.js' });
+          const result = context.result;
+          fs.writeFileSync('city-validation.json', JSON.stringify({
+            validation: result.validation,
+            samples: [1, 2, 3, 4, 5].map(tier => {
+              const items = result.recipes.filter(recipe => recipe.tier === tier);
+              return { tier, first: items[0] && items[0].name, last: items[items.length - 1] && items[items.length - 1].name };
+            })
+          }, null, 2), 'utf8');
+          if (!result.validation.ok || result.validation.count !== 300) {
+            console.error(result.validation.errors);
+            process.exit(1);
+          }
+          JS
+      - name: Consolider le rapport et publier
+        run: |
+          python3 - <<'PY'
+          from pathlib import Path
+          import json, hashlib, re
+          context = json.loads(Path('city-apply-context.json').read_text(encoding='utf-8'))
+          validation = json.loads(Path('city-validation.json').read_text(encoding='utf-8'))
+          if not validation['validation']['ok']:
+              raise SystemExit(validation['validation']['errors'])
+          text = Path('index.html').read_text(encoding='utf-8')
+          module = re.search(r'// INDUSTRY_MODULE_START\n([\s\S]*?)\n// INDUSTRY_MODULE_END', text).group(1)
+          context['publishedModuleHash'] = hashlib.sha256(module.encode()).hexdigest()
+          context['validation'] = validation
+          if context['publishedModuleHash'] != context['newHash']:
+              raise SystemExit('Le module publié ne correspond pas au module validé')
+          if context['cacheV56Remaining'] or not context['cacheV57']:
+              raise SystemExit('Le cache n’a pas été migré correctement')
+          Path('city-apply-report.txt').write_text(json.dumps(context, ensure_ascii=False, indent=2), encoding='utf-8')
+          PY
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add index.html sw.js city-apply-report.txt
+          git commit -m "Adapter les 300 recettes aux époques de la ville"
+          git push
