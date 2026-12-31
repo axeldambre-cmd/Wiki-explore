@@ -27,9 +27,21 @@ jobs:
           Path('city-resources.txt').write_text('\n'.join(rows), encoding='utf-8')
           module = re.search(r'// INDUSTRY_MODULE_START\n([\s\S]*?)\n// INDUSTRY_MODULE_END', text)
           module_text = module.group(1) if module else ''
-          Path('city-module-current.js').write_text(module_text, encoding='utf-8')
+          Path('city-module-current.js',).write_text(module_text, encoding='utf-8')
+          declarations = list(dict.fromkeys(re.findall(r'\bconst\s+([A-Z][A-Z0-9_]+_RAW)\s*=', text)))
+          details = []
+          for name in declarations:
+              match = re.search(r'\bconst\s+' + re.escape(name) + r'\s*=\s*`([\s\S]*?)`;', text)
+              content = match.group(1) if match else ''
+              details.append('===== ' + name + ' =====\n' + (content[:6000] if content else 'Declaration non textuelle'))
+          Path('city-raw-declarations.txt').write_text('\n\n'.join(details), encoding='utf-8')
+          operations = []
+          for match in re.finditer(r'MINE\.push|MINE\s*=|PLANTE|FLORE|FLORA|HERBIER', text):
+              operations.append(text[max(0, match.start()-250):match.start()+700])
+          Path('city-mine-operations.txt').write_text('\n\n-----\n\n'.join(operations[:80]), encoding='utf-8')
           report = {
               'resources': len(rows),
+              'rawDeclarations': declarations,
               'moduleSha256': hashlib.sha256(module_text.encode()).hexdigest(),
               'moduleCharacters': len(module_text),
               'cacheV56': 'collections-v56' in Path('sw.js').read_text(encoding='utf-8')
@@ -40,6 +52,6 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add city-resources.txt city-module-current.js city-inspect.txt
-          git commit -m "Inspecter les ressources pour les recettes ville" || echo "Aucun changement"
+          git add city-resources.txt city-module-current.js city-inspect.txt city-raw-declarations.txt city-mine-operations.txt
+          git commit -m "Inspecter toutes les ressources ville" || echo "Aucun changement"
           git push
