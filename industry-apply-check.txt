@@ -4,9 +4,9 @@ Erreurs: [
   "Préparation du test catalogue réel: MINE ne commence pas par un tableau/objet"
 ]
 
-Module: 20433 caractères
+Module: 20455 caractères
 
-Index avant/après: 1150012 / 1170996
+Index avant/après: 1150012 / 1171018
 
 Cache v56 index/sw: False / True
 
@@ -14,6 +14,22 @@ Test catalogue réel:
 
 
 node --check: code 0
+
+===== DECLARATION MINE =====
+const MINE = MINE_RAW.trim().split('\n').map(l => {
+  const a = l.split('|');
+  return { n: a[0], cat: a[1], r: +a[2], p: +a[3], u: a[4], lo: +a[5], hi: +a[6], reg: a[7] === 'ALL' ? null : a[7].split(','), rel: a[8].split(','), tl: a[9].split(','), col: a[10], note: a[11], mu: a[1] === 'Fossile', room: a[1] === 'Fossile' ? 'fossile' : null };
+});
+const EUR_B = 'FR,UK,DE,ES,IT,EE,GR,SC,TR,RU';
+const ARCH_REG = { 'Herminette en pierre polie': 'AU,NZ', 'Hameçon en nacre polynésien': 'NZ', 'Boomerang ancien': 'AU', 'Poterie Lapita': 'NZ', 'Hei-tiki maori': 'NZ', 'Statue moai de l’île de Pâques': 'NZ', 'Disque de Nebra': 'DE', 'Homme des glaces (Ötzi)': 'DE,IT', 'Vénus paléolithique': EUR_B + ',KZ', 'Épée de l’âge du bronze': EUR_B + ',ME,CN', 'Hache à douille en bronze': EUR_B, 'Épingle en bronze': EUR_B + ',ME', 'Anneau de bronze': EUR_B + ',ME',
+  'Biface acheuléen': 'MA,EG,AO,CD,AE,AA,ZA,ES,FR,UK,DE,IT,GR,TR,ME,IN,AF', 'Flûte en os': 'FR,DE,ES,IT,EE,RU,CN', 'Lampe à graisse en pierre': 'FR,ES,DE,IT,UK',
+  'Pierre de Rosette': 'EG', 'Trésor de Toutânkhamon': 'EG', 'Porte d’Ishtar': 'ME', 'Code de Hammurabi': 'ME', 'Tapis d’Ardabil': 'ME,TR', 'Mécanisme d’Anticythère': 'GR', 'Victoire de Samothrace': 'GR', 'Trésor de Boscoreale': 'IT',
+  'Soldat de terre cuite': 'CN', 'Armure de jade de Liu Sheng': 'CN', 'Trésor de Sutton Hoo': 'UK', 'Pièces d’échecs de Lewis': 'UK,SC', 'Masque funéraire de Pakal': 'MX', 'Seigneur de Sipán': 'PE', 'Couteau cérémoniel tumi': 'PE', 'Huaco mochica': 'PE', 'Figurine d’or tairona': 'CO',
+  'Masque de jade maya': 'MX,AC', 'Couteau de silex aztèque': 'MX', 'Obélisque d’Aksoum': 'AE', 'Pièce d’or d’Aksoum': 'AE', 'Plaque de bronze du Bénin': 'AO', 'Oiseau du Grand Zimbabwe': 'AA', 'Trésor de la reine Amanishakheto': 'EG,AE', 'Bijou d’or de Méroé': 'EG,AE', 'Statue Nok': 'AO', 'Couronne de Constantin IX Monomaque': 'TR,GR,EE' };
+for (const l of ARCH_RAW.trim().split('\n')) {
+  const [room, n, r, ico, ck, note] = l.split('|'), R = ROOMS[room];
+  const ATL = { pointe: 'tr,pe', galet: 'tr,pe', roche: 'tr,pe', hache: 'tr,pe', coquillage: 'tr,pe', vase: 'br,tr', tablette: 'br,tr', rouleau: 'br,tr', colonne: 'br,tr', piece: 'de,ta', bague: 'de,ta', gemme: 'de,ta', epee: 'de,ta', bouclier: 'de,ge', etoile: 'de,ta', masque: 'br,ge', couronne: 'br,ge' };
+  MINE.push({ n, cat: 'Archéologie', r: +r, p: 0, u: 'pcs', lo: 1, hi: +r === 1 ? 3 : +r === 2 ? 2 : 1, reg: R.reg ? R.reg.split(',') : REGIONS.map(x => x[0]), rel: R.rel.split(','), tl: [...n
 
 ===== mload =====
 function mload() {
@@ -127,12 +143,12 @@ async function snapshotData() {
 
 ===== restoreData =====
 async function restoreData(data) {
+  if (!data || data.app !== 'mes-collections') throw new Error('Sauvegarde non reconnue');
+
   if (data && Object.prototype.hasOwnProperty.call(data, 'industry')) {
     if (data.industry === null || data.industry === undefined) localStorage.removeItem(INDUSTRY_KEY);
     else localStorage.setItem(INDUSTRY_KEY, data.industry);
-  } else localStorage.removeItem(INDUSTRY_KEY);
-  if (!data || data.app !== 'mes-collections') throw new Error('Sauvegarde non reconnue');
-  for (const c of await getAll('collections')) await del('collections', c.id);
+  } else localStorage.removeItem(INDUSTRY_KEY);  for (const c of await getAll('collections')) await del('collections', c.id);
   for (const i of await getAll('items')) await del('items', i.id);
   for (const c of data.collections || []) await put('collections', c);
   for (const i of data.items || []) await put('items', i);
