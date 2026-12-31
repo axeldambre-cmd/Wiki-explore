@@ -1,8 +1,6 @@
-Statut: ECHEC
+Statut: OK
 
-Erreurs: [
-  "Préparation du test catalogue réel: MINE ne commence pas par un tableau/objet"
-]
+Erreurs: []
 
 Module: 20455 caractères
 
@@ -11,9 +9,29 @@ Index avant/après: 1150012 / 1171018
 Cache v56 index/sw: False / True
 
 Test catalogue réel:
+{"count":300,"validation":{"ok":true,"count":300,"errors":[]},"levels":[60,60,60,60,60]}
 
 
 node --check: code 0
+
+===== DECLARATION MINE_RAW =====
+const MINE_RAW = `
+Quartz|Minéral|1|0.01|g|100|3000|ALL|M,R,P|pi,ma,pe,ta|#d8d2e8|Le minéral le plus répandu à la surface de la Terre : on en trouve presque partout, dans les roches et dans le sable des rivières.
+Calcite|Minéral|1|0.01|g|100|2000|ALL|G,M,P|ma,pi|#efe6c8|Elle forme les calcaires et tapisse les grottes (stalactites). Facile à rayer, elle réagit au vinaigre.
+Granite|Roche|1|0.0005|g|3000|20000|ALL|M|pi,fo|#b9a79a|Roche des montagnes anciennes, refroidie lentement sous terre ; on la reconnaît à ses grains visibles.
+Calcaire|Roche|1|0.0003|g|3000|20000|ALL|P,M,C|pi,pe|#e4dccb|Roche née de coquilles et de boues marines accumulées : falaises, plaines et collines en sont faites.
+Basalte|Roche|1|0.0005|g|3000|20000|IS,IT,US,MX,ID,JP,AE,NZ,IN,BR,CN,RU,MG|V,M|pi,fo,ma|#4b4f54|Roche volcanique sombre, issue de coulées de lave refroidies.
+Grès|Roche|1|0.0004|g|3000|15000|ALL|D,P,M|pi,pe|#d3a76f|Du sable cimenté : on le trouve dans les déserts, les falaises et les anciennes plages.
+Argile|Roche|1|0.0002|g|5000|30000|ALL|P,R|pe|#b77c5a|Une roche très fine qui se modèle quand elle est mouillée, au fond des vallées et des plaines.
+Silex|Roche|1|0.002|g|500|5000|FR,UK,DE,SC,ES,US,IT,AU,EG|C,P|pe,ma|#7b7467|Dans la craie, il forme des rognons très durs : la matière des premiers outils de l’humanité.
+Gypse|Minéral|1|0.002|g|500|5000|ES,FR,IT,US,MX,TR,IN,CN,AU,ME,EG,DE|P,D,G|pe,pi|#f1eee3|Un minéral si tendre qu’on le raye à l’ongle ; il se forme quand des mers peu profondes s’évaporent.
+Mica|Minéral|1|0.01|g|100|1500|IN,BR,US,MG,CN,RU,CA|M|pi,ma|#a8a58f|Il se détache en fines feuilles brillantes ; l’Inde en est un grand producteur.
+Feldspath|Minéral|1|0.002|g|500|5000|ALL|M|pi,ma|#e3b8a0|Le groupe de minéraux le plus abondant de la croûte terrestre ; il colore le granite en rose.
+Ardoise|Roche|1|0.001|g|2000|15000|FR,UK,ES,DE,BR,CN,US,CA|M|pi,ma|#5d6670|Roche feuilletée qui se débite en plaques : parfaite pour les toits.
+Marbre|Roche|1|0.001|g|2000|15000|IT,ES,TR,CN,IN,BR,FR,EG|M|pi,fo|#ece9e1|Du calcaire transformé par la chaleur et la pression, poli et sculpté depuis l’Antiquité.
+Pierre ponce|Roche|1|0.001|g|300|3000|IS,IT,ID,JP,NZ,MX,US,TR|V,C|pe,ma|#c8c3b6|Une lave pleine de bulles, si légère qu’elle flotte sur l’eau.
+Pyrite|Minéral|1|0.05|g|50|800|ES,PE,US,IT,CN,ZA,MX,FR,CO|M,G,P|ma,pi|#d4b44a|L’« or des fous » : jaune et brillante, mais bien plus dure et cassante que l’or.
+Hématite|Minéral|1|0.01|g|200|3000|BR,AU,CA,US,CN,IN,RU,ZA,SC,AO|M,P|pi,fo|#6b3b3
 
 ===== DECLARATION MINE =====
 const MINE = MINE_RAW.trim().split('\n').map(l => {
@@ -30,6 +48,7 @@ for (const l of ARCH_RAW.trim().split('\n')) {
   const [room, n, r, ico, ck, note] = l.split('|'), R = ROOMS[room];
   const ATL = { pointe: 'tr,pe', galet: 'tr,pe', roche: 'tr,pe', hache: 'tr,pe', coquillage: 'tr,pe', vase: 'br,tr', tablette: 'br,tr', rouleau: 'br,tr', colonne: 'br,tr', piece: 'de,ta', bague: 'de,ta', gemme: 'de,ta', epee: 'de,ta', bouclier: 'de,ge', etoile: 'de,ta', masque: 'br,ge', couronne: 'br,ge' };
   MINE.push({ n, cat: 'Archéologie', r: +r, p: 0, u: 'pcs', lo: 1, hi: +r === 1 ? 3 : +r === 2 ? 2 : 1, reg: R.reg ? R.reg.split(',') : REGIONS.map(x => x[0]), rel: R.rel.split(','), tl: [...n
+Test catalogue réel: code 0
 
 ===== mload =====
 function mload() {
