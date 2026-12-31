@@ -1,0 +1,15 @@
+image: alpine:latest
+
+stages:
+  - deploy
+
+pages:
+  stage: deploy
+  script:
+    - mkdir -p public
+    - cp index.html manifest.webmanifest sw.js icon-192.png icon-512.png icon-maskable-512.png public/
+  artifacts:
+    paths:
+      - public
+  only:
+    - main
