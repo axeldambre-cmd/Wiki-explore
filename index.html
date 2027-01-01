@@ -10693,6 +10693,15 @@ let campLastSingle = null, campGestureStart = null, campPinch = null;
 let campPressTile = -1, campMoved = false;
 const CAMP_VIEW_CACHE = new Map();
 const campClamp = (value, min, max) => Math.min(max, Math.max(min, value));
+function campRealDayTime(date = new Date()) {
+  return date.getHours() + date.getMinutes() / 60 + date.getSeconds() / 3600 + date.getMilliseconds() / 3600000;
+}
+function campUseRealDayTime(c = campState, date = new Date()) {
+  const value = campRealDayTime(date);
+  if (c) c.dayTime = value;
+  campDayTime = value;
+  return value;
+}
 const campDistance = (a, b) => Math.hypot(a.x - b.x, a.y - b.y);
 const campMidpoint = (a, b) => ({ x: (a.x + b.x) / 2, y: (a.y + b.y) / 2 });
 const campPointerAngle = (a, b) => Math.atan2(b.y - a.y, b.x - a.x) * 180 / Math.PI;
@@ -10915,7 +10924,7 @@ function campDayPalette(value) {
 function campFormatDayTime(value) {
   const hour = campClamp(+value || 0, 0, 24);
   if (hour === 24) return '24:00';
-  const minutes = Math.round(hour * 60), h = Math.floor(minutes / 60) % 24, m = minutes % 60;
+  const minutes = Math.floor(hour * 60 + 1e-6), h = Math.floor(minutes / 60) % 24, m = minutes % 60;
   return `${String(h).padStart(2, '0')}:${String(m).padStart(2, '0')}`;
 }
 function campDayLabel(value) {
@@ -11042,6 +11051,7 @@ function campSvg(c, now = Date.now()) {
 }
 function campDraw() {
   const wrap = $('#camp-svg-wrap'); if (!wrap || !campState) return;
+  campUseRealDayTime();
   campSetNextTarget(campState);
   wrap.innerHTML = campSvg(campState);
   const rotationLabel = $('#camp-rotation-label');
@@ -11057,7 +11067,7 @@ function campDraw() {
 function campSaveAnimal() {
   if (!campState) return;
   const latest = mload(); campNormalize(latest);
-  latest.camp.dayTime = campDayTime;
+  latest.camp.dayTime = campRealDayTime();
   if (campState.animal) latest.camp.animal = campState.animal;
   msave(latest);
 }
@@ -11206,6 +11216,7 @@ async function vCampement() {
     const button = $('#camp-unlock'); if (button) button.onclick = campUnlock;
     return;
   }
+  campUseRealDayTime(c);
   if (campSyncAnimal(s, c, context) || changed) msave(s);
   campState = c; campGame = s; campSelected = -1; campDayTime = c.dayTime;
   const chosen = campChooseAnimal(context), tipi = c.cells.some(z => z.o === 'tipi'), house = c.cells.some(z => z.o === 'house');
@@ -11213,7 +11224,7 @@ async function vCampement() {
     <div class="cashbar"><span>💰 <b id="camp-cash">${fmtEur(s.cash)}</b></span><span style="font-size:13px">↻ <b id="camp-rotation-label">${((Math.round(campRotation) % 360) + 360) % 360}°</b> · 🏕️ 8 × 8</span></div>
     <div class="wtxt" style="padding:10px 12px"><b>${esc(chosen.m.emo || '🐾')} ${esc(chosen.m.n)}</b><br><small>Animal choisi pour : <b>${esc(context.label)}</b> · selon le ${esc(context.source)}. Il change si tu explores un autre pays.</small></div>
     <div id="camp-svg-wrap" style="touch-action:none;user-select:none"></div>
-    <div class="wtxt" style="margin:10px 0;padding:10px 12px"><label for="camp-day-time" style="display:flex;justify-content:space-between;gap:10px;align-items:center"><b>Moment de la journée</b><span id="camp-day-label">${campDayLabel(c.dayTime)}</span></label><input id="camp-day-time" type="range" min="0" max="24" step="0.05" value="${c.dayTime}" aria-label="Moment de la journée, de 0 à 24 heures" style="width:100%;margin-top:10px;touch-action:pan-x"><small>Fais glisser la réglette : le ciel et la luminosité changent. Ton choix est sauvegardé.</small></div>
+    <div class="wtxt" style="margin:10px 0;padding:10px 12px"><div style="display:flex;justify-content:space-between;gap:10px;align-items:center"><b>Cycle jour–nuit réel</b><span id="camp-day-label">${campDayLabel(c.dayTime)}</span></div><small>L’heure locale de ton appareil commande le ciel et la luminosité. Ils changent tout seuls au fil de la journée.</small></div>
     <div class="row" style="margin:8px 0;justify-content:center"><button class="btn sec" id="camp-rot-l" aria-label="Tourner à gauche">↶</button><button class="btn sec" id="camp-zoom-out" aria-label="Zoom arrière">−</button><button class="btn sec" id="camp-zoom-in" aria-label="Zoom avant">+</button><button class="btn sec" id="camp-rot-r" aria-label="Tourner à droite">↷</button></div>
     <div class="row"><button class="btn ${campCreate ? '' : 'sec'}" id="camp-mode" style="flex:1">${campCreate ? '✅ Mode création actif' : '🛠️ Passer en mode création'}</button></div>
     ${campCreate ? `<div class="wtxt" style="margin-top:10px;padding:10px"><b>Choisis une action, puis touche une case.</b><br><small>1 doigt glissé : déplacer · 2 doigts : zoomer et tourner librement.<br>Monter ou descendre ajuste gratuitement les 8 voisins si nécessaire, pour garder au maximum 1 niveau d’écart, diagonales comprises. Les retraits sont gratuits.</small></div><div class="chips">${Object.entries(CAMP_TOOL_INFO).map(([key, info]) => `<button class="chip ${campTool === key ? 'on' : ''}" data-camp-tool="${key}">${info[0]} ${info[1]}<br><small>${info[2] ? fmtEur(info[2]) : 'Gratuit'}${key === 'tipi' && tipi ? ' · déjà posé' : key === 'house' && house ? ' · déjà posée' : ''}</small></button>`).join('')}</div><p class="hint" id="camp-selected">Touche une case pour commencer.</p>` : `<p class="hint">1 doigt : déplacer · 2 doigts : zoomer et tourner librement.<br>Touche une case pour l’examiner. Les boutons ↶ ↷ et + − restent disponibles.</p>`}
@@ -11222,15 +11233,6 @@ async function vCampement() {
   campDraw();
   const wrap = $('#camp-svg-wrap');
   campBindGestures(wrap);
-  const daySlider = $('#camp-day-time');
-  if (daySlider) {
-    daySlider.oninput = () => {
-      campDayTime = campClamp(+daySlider.value || 0, 0, 24);
-      campState.dayTime = campDayTime;
-      campDraw();
-    };
-    daySlider.onchange = () => { campState.dayTime = campDayTime; campSaveAnimal(); };
-  }
   $('#camp-mode').onclick = () => { campCreate = !campCreate; campSelected = -1; vCampement(); };
   $('#camp-rot-l').onclick = () => { campRotation = (campRotation + 270) % 360; campDraw(); };
   $('#camp-rot-r').onclick = () => { campRotation = (campRotation + 90) % 360; campDraw(); };
