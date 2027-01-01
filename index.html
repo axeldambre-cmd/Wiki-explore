@@ -10595,40 +10595,107 @@ const CAMP_TOOL_INFO = {
   house: ['🏠', 'Maison', 2000], erase: ['🧽', 'Retirer', 0]
 };
 const CAMP_TILE_W = 56, CAMP_TILE_H = 28, CAMP_LEVEL_H = 15, CAMP_BASE = -0.6;
+const CAMP_MIN_ZOOM = 0.55, CAMP_MAX_ZOOM = 3;
+const CAMP_NEIGHBORS = [
+  { dx: 0, dy: -1 }, { dx: 1, dy: -1 }, { dx: 1, dy: 0 }, { dx: 1, dy: 1 },
+  { dx: 0, dy: 1 }, { dx: -1, dy: 1 }, { dx: -1, dy: 0 }, { dx: -1, dy: -1 }
+];
 const CAMP_ANIMAL_HEIGHT = 20;
 let campCreate = false, campTool = 'up', campRotation = 0, campZoom = 1;
+let campPan = { x: 0, y: 0 }, campDayTime = 12;
 let campTimer = null, campState = null, campGame = null, campSelected = -1;
+const campPointers = new Map();
+let campLastSingle = null, campGestureStart = null, campPinch = null;
+let campPressTile = -1, campMoved = false;
 const CAMP_VIEW_CACHE = new Map();
+const campClamp = (value, min, max) => Math.min(max, Math.max(min, value));
+const campDistance = (a, b) => Math.hypot(a.x - b.x, a.y - b.y);
+const campMidpoint = (a, b) => ({ x: (a.x + b.x) / 2, y: (a.y + b.y) / 2 });
+const campPointerAngle = (a, b) => Math.atan2(b.y - a.y, b.x - a.x) * 180 / Math.PI;
+const campSignedAngleDelta = (current, previous) => ((current - previous + 540) % 360) - 180;
 
 function campBlank() {
-  return { v: 1, unlocked: false, cells: Array.from({ length: 64 }, () => ({ h: 0, w: false, o: null })), animal: null };
+  return { v: 1, unlocked: false, cells: Array.from({ length: 64 }, () => ({ h: 0, w: false, o: null })), animal: null, dayTime: 12 };
+}
+function campRelaxSlopes(cells) {
+  for (let iteration = 0; iteration < CAMP_SIZE * CAMP_SIZE * 8; iteration++) {
+    let changed = false;
+    for (let y = 0; y < CAMP_SIZE; y++) for (let x = 0; x < CAMP_SIZE; x++) {
+      const cell = cells[y * CAMP_SIZE + x];
+      for (const direction of CAMP_NEIGHBORS) {
+        const nx = x + direction.dx, ny = y + direction.dy;
+        if (nx < 0 || nx >= CAMP_SIZE || ny < 0 || ny >= CAMP_SIZE) continue;
+        const neighbor = cells[ny * CAMP_SIZE + nx];
+        const difference = cell.h - neighbor.h;
+        if (difference > 1) { cell.h--; changed = true; }
+        else if (difference < -1) { cell.h++; changed = true; }
+      }
+    }
+    if (!changed) break;
+  }
+  return cells;
 }
 function campNormalize(s) {
   const blank = campBlank();
   if (!s.camp || typeof s.camp !== 'object') { s.camp = blank; return true; }
   const c = s.camp, old = JSON.stringify(c);
   c.v = 1; c.unlocked = !!c.unlocked;
+  c.dayTime = campClamp(Number.isFinite(+c.dayTime) ? +c.dayTime : 12, 0, 24);
   if (!Array.isArray(c.cells) || c.cells.length !== 64) c.cells = blank.cells;
   c.cells = c.cells.map(cell => ({
     h: Math.max(0, Math.min(5, Math.round(+cell?.h || 0))),
     w: !!cell?.w,
     o: ['tree', 'fire', 'tipi', 'house'].includes(cell?.o) ? cell.o : null
   }));
+  campRelaxSlopes(c.cells);
   if (c.animal && (!Number.isFinite(+c.animal.x) || !Number.isFinite(+c.animal.y))) c.animal = null;
   return old !== JSON.stringify(c);
 }
 function campRandomCells() {
-  let a = Array.from({ length: 64 }, () => Math.floor(Math.random() * 3));
-  const at = (x, y) => y >= 0 && y < 8 && x >= 0 && x < 8 ? a[y * 8 + x] : 0;
-  for (let pass = 0; pass < 4; pass++) {
-    const next = a.slice();
-    for (let y = 0; y < 8; y++) for (let x = 0; x < 8; x++) {
-      const near = [at(x, y), at(x - 1, y), at(x + 1, y), at(x, y - 1), at(x, y + 1)];
-      next[y * 8 + x] = Math.max(0, Math.min(3, Math.round(near.reduce((p, n) => p + n, 0) / near.length)));
-    }
-    a = next;
+  let values = Array.from({ length: CAMP_SIZE }, () => Array.from({ length: CAMP_SIZE }, () => Math.random()));
+  for (let pass = 0; pass < 3; pass++) {
+    values = values.map((row, y) => row.map((value, x) => {
+      let sum = value, count = 1;
+      for (const direction of CAMP_NEIGHBORS) {
+        const nx = x + direction.dx, ny = y + direction.dy;
+        if (nx < 0 || nx >= CAMP_SIZE || ny < 0 || ny >= CAMP_SIZE) continue;
+        sum += values[ny][nx]; count++;
+      }
+      return sum / count;
+    }));
   }
-  return a.map(h => ({ h, w: false, o: null }));
+  const flat = values.flat(), min = Math.min(...flat), max = Math.max(...flat);
+  const range = Math.max(0.0001, max - min);
+  const cells = values.flat().map(value => ({
+    h: Math.round((value - min) / range * 3), w: false, o: null
+  }));
+  return campRelaxSlopes(cells);
+}
+function campWithChangedLevel(c, x, y, delta) {
+  const next = c.cells.map(cell => ({ ...cell }));
+  const index = y * CAMP_SIZE + x, currentLevel = next[index].h;
+  const nextLevel = campClamp(currentLevel + delta, 0, 5);
+  const direction = Math.sign(nextLevel - currentLevel);
+  if (!direction) return c.cells;
+  next[index].h = nextLevel;
+  const queue = [{ x, y }];
+  for (let queueIndex = 0; queueIndex < queue.length; queueIndex++) {
+    const current = queue[queueIndex];
+    const level = next[current.y * CAMP_SIZE + current.x].h;
+    for (const neighbor of CAMP_NEIGHBORS) {
+      const nx = current.x + neighbor.dx, ny = current.y + neighbor.dy;
+      if (nx < 0 || nx >= CAMP_SIZE || ny < 0 || ny >= CAMP_SIZE) continue;
+      const neighborIndex = ny * CAMP_SIZE + nx;
+      if (direction > 0 && next[neighborIndex].h < level - 1) {
+        next[neighborIndex].h = level - 1;
+        queue.push({ x: nx, y: ny });
+      } else if (direction < 0 && next[neighborIndex].h > level + 1) {
+        next[neighborIndex].h = level + 1;
+        queue.push({ x: nx, y: ny });
+      }
+    }
+  }
+  return next;
 }
 function campUnlock() {
   const s = mload();
@@ -10717,7 +10784,7 @@ function campProject(x, y, h = 0) {
   const { rx, ry } = campRotateGround(x, y);
   return { x: (rx - ry) * CAMP_TILE_W / 2, y: 72 + (rx + ry) * CAMP_TILE_H / 2 - h * CAMP_LEVEL_H };
 }
-function campDepth(x, y, h = 0) { const { rx, ry } = campRotateGround(x, y); return rx + ry + h * 1.7; }
+function campDepth(x, y, h = 0) { const { rx, ry } = campRotateGround(x, y); return rx + ry + (CAMP_TILE_H / CAMP_LEVEL_H) * h; }
 function campVertices(c) {
   const v = Array.from({ length: 9 }, () => Array(9).fill(0));
   for (let y = 0; y <= 8; y++) for (let x = 0; x <= 8; x++) for (let cy = y - 1; cy <= y; cy++) for (let cx = x - 1; cx <= x; cx++) {
@@ -10732,10 +10799,76 @@ function campElevation(v, x, y) {
   return w <= u ? e0 + (e1 - e0) * u + (e2 - e1) * w : e0 + (e2 - e3) * u + (e3 - e0) * w;
 }
 function campPoints(points) { return points.map(p => `${p.x.toFixed(2)},${p.y.toFixed(2)}`).join(' '); }
-function campStructureSvg(type, x, y) {
+const CAMP_DAY_KEYS = [
+  { h: 0, top: '#17243d', bottom: '#3c4657', light: 0.55, icon: '🌙', period: 'Nuit' },
+  { h: 5, top: '#27344d', bottom: '#8a6f67', light: 0.60, icon: '🌙', period: 'Nuit' },
+  { h: 7, top: '#8f8aa8', bottom: '#f2bd8f', light: 0.80, icon: '🌅', period: 'Aube' },
+  { h: 12, top: '#dff2fb', bottom: '#f7f1d7', light: 1, icon: '☀️', period: 'Journée' },
+  { h: 17, top: '#d7e5ef', bottom: '#f3d3a2', light: 0.95, icon: '🌤️', period: 'Fin de journée' },
+  { h: 19, top: '#7d6f91', bottom: '#e99a72', light: 0.72, icon: '🌇', period: 'Coucher du soleil' },
+  { h: 21, top: '#25324b', bottom: '#4b4b5c', light: 0.58, icon: '🌙', period: 'Soir' },
+  { h: 24, top: '#17243d', bottom: '#3c4657', light: 0.55, icon: '🌙', period: 'Nuit' }
+];
+function campMixColor(a, b, amount) {
+  const av = parseInt(a.slice(1), 16), bv = parseInt(b.slice(1), 16);
+  const channel = shift => Math.round(((av >> shift) & 255) * (1 - amount) + ((bv >> shift) & 255) * amount);
+  return '#' + [16, 8, 0].map(shift => channel(shift).toString(16).padStart(2, '0')).join('');
+}
+function campDayPalette(value) {
+  const hour = campClamp(+value || 0, 0, 24);
+  let a = CAMP_DAY_KEYS[0], b = CAMP_DAY_KEYS[CAMP_DAY_KEYS.length - 1];
+  for (let index = 0; index < CAMP_DAY_KEYS.length - 1; index++) {
+    if (hour >= CAMP_DAY_KEYS[index].h && hour <= CAMP_DAY_KEYS[index + 1].h) {
+      a = CAMP_DAY_KEYS[index]; b = CAMP_DAY_KEYS[index + 1]; break;
+    }
+  }
+  const amount = (hour - a.h) / Math.max(0.0001, b.h - a.h), source = amount < 0.5 ? a : b;
+  return {
+    top: campMixColor(a.top, b.top, amount), bottom: campMixColor(a.bottom, b.bottom, amount),
+    light: a.light + (b.light - a.light) * amount, icon: source.icon, period: source.period
+  };
+}
+function campFormatDayTime(value) {
+  const hour = campClamp(+value || 0, 0, 24);
+  if (hour === 24) return '24:00';
+  const minutes = Math.round(hour * 60), h = Math.floor(minutes / 60) % 24, m = minutes % 60;
+  return `${String(h).padStart(2, '0')}:${String(m).padStart(2, '0')}`;
+}
+function campDayLabel(value) {
+  const palette = campDayPalette(value);
+  return `${palette.icon} ${palette.period} · ${campFormatDayTime(value)}`;
+}
+function campWaterAngle(c, x, y) {
+  const from = campProject(x + 0.5, y + 0.5, 0);
+  for (const direction of CAMP_NEIGHBORS) {
+    const neighbor = campCellAt(c, x + direction.dx, y + direction.dy);
+    if (!neighbor?.w) continue;
+    const to = campProject(x + direction.dx + 0.5, y + direction.dy + 0.5, 0);
+    return Math.atan2(to.y - from.y, to.x - from.x) * 180 / Math.PI;
+  }
+  return 0;
+}
+function campWaterSvg(x, y, now = Date.now(), angle = 0) {
+  const t = now + x * 11 + y * 7;
+  const drift = Math.sin(t / 260) * 2.2, bob = Math.sin(t / 340) * 0.7;
+  const dash = -((t / 38) % 12);
+  const normalizedAngle = ((angle + 180) % 360 + 360) % 360 - 180;
+  return `<g class="camp-water-waves" data-flow-angle="${normalizedAngle.toFixed(2)}" transform="translate(${x.toFixed(2)} ${y.toFixed(2)}) rotate(${normalizedAngle.toFixed(2)})" pointer-events="none" fill="none" stroke="#e4f7ff" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round" opacity=".92"><g transform="translate(${drift.toFixed(2)} ${bob.toFixed(2)})"><path d="M-12-2Q-8-5-4-2T4-2T12-2M-7 4Q-3 1 1 4T9 4" opacity=".28"/><path class="camp-water-flow" d="M-12-2Q-8-5-4-2T4-2T12-2M-7 4Q-3 1 1 4T9 4" stroke-dasharray="7 5" stroke-dashoffset="${dash.toFixed(2)}"/></g></g>`;
+}
+function campFireSvg(x, y, now, dayLight = 1) {
+  const wave = Math.sin(now / 170) + 0.5 * Math.sin(now / 83);
+  const scaleX = 1 - wave * 0.045, scaleY = 1 + wave * 0.07;
+  const nightBoost = campClamp((1 - dayLight) / 0.45, 0, 1);
+  const glow = Math.min(1, 0.88 + wave * 0.06 + nightBoost * 0.35);
+  const radius = CAMP_TILE_W * 0.30 + wave * 1.2 + nightBoost * 2;
+  const outerRadius = CAMP_TILE_W * 0.50 + wave * 1.5 + nightBoost * 2, outerGlow = 0.2 + nightBoost * 0.34;
+  const spark = 0.5 + 0.5 * Math.sin(now / 240);
+  return `<g class="camp-fire" data-night-boost="${nightBoost.toFixed(2)}" transform="translate(${x.toFixed(2)} ${y.toFixed(2)})" pointer-events="none"><circle class="camp-fire-halo-outer" cx="0" cy="-8" r="${outerRadius.toFixed(2)}" fill="url(#camp-fire-glow)" opacity="${outerGlow.toFixed(3)}"/><circle class="camp-fire-light" data-light-radius="${radius.toFixed(2)}" data-light-opacity="${glow.toFixed(3)}" cx="0" cy="-8" r="${radius.toFixed(2)}" fill="url(#camp-fire-glow)" opacity="${glow.toFixed(3)}"/><ellipse class="camp-fire-ground-light" cx="0" cy="2" rx="${(CAMP_TILE_W * 0.42 + nightBoost * 4).toFixed(2)}" ry="${(CAMP_TILE_H * 0.28 + nightBoost * 2).toFixed(2)}" fill="#ffd86a" opacity="${(0.16 + nightBoost * 0.2).toFixed(3)}"/><ellipse cx="0" cy="1" rx="10" ry="3" fill="#263c2d" opacity=".18"/><path d="M-9-2L9-6M-9-6L9-2" stroke="#6b4028" stroke-width="3" stroke-linecap="round"/><g class="camp-fire-flame" transform="scale(${scaleX.toFixed(3)} ${scaleY.toFixed(3)})"><path d="M0-19C-7-13-7-8 0-4C7-8 7-13 0-19Z" fill="#e67e22"/><path d="M0-13C-3-10-3-7 0-4C3-7 3-10 0-13Z" fill="#ffd45e"/></g><circle class="camp-fire-spark" cx="${(3 + spark * 3).toFixed(2)}" cy="${(-20 - spark * 8).toFixed(2)}" r="1.4" fill="#ffd45e" opacity="${(1 - spark).toFixed(3)}"/></g>`;
+}
+function campStructureSvg(type, x, y, now = Date.now(), dayLight = 1) {
   const common = `transform="translate(${x.toFixed(2)} ${y.toFixed(2)})" pointer-events="none"`;
   if (type === 'tree') return `<g ${common}><ellipse cx="0" cy="2" rx="11" ry="3" fill="#263c2d" opacity=".2"/><path d="M-2 0L-1-20H1L2 0Z" fill="#765039"/><circle cx="-6" cy="-22" r="9" fill="#4f7f45"/><circle cx="6" cy="-22" r="9" fill="#3f6d3c"/><circle cx="0" cy="-29" r="11" fill="#5f914d"/></g>`;
-  if (type === 'fire') return `<g ${common}><ellipse cx="0" cy="1" rx="10" ry="3" fill="#263c2d" opacity=".18"/><path d="M-9-2L9-6M-9-6L9-2" stroke="#6b4028" stroke-width="3" stroke-linecap="round"/><path d="M0-19C-7-13-7-8 0-4C7-8 7-13 0-19Z" fill="#e67e22"/><path d="M0-13C-3-10-3-7 0-4C3-7 3-10 0-13Z" fill="#ffd45e"/></g>`;
+  if (type === 'fire') return campFireSvg(x, y, now, dayLight);
   if (type === 'tipi') return `<g ${common}><ellipse cx="0" cy="2" rx="15" ry="4" fill="#263c2d" opacity=".18"/><path d="M0-38L-15 0H15Z" fill="#d8b98a" stroke="#7a5a3a" stroke-width=".7"/><path d="M0-38L15 0H5Z" fill="#b98e62"/><path d="M0-38L-18 0M0-38L18 0" stroke="#6b4a32" stroke-width="1.2"/><path d="M0-13L-4 0H4Z" fill="#5b4030"/></g>`;
   return `<g ${common}><ellipse cx="0" cy="2" rx="18" ry="5" fill="#263c2d" opacity=".18"/><path d="M-14 0V-17H14V0Z" fill="#d7b98a" stroke="#6b4a32" stroke-width=".7"/><path d="M-18-17L0-34L18-17Z" fill="#a84f3d" stroke="#6b392e" stroke-width=".7"/><path d="M-4 0V-10Q0-14 4-10V0Z" fill="#5b3b28"/><path d="M7-13H12V-8H7Z" fill="#bfe3ef" stroke="#5b3b28" stroke-width=".6"/><path d="M9-33V-42H13V-27" fill="#8b5a44"/></g>`;
 }
@@ -10755,15 +10888,42 @@ function campAnimalPaths(spec, direction, slope, frame) {
 function campAnimalSvg(c, vertices, now) {
   const a = c.animal; if (!a) return '';
   const pos = campAnimalPos(a, now), h = campElevation(vertices, pos.x, pos.y), p = campProject(pos.x, pos.y, h);
-  const spec = voxelAnimalById(a.species), direction = ((+a.dir || 0) + campRotation / 45) % 8;
-  const fx = Math.floor(pos.x), fy = Math.floor(pos.y), tx = Math.floor(+a.toX), ty = Math.floor(+a.toY);
-  const slope = pos.moving ? Math.max(-1, Math.min(1, (campCellAt(c, tx, ty)?.h || 0) - (campCellAt(c, fx, fy)?.h || 0))) : 0;
+  const groundAngle = (+a.dir || 0) * Math.PI / 4, dx = Math.cos(groundAngle), dy = Math.sin(groundAngle);
+  const sample = 0.18;
+  const aheadX = campClamp(pos.x + dx * sample, 0, 7.999999), aheadY = campClamp(pos.y + dy * sample, 0, 7.999999);
+  const behindX = campClamp(pos.x - dx * sample, 0, 7.999999), behindY = campClamp(pos.y - dy * sample, 0, 7.999999);
+  const elevationDelta = campElevation(vertices, aheadX, aheadY) - campElevation(vertices, behindX, behindY);
+  const slope = Math.abs(elevationDelta) < 0.025 ? 0 : Math.sign(elevationDelta);
+  const lookX = campClamp(pos.x + dx * 0.1, 0, 7.999999), lookY = campClamp(pos.y + dy * 0.1, 0, 7.999999);
+  const ahead = campProject(lookX, lookY, campElevation(vertices, lookX, lookY));
+  const angle = Math.atan2(ahead.y - p.y, ahead.x - p.x);
+  const direction = ((Math.round(angle / (Math.PI / 4)) % 8) + 8) % 8;
+  const spec = voxelAnimalById(a.species);
   const frame = pos.moving ? 1 + (Math.floor(now / 150) % 4) : 0;
   const paths = campAnimalPaths(spec, direction, slope, frame);
   return `<g id="camp-animal" transform="translate(${p.x.toFixed(2)} ${p.y.toFixed(2)}) scale(${CAMP_ANIMAL_HEIGHT / VOXEL_TARGET_HEIGHT})" pointer-events="none"><ellipse cx="0" cy="1" rx="12" ry="3.2" fill="#263c2d" opacity=".22"/>${paths.map(x => `<path d="${x.data}" fill="${x.color}"/>`).join('')}</g>`;
 }
+function campSceneItemsSvg(items, pal) {
+  const filter = `filter:brightness(${pal.light.toFixed(3)}) saturate(${(0.72 + pal.light * 0.28).toFixed(3)})`;
+  let html = '', run = [], runDim = null;
+  const flush = () => {
+    if (!run.length) return;
+    html += runDim
+      ? `<g class="camp-dimmed" data-dimmed="true" style="${filter}">${run.join('')}</g>`
+      : `<g class="camp-fire-layer" data-fire-exempt="true">${run.join('')}</g>`;
+    run = [];
+  };
+  for (const item of items) {
+    const dim = item.dim !== false;
+    if (run.length && dim !== runDim) flush();
+    runDim = dim;
+    run.push(item.svg);
+  }
+  flush();
+  return html;
+}
 function campSvg(c, now = Date.now()) {
-  const vertices = campVertices(c), items = [];
+  const vertices = campVertices(c), items = [], pal = campDayPalette(c.dayTime);
   const coords = [[0, 0], [1, 0], [1, 1], [0, 1]];
   for (let y = 0; y < 8; y++) for (let x = 0; x < 8; x++) {
     const index = y * 8 + x, cell = c.cells[index], elev = coords.map(([dx, dy]) => vertices[y + dy][x + dx]);
@@ -10776,22 +10936,34 @@ function campSvg(c, now = Date.now()) {
       const n = campCellAt(c, x + dx, y + dy), nh = n ? Math.max(vertices[y + coords[a][1]][x + coords[a][0]], vertices[y + coords[b][1]][x + coords[b][0]]) : CAMP_BASE;
       const ownH = Math.max(elev[a], elev[b]); if (ownH <= nh + 0.001) continue;
       const baseA = campProject(x + coords[a][0], y + coords[a][1], nh), baseB = campProject(x + coords[b][0], y + coords[b][1], nh);
-      items.push({ depth: depth - 0.12, svg: `<polygon points="${campPoints([corners[a], corners[b], baseB, baseA])}" fill="${cell.w ? '#2c6f9f' : dx ? '#805639' : '#73503a'}" stroke="#5c4634" stroke-width=".35"/>` });
+      const wallDepth = campDepth(x + (coords[a][0] + coords[b][0]) / 2, y + (coords[a][1] + coords[b][1]) / 2, ((elev[a] + elev[b]) / 2 + nh) / 2);
+      items.push({ depth: wallDepth, svg: `<polygon points="${campPoints([corners[a], corners[b], baseB, baseA])}" fill="${cell.w ? '#2c6f9f' : dx ? '#805639' : '#73503a'}" stroke="#5c4634" stroke-width=".35"/>` });
     }
     const selected = campSelected === index;
     items.push({ depth, svg: `<polygon data-camp-cell="${index}" points="${campPoints(corners)}" fill="${top}" stroke="${selected ? '#fff27a' : '#496343'}" stroke-width="${selected ? 2.4 : 0.65}" style="cursor:pointer"><title>Case ${x + 1}, ${y + 1} · niveau ${cell.h}${cell.w ? ' · eau' : ''}${cell.o ? ' · ' + cell.o : ''}</title></polygon>` });
-    if (cell.o) { const p = campProject(x + 0.5, y + 0.5, h); items.push({ depth: depth + 0.15, svg: campStructureSvg(cell.o, p.x, p.y) }); }
+    const center = campProject(x + 0.5, y + 0.5, h);
+    if (cell.w) items.push({ depth: depth + 0.12, svg: campWaterSvg(center.x, center.y, now, campWaterAngle(c, x, y)) });
+    if (cell.o) items.push({ depth: depth + 0.15, dim: cell.o !== 'fire', svg: campStructureSvg(cell.o, center.x, center.y, now, pal.light) });
   }
   const a = c.animal, pos = campAnimalPos(a, now);
   if (pos) items.push({ depth: campDepth(pos.x, pos.y, campElevation(vertices, pos.x, pos.y)) + 0.2, svg: campAnimalSvg(c, vertices, now) });
   items.sort((a, b) => a.depth - b.depth);
-  const z = Math.max(0.55, Math.min(3, campZoom)), w = 560 / z, h = 460 / z, cx = 0, cy = 40;
-  return `<svg id="camp-svg" viewBox="${cx - w / 2} ${cy - h / 2} ${w} ${h}" style="display:block;width:100%;height:auto;max-height:62vh;touch-action:manipulation;background:linear-gradient(#dff2fb,#f7f1d7);border-radius:16px" role="img" aria-label="Campement isométrique 8 par 8">${items.map(x => x.svg).join('')}</svg>`;
+  const z = campClamp(campZoom, CAMP_MIN_ZOOM, CAMP_MAX_ZOOM);
+  const transform = `translate(${campPan.x.toFixed(2)} ${campPan.y.toFixed(2)}) translate(0 40) scale(${z.toFixed(4)}) translate(0 -40)`;
+  return `<svg id="camp-svg" viewBox="-280 -190 560 460" style="display:block;width:100%;height:auto;max-height:62vh;touch-action:none;user-select:none;cursor:grab;background:${pal.bottom};border-radius:16px" role="img" aria-label="Campement isométrique 8 par 8. Un doigt pour déplacer, deux doigts pour zoomer et tourner librement.">
+    <defs><radialGradient id="camp-fire-glow"><stop offset="0" stop-color="#fff8c8" stop-opacity="1"/><stop offset=".35" stop-color="#ffd45e" stop-opacity=".72"/><stop offset="1" stop-color="#ff9f43" stop-opacity="0"/></radialGradient><linearGradient id="camp-day-bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="${pal.top}"/><stop offset="1" stop-color="${pal.bottom}"/></linearGradient></defs>
+    <rect id="camp-day-background" x="-280" y="-190" width="560" height="460" rx="16" fill="url(#camp-day-bg)"/>
+    <g id="camp-day-scene" data-brightness="${pal.light.toFixed(3)}" transform="${transform}">${campSceneItemsSvg(items, pal)}</g>
+  </svg>`;
 }
 function campDraw() {
   const wrap = $('#camp-svg-wrap'); if (!wrap || !campState) return;
   campSetNextTarget(campState);
   wrap.innerHTML = campSvg(campState);
+  const rotationLabel = $('#camp-rotation-label');
+  if (rotationLabel) rotationLabel.textContent = `${((Math.round(campRotation) % 360) + 360) % 360}°`;
+  const dayLabel = $('#camp-day-label');
+  if (dayLabel) dayLabel.textContent = campDayLabel(campState.dayTime);
   const label = $('#camp-selected');
   if (label && campSelected >= 0) {
     const cell = campState.cells[campSelected], x = campSelected % 8 + 1, y = Math.floor(campSelected / 8) + 1;
@@ -10799,8 +10971,11 @@ function campDraw() {
   }
 }
 function campSaveAnimal() {
-  if (!campState?.animal) return;
-  const latest = mload(); campNormalize(latest); latest.camp.animal = campState.animal; msave(latest);
+  if (!campState) return;
+  const latest = mload(); campNormalize(latest);
+  latest.camp.dayTime = campDayTime;
+  if (campState.animal) latest.camp.animal = campState.animal;
+  msave(latest);
 }
 function campAction(index) {
   if (!campCreate) { campSelected = index; return campDraw(); }
@@ -10814,10 +10989,10 @@ function campAction(index) {
   const fail = message => toast(message);
   if (tool === 'up' || tool === 'down') {
     if (cell.w) return fail('Retire d’abord l’eau de cette case.');
-    const next = Math.max(0, Math.min(5, cell.h + (tool === 'up' ? 1 : -1)));
-    if (next === cell.h) return fail(tool === 'up' ? 'Cette case est déjà au maximum.' : 'Cette case est déjà au niveau 0.');
+    const next = campWithChangedLevel(c, x, y, tool === 'up' ? 1 : -1);
+    if (next === c.cells) return fail(tool === 'up' ? 'Cette case est déjà au maximum.' : 'Cette case est déjà au niveau 0.');
     if (+s.cash < price) return fail(`Il te faut ${fmtEur(price)}.`);
-    s.cash = +((+s.cash - price).toFixed(2)); cell.h = next;
+    s.cash = +((+s.cash - price).toFixed(2)); c.cells = next;
   } else if (tool === 'erase') {
     if (!cell.w && !cell.o) return fail('Cette case est déjà vide.');
     cell.w = false; cell.o = null;
@@ -10840,8 +11015,107 @@ function campAction(index) {
   const info = CAMP_TOOL_INFO[tool]; toast(`${info[0]} ${info[1]}${price ? ' · −' + fmtEur(price) : ' · gratuit'}`);
   vCampement();
 }
+function campResetPointers() {
+  campPointers.clear(); campLastSingle = null; campGestureStart = null; campPinch = null;
+  campPressTile = -1; campMoved = false;
+}
+function campSvgPoint(event) {
+  const svg = $('#camp-svg');
+  if (svg && svg.createSVGPoint && svg.getScreenCTM) {
+    const matrix = svg.getScreenCTM();
+    if (matrix) {
+      const point = svg.createSVGPoint(); point.x = event.clientX; point.y = event.clientY;
+      return point.matrixTransform(matrix.inverse());
+    }
+  }
+  if (svg && svg.getBoundingClientRect) {
+    const rect = svg.getBoundingClientRect();
+    if (rect.width && rect.height) return {
+      x: (event.clientX - rect.left) * 560 / rect.width - 280,
+      y: (event.clientY - rect.top) * 460 / rect.height - 190
+    };
+  }
+  return { x: +event.clientX || 0, y: +event.clientY || 0 };
+}
+function campPointerDown(event) {
+  if (event.pointerId === undefined) return;
+  event.preventDefault();
+  const wrap = event.currentTarget || $('#camp-svg-wrap');
+  if (wrap && wrap.setPointerCapture) { try { wrap.setPointerCapture(event.pointerId); } catch (_) {} }
+  const first = campPointers.size === 0, point = campSvgPoint(event);
+  const tile = event.target && event.target.closest ? event.target.closest('[data-camp-cell]') : null;
+  if (first) { campMoved = false; campPressTile = tile ? +tile.dataset.campCell : -1; }
+  campPointers.set(event.pointerId, point);
+  if (campPointers.size === 1) {
+    campLastSingle = point; campGestureStart = point; campPinch = null;
+  } else if (campPointers.size === 2) {
+    const [a, b] = Array.from(campPointers.values());
+    campPinch = {
+      distance: Math.max(1, campDistance(a, b)), midpoint: campMidpoint(a, b),
+      lastAngle: campPointerAngle(a, b), zoom: campZoom, pan: { ...campPan }
+    };
+    campLastSingle = null; campGestureStart = null; campPressTile = -1; campMoved = true;
+  }
+}
+function campPointerMove(event) {
+  if (!campPointers.has(event.pointerId)) return;
+  event.preventDefault();
+  const point = campSvgPoint(event); campPointers.set(event.pointerId, point);
+  if (campPointers.size === 1 && campLastSingle) {
+    const dx = point.x - campLastSingle.x, dy = point.y - campLastSingle.y;
+    if (campGestureStart && campDistance(point, campGestureStart) > 5) campMoved = true;
+    campPan = { x: campPan.x + dx, y: campPan.y + dy };
+    campLastSingle = point; campDraw();
+  } else if (campPointers.size === 2 && campPinch) {
+    const [a, b] = Array.from(campPointers.values());
+    const currentDistance = Math.max(1, campDistance(a, b));
+    const currentMidpoint = campMidpoint(a, b), currentAngle = campPointerAngle(a, b);
+    const rotationDelta = campSignedAngleDelta(currentAngle, campPinch.lastAngle);
+    if (Math.abs(rotationDelta) > 0.05) {
+      campRotation = (campRotation + rotationDelta + 360) % 360;
+      campPinch.lastAngle = currentAngle;
+      if (Math.abs(rotationDelta) > 0.5) campMoved = true;
+    }
+    if (Math.abs(currentDistance - campPinch.distance) > 4) campMoved = true;
+    campZoom = campClamp(campPinch.zoom * currentDistance / Math.max(1, campPinch.distance), CAMP_MIN_ZOOM, CAMP_MAX_ZOOM);
+    campPan = {
+      x: campPinch.pan.x + currentMidpoint.x - campPinch.midpoint.x,
+      y: campPinch.pan.y + currentMidpoint.y - campPinch.midpoint.y
+    };
+    campDraw();
+  }
+}
+function campFinishPointer(event, cancelled = false) {
+  if (!campPointers.has(event.pointerId)) return;
+  event.preventDefault();
+  const tap = !cancelled && campPointers.size === 1 && !campMoved && campPressTile >= 0 ? campPressTile : -1;
+  campPointers.delete(event.pointerId);
+  if (campPointers.size === 1) {
+    const remaining = Array.from(campPointers.values())[0];
+    campLastSingle = remaining; campGestureStart = remaining; campPinch = null;
+  } else {
+    campLastSingle = null; campGestureStart = null; campPinch = null;
+  }
+  campPressTile = -1;
+  if (cancelled) campResetPointers();
+  else if (tap >= 0) campAction(tap);
+  else if (!campPointers.size) campMoved = false;
+}
+function campWheel(event) {
+  event.preventDefault();
+  campZoom = campClamp(campZoom * Math.exp(-event.deltaY * 0.001), CAMP_MIN_ZOOM, CAMP_MAX_ZOOM);
+  campDraw();
+}
+function campBindGestures(wrap) {
+  wrap.addEventListener('pointerdown', campPointerDown);
+  wrap.addEventListener('pointermove', campPointerMove);
+  wrap.addEventListener('pointerup', event => campFinishPointer(event));
+  wrap.addEventListener('pointercancel', event => campFinishPointer(event, true));
+  wrap.addEventListener('wheel', campWheel, { passive: false });
+}
 async function vCampement() {
   if (campTimer) { clearInterval(campTimer); campTimer = null; }
+  campResetPointers();
   const s = mload(), changed = campNormalize(s), c = s.camp, context = campContext(s);
   if (!c.unlocked) {
     app.innerHTML = header('🏕️ Campement', '#/') + `<main><div class="wtxt" style="text-align:center;padding:24px 16px"><div style="font-size:64px">🏕️</div><h2>Ton campement 8 × 8</h2><p>Un plateau avec un relief aléatoire, des arbres, de l’eau, un feu, un tipi et une maison. Un animal du pays de ton explorateur viendra s’y promener.</p><p><b>Déblocage unique : ${fmtEur(CAMP_COST)}</b></p><button class="btn block" id="camp-unlock" style="padding:16px;font-size:18px" ${+s.cash < CAMP_COST ? 'disabled' : ''}>🔓 Débloquer pour ${fmtEur(CAMP_COST)}</button><p class="hint">Solde actuel : ${fmtEur(s.cash)}</p></div><div class="wtxt"><b>Prix en mode création</b><br>Monter ou descendre : 100 € · Eau : 200 € · Arbre : 100 €<br>Feu de camp : gratuit · Tipi : 1 000 € (1 maximum) · Maison : 2 000 € (1 maximum)<br><small>Retirer un élément est gratuit.</small></div></main>`;
@@ -10849,25 +11123,35 @@ async function vCampement() {
     return;
   }
   if (campSyncAnimal(s, c, context) || changed) msave(s);
-  campState = c; campGame = s; campSelected = -1;
+  campState = c; campGame = s; campSelected = -1; campDayTime = c.dayTime;
   const chosen = campChooseAnimal(context), tipi = c.cells.some(z => z.o === 'tipi'), house = c.cells.some(z => z.o === 'house');
   app.innerHTML = header('🏕️ Campement', '#/') + `<main>
-    <div class="cashbar"><span>💰 <b id="camp-cash">${fmtEur(s.cash)}</b></span><span style="font-size:13px">🏕️ 8 × 8</span></div>
+    <div class="cashbar"><span>💰 <b id="camp-cash">${fmtEur(s.cash)}</b></span><span style="font-size:13px">↻ <b id="camp-rotation-label">${((Math.round(campRotation) % 360) + 360) % 360}°</b> · 🏕️ 8 × 8</span></div>
     <div class="wtxt" style="padding:10px 12px"><b>${esc(chosen.m.emo || '🐾')} ${esc(chosen.m.n)}</b><br><small>Animal choisi pour : <b>${esc(context.label)}</b> · selon le ${esc(context.source)}. Il change si tu explores un autre pays.</small></div>
-    <div id="camp-svg-wrap"></div>
+    <div id="camp-svg-wrap" style="touch-action:none;user-select:none"></div>
+    <div class="wtxt" style="margin:10px 0;padding:10px 12px"><label for="camp-day-time" style="display:flex;justify-content:space-between;gap:10px;align-items:center"><b>Moment de la journée</b><span id="camp-day-label">${campDayLabel(c.dayTime)}</span></label><input id="camp-day-time" type="range" min="0" max="24" step="0.05" value="${c.dayTime}" aria-label="Moment de la journée, de 0 à 24 heures" style="width:100%;margin-top:10px;touch-action:pan-x"><small>Fais glisser la réglette : le ciel et la luminosité changent. Ton choix est sauvegardé.</small></div>
     <div class="row" style="margin:8px 0;justify-content:center"><button class="btn sec" id="camp-rot-l" aria-label="Tourner à gauche">↶</button><button class="btn sec" id="camp-zoom-out" aria-label="Zoom arrière">−</button><button class="btn sec" id="camp-zoom-in" aria-label="Zoom avant">+</button><button class="btn sec" id="camp-rot-r" aria-label="Tourner à droite">↷</button></div>
     <div class="row"><button class="btn ${campCreate ? '' : 'sec'}" id="camp-mode" style="flex:1">${campCreate ? '✅ Mode création actif' : '🛠️ Passer en mode création'}</button></div>
-    ${campCreate ? `<div class="wtxt" style="margin-top:10px;padding:10px"><b>Choisis une action, puis touche une case.</b><br><small>Les retraits sont gratuits. Pour remplacer un élément, retire-le d’abord. L’animal ne peut pas être recouvert.</small></div><div class="chips">${Object.entries(CAMP_TOOL_INFO).map(([key, info]) => `<button class="chip ${campTool === key ? 'on' : ''}" data-camp-tool="${key}">${info[0]} ${info[1]}<br><small>${info[2] ? fmtEur(info[2]) : 'Gratuit'}${key === 'tipi' && tipi ? ' · déjà posé' : key === 'house' && house ? ' · déjà posée' : ''}</small></button>`).join('')}</div><p class="hint" id="camp-selected">Touche une case pour commencer.</p>` : `<p class="hint">Touche une case pour l’examiner. Utilise ↶ ↷ pour tourner et + − pour zoomer.</p>`}
-    <div class="wtxt" style="margin-top:12px"><b>Tarifs</b><br><small>Relief : 100 € par montée ou descente · Eau : 200 € · Arbre : 100 € · Feu : gratuit<br>Tipi : 1 000 € (${tipi ? '1/1' : '0/1'}) · Maison : 2 000 € (${house ? '1/1' : '0/1'})</small></div>
+    ${campCreate ? `<div class="wtxt" style="margin-top:10px;padding:10px"><b>Choisis une action, puis touche une case.</b><br><small>1 doigt glissé : déplacer · 2 doigts : zoomer et tourner librement.<br>Monter ou descendre ajuste gratuitement les 8 voisins si nécessaire, pour garder au maximum 1 niveau d’écart, diagonales comprises. Les retraits sont gratuits.</small></div><div class="chips">${Object.entries(CAMP_TOOL_INFO).map(([key, info]) => `<button class="chip ${campTool === key ? 'on' : ''}" data-camp-tool="${key}">${info[0]} ${info[1]}<br><small>${info[2] ? fmtEur(info[2]) : 'Gratuit'}${key === 'tipi' && tipi ? ' · déjà posé' : key === 'house' && house ? ' · déjà posée' : ''}</small></button>`).join('')}</div><p class="hint" id="camp-selected">Touche une case pour commencer.</p>` : `<p class="hint">1 doigt : déplacer · 2 doigts : zoomer et tourner librement.<br>Touche une case pour l’examiner. Les boutons ↶ ↷ et + − restent disponibles.</p>`}
+    <div class="wtxt" style="margin-top:12px"><b>Tarifs</b><br><small>Relief : 100 € par case touchée, propagation aux voisines incluse · Eau : 200 € · Arbre : 100 € · Feu : gratuit<br>Tipi : 1 000 € (${tipi ? '1/1' : '0/1'}) · Maison : 2 000 € (${house ? '1/1' : '0/1'})</small></div>
   </main>`;
   campDraw();
   const wrap = $('#camp-svg-wrap');
-  wrap.addEventListener('pointerdown', event => { const tile = event.target.closest('[data-camp-cell]'); if (tile) { event.preventDefault(); campAction(+tile.dataset.campCell); } });
+  campBindGestures(wrap);
+  const daySlider = $('#camp-day-time');
+  if (daySlider) {
+    daySlider.oninput = () => {
+      campDayTime = campClamp(+daySlider.value || 0, 0, 24);
+      campState.dayTime = campDayTime;
+      campDraw();
+    };
+    daySlider.onchange = () => { campState.dayTime = campDayTime; campSaveAnimal(); };
+  }
   $('#camp-mode').onclick = () => { campCreate = !campCreate; campSelected = -1; vCampement(); };
   $('#camp-rot-l').onclick = () => { campRotation = (campRotation + 270) % 360; campDraw(); };
   $('#camp-rot-r').onclick = () => { campRotation = (campRotation + 90) % 360; campDraw(); };
-  $('#camp-zoom-in').onclick = () => { campZoom = Math.min(3, campZoom * 1.25); campDraw(); };
-  $('#camp-zoom-out').onclick = () => { campZoom = Math.max(0.55, campZoom / 1.25); campDraw(); };
+  $('#camp-zoom-in').onclick = () => { campZoom = campClamp(campZoom * 1.25, CAMP_MIN_ZOOM, CAMP_MAX_ZOOM); campDraw(); };
+  $('#camp-zoom-out').onclick = () => { campZoom = campClamp(campZoom / 1.25, CAMP_MIN_ZOOM, CAMP_MAX_ZOOM); campDraw(); };
   app.querySelectorAll('[data-camp-tool]').forEach(button => button.onclick = () => { campTool = button.dataset.campTool; campSelected = -1; vCampement(); });
   campTimer = setInterval(() => {
     if (!campState || location.hash !== '#/mine/campement') return;
