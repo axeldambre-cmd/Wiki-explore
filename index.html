@@ -10862,7 +10862,7 @@ async function vCampement() {
   </main>`;
   campDraw();
   const wrap = $('#camp-svg-wrap');
-  wrap.addEventListener('click', event => { const tile = event.target.closest('[data-camp-cell]'); if (tile) campAction(+tile.dataset.campCell); });
+  wrap.addEventListener('pointerdown', event => { const tile = event.target.closest('[data-camp-cell]'); if (tile) { event.preventDefault(); campAction(+tile.dataset.campCell); } });
   $('#camp-mode').onclick = () => { campCreate = !campCreate; campSelected = -1; vCampement(); };
   $('#camp-rot-l').onclick = () => { campRotation = (campRotation + 270) % 360; campDraw(); };
   $('#camp-rot-r').onclick = () => { campRotation = (campRotation + 90) % 360; campDraw(); };
