@@ -1055,26 +1055,110 @@ async function vSettings() {
       <details style="margin-top:16px"><summary style="cursor:pointer;font-weight:700">Options avancées</summary>
         <p class="hint" style="margin-top:10px">Crée une nouvelle sauvegarde de la progression dans un fichier JSON dont tu choisis le nom.</p>
         <button class="btn sec block" id="exp">Nouvelle sauvegarde JSON</button>
-      </details></main>`;
+      </details>
+      <div class="wtxt" style="margin-top:16px"><h2 style="margin-top:0">Codes</h2>
+        <p class="hint">Entre un code cadeau ou un code de test. Les récompenses sont ajoutées au profil actuel. Pense à faire une sauvegarde avant un code de test.</p>
+        <div class="row"><input id="code" placeholder="Entrer un code" autocomplete="off" autocapitalize="off" spellcheck="false" style="flex:1;min-width:0;padding:12px;border-radius:12px;border:1px solid #cdbb98;font-size:16px"><button class="btn" id="codeb">Valider</button></div>
+      </div></main>`;
   $('#pchange').onclick = () => profilesSheet();
   $('#pdelete').onclick = () => deleteCurrentProfile();
   $('#impb').onclick = () => $('#imp').click();
   $('#exp').onclick = async () => { const ok = await exportSaveWithName(false); if (ok) await vSettings(); };
+  $('#codeb').onclick = async () => {
+    const input = $('#code'), button = $('#codeb'), value = input.value.trim();
+    if (!value) return toast('Entre d’abord un code');
+    button.disabled = true;
+    try {
+      const ok = await redeemCode(value);
+      if (ok) input.value = '';
+    } catch (error) {
+      console.warn('Code', error);
+      toast('Le code n’a pas pu être appliqué. Réessaie.');
+    } finally {
+      button.disabled = false;
+    }
+  };
+  $('#code').onkeydown = event => {
+    if (event.key === 'Enter') { event.preventDefault(); $('#codeb').click(); }
+  };
 }
 
-function giftCode() {
-  const s = mload();
-  const now = dayStr(), pool = STONES.concat(MUSEUM), got = [];
-  for (const [r, n] of [[4, 1], [3, 8], [2, 8], [1, 20]]) {
-    const all = pool.filter(m => m.r === r), fresh = shuffle(all.filter(m => !s.first[m.n]));
-    const L = fresh.concat(shuffle(all.filter(m => s.first[m.n]))).slice(0, n);
-    for (const m of L) { s.first[m.n] = s.first[m.n] || now; s.inv[m.n] = m.mu ? (s.inv[m.n] || 0) + 1 : +((s.inv[m.n] || 0) + (m.lo || 1)).toFixed(3); got.push(m); }
-  }
-  s.unl = s.unl || []; const lockedC = shuffle(Object.keys(CONTS).filter(k => !s.unl.includes(k))).slice(0, 2); s.unl.push(...lockedC);
-  s.gift1 = (s.gift1 || 0) + 1; msave(s);
-  sheet(`<div style="text-align:center"><div style="font-size:44px">🎁</div><h2 style="margin:4px 0">Cadeau ouvert !</h2></div><div class="wtxt"><b>🌍 Continents débloqués</b><br>${lockedC.length ? lockedC.map(k => esc(CONTS[k])).join(', ') : 'tous étaient déjà débloqués'}</div>` + [4, 3, 2, 1].map(r => `<div class="wtxt"><b>${RAR[r][0]}${r < 4 ? 's' : ''} (${got.filter(m => m.r === r).length})</b><br>${got.filter(m => m.r === r).map(m => esc(m.n)).join(', ')}</div>`).join(''));
-  $('#code').value = '';
+/* ===== Codes cadeaux et déblocage complet ===== */
+function codeAwardItem(s, m, now) {
+  s.first[m.n] = s.first[m.n] || now;
+  if (m.mu || m.nat || m.mon || m.lib || m.mus || m.rec || m.fant) s.inv[m.n] = (s.inv[m.n] || 0) + 1;
+  else s.inv[m.n] = +((s.inv[m.n] || 0) + (m.lo || 1)).toFixed(3);
 }
+
+async function alexEssaiCode() {
+  if (window.INDUSTRY_READY) industryTick();
+  const s = mload(), now = dayStr(), all = MINE.concat(FANT);
+  s.cheat = 1;
+  for (const m of all) {
+    s.first[m.n] = s.first[m.n] || now;
+    if (!(s.inv[m.n] > 0)) s.inv[m.n] = m.mu || m.nat || m.mon || m.lib || m.mus || m.rec || m.fant ? 1 : (m.lo || 1);
+  }
+  const fantastic = fz(s);
+  for (const m of FANT) {
+    fantastic.tr[m.n] = fantastic.tr[m.n] || now;
+    fantastic.made[m.n] = fantastic.made[m.n] || now;
+  }
+  s.unl = Object.keys(CONTS);
+  const campWasUnlocked = !!(s.camp && s.camp.unlocked);
+  campNormalize(s);
+  if (!campWasUnlocked && s.camp.cells.every(cell => !cell.h && !cell.w && !cell.o)) s.camp.cells = campRandomCells();
+  s.camp.unlocked = true;
+  s.cash = +((+s.cash || 0) + 100000).toFixed(2);
+  msave(s);
+
+  const industry = industryLoad();
+  for (const recipe of INDUSTRY_RECIPES) if (!(+industry.products[recipe.id] > 0)) industry.products[recipe.id] = 1;
+  industry.lastTick = Date.now();
+  industrySave(industry);
+  await saveCurrentProfile();
+
+  sheet(`<div style="text-align:center"><div style="font-size:44px">🔓</div><h2 style="margin:4px 0">Tout est débloqué !</h2></div><div class="wtxt"><b>✨ ${all.length} découvertes et animaux</b><br>Tous les continents, les animaux fantastiques, les modes de jeu et les outils de test sont débloqués.</div><div class="wtxt"><b>🏕️ Campement débloqué</b><br><b>🏭 ${INDUSTRY_RECIPES.length} éléments de ville</b> ajoutés au stock Industrie. Aucune exploitation n’a été construite.</div><div class="wtxt"><b>💰 +100 000 €</b><br>Solde actuel : ${fmtEur(s.cash)}</div>`);
+  return true;
+}
+
+async function giftCode() {
+  const s = mload(), now = dayStr();
+  const pool = [...new Map(MINE.concat(FANT).map(m => [m.n, m])).values()], got = [];
+  for (const [r, count] of [[3, 2], [2, 5], [1, 10]]) {
+    const all = pool.filter(m => m.r === r);
+    const selected = shuffle(all).slice(0, count);
+    for (const m of selected) { codeAwardItem(s, m, now); got.push(m); }
+  }
+  s.cash = +((+s.cash || 0) + 1000).toFixed(2);
+  s.gift1 = (s.gift1 || 0) + 1;
+  msave(s);
+  await saveCurrentProfile();
+
+  sheet(`<div style="text-align:center"><div style="font-size:44px">🎁</div><h2 style="margin:4px 0">Cadeau ouvert !</h2><p><b>💰 +1 000 €</b></p></div><div class="wtxt"><b>Ton solde : ${fmtEur(s.cash)}</b></div>` + [3, 2, 1].map(r => {
+    const items = got.filter(m => m.r === r);
+    return `<div class="wtxt"><b>${RAR[r][0]}${r < 4 ? 's' : ''} (${items.length})</b><br>${items.length ? items.map(m => esc(m.n)).join(', ') : 'Aucune trouvaille disponible dans cette rareté'}</div>`;
+  }).join(''));
+  return true;
+}
+
+async function redeemCode(value) {
+  const code = String(value || '').trim().toLowerCase();
+  if (code === 'alexessai') return alexEssaiCode();
+  if (code === 'testalex') return alexEssaiCode();
+  if (code === 'alexcadeau') return giftCode();
+  if (code === 'alexeuros') {
+    const s = mload();
+    s.cash = +((+s.cash || 0) + 1000).toFixed(2);
+    msave(s);
+    await saveCurrentProfile();
+    toast('💰 +1 000 € ! Tu as maintenant ' + fmtEur(s.cash));
+    return true;
+  }
+  toast('Code inconnu');
+  return false;
+}
+/* ===== FIN DES CODES ===== */
+
 try { if (navigator.storage && navigator.storage.persist) navigator.storage.persist(); } catch (_) {}
 $('#imp').onchange = async e => {
   const f = e.target.files[0];
