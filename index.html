@@ -11159,7 +11159,7 @@ async function vCampement() {
   }, 180);
 }
 function campAddHomeTile() {
-  if (location.hash && location.hash !== '#/' || $('#campement-tile')) return;
+  if ((location.hash && location.hash !== '#/') || $('#campement-tile') || document.querySelector('a[href="#/mine/campement"]')) return;
   const s = mload(), unlocked = !!(s.camp && s.camp.unlocked);
   const html = `<a id="campement-tile" class="tile" href="#/mine/campement" style="background:linear-gradient(145deg,#b87943,#4b2d18)"><span class="te">🏕️</span><b>Campement</b><small>${unlocked ? 'Ton plateau 8 × 8 et son animal' : 'À débloquer pour ' + fmtEur(CAMP_COST)}</small></a>`;
   const tiles = document.querySelector('.tiles');
